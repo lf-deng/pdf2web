@@ -1,0 +1,10 @@
+/* Indent section children in the desktop sidebar to show the hierarchy. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__item--section > .md-nav {
+    margin-inline: 0;
+  }
+
+  .md-nav--primary .md-nav__item--section > .md-nav > .md-nav__list {
+    padding-inline-start: 0.8rem;
+  }
+}
