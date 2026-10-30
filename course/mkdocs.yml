@@ -61,3 +61,7 @@ nav:
   - 2026-10-11 · 最优性与搜索: chapters/lecture-2026-10-11.md
   - 2026-10-18 · 约束优化: chapters/lecture-2026-10-18.md
   - 2026-10-25 · KKT 与近端方法: chapters/lecture-2026-10-25.md
+- 课程报告建议:
+  - 应用型: report-guides/application.md
+  - 理论型: report-guides/theory.md
+  - Project 选题点子: report-guides/project-ideas.md

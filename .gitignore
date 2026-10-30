@@ -57,3 +57,8 @@ course/site/**/*
 !course/docs/images/*.jpg
 
 !course/resources/mineru/*/images/*.jpg
+
+
+/course/mkdocs_*/
+# Local preview and review scratch files
+/.tmp/
