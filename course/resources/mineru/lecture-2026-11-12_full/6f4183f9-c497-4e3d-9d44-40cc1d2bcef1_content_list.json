@@ -1,0 +1,3237 @@
+[
+  {
+    "type": "text",
+    "text": "今天内容",
+    "bbox": [
+      15,
+      50,
+      145,
+      109
+    ],
+    "page_idx": 1,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "复习上次要点 / 拓展（梯度方法、牛顿法）",
+    "bbox": [
+      41,
+      411,
+      520,
+      466
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "Lagrange 乘子法",
+    "bbox": [
+      41,
+      490,
+      247,
+      541
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "**上次：Topic 3: Ch 8. Gradient Methods**",
+    "bbox": [
+      15,
+      101,
+      551,
+      160
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "$\\nabla f ( x )$ is the direction of maximum rate of increase of f at x.",
+    "bbox": [
+      17,
+      180,
+      470,
+      215
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "$- \\nabla f ( x )$ is the direction of maximum rate of decrease of f at x.",
+    "bbox": [
+      19,
+      227,
+      487,
+      262
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Lemma: (Cauchy-Schwarz inequality) For a, $\\ b { b } \\in \\mathbb { R } ^ { n }$",
+    "bbox": [
+      17,
+      309,
+      403,
+      349
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} \\cdot \\boldsymbol {b} = (\\boldsymbol {a}, \\boldsymbol {b}) = \\sum_ {i = 1} ^ {n} a _ {i} b _ {i} \\leqslant \\left(\\sum_ {i = 1} ^ {n} a _ {i} ^ {2}\\right) ^ {\\frac {1}{2}} \\left(\\sum_ {i = 1} ^ {n} b _ {i} ^ {2}\\right) ^ {\\frac {1}{2}} = \\| \\boldsymbol {a} \\| \\cdot \\| \\boldsymbol {b} \\|\n$$",
+    "text_format": "latex",
+    "bbox": [
+      136,
+      372,
+      582,
+      478
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Pf: Consider",
+    "bbox": [
+      17,
+      541,
+      116,
+      576
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r l} & y (t) = \\left(\\sum a _ {i} ^ {2}\\right) t ^ {2} + \\left(2 \\sum a _ {i} b _ {i}\\right) t + \\sum b _ {i} ^ {2} \\\\ & \\quad = \\sum_ {i = 1} ^ {n} \\left(a _ {i} ^ {2} t ^ {2} + 2 a _ {i} b _ {i} t + b _ {i} ^ {2}\\right) \\\\ & \\quad = \\sum (a _ {i} t + b _ {i}) ^ {2} \\geqslant 0 \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      205,
+      564,
+      516,
+      776
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "$y ( t ) = 0$ if $a _ { i } t + b _ { i } = 0 ,$ , ∀i",
+    "bbox": [
+      17,
+      831,
+      220,
+      866
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathrm{So} \\Delta = (2 \\Sigma a _ {i} b _ {i}) ^ {2} - 4 (\\Sigma a _ {i} ^ {2}) (\\Sigma b _ {i} ^ {2}) \\leqslant 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      909,
+      306,
+      956
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Topic 3: Gradient Methods",
+    "bbox": [
+      11,
+      98,
+      373,
+      160
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Apply to $( \\nabla f , d ) \\leqslant \\| \\nabla f \\| \\cdot \\| d \\| = \\| \\nabla f \\| { \\mathrm { ~ i f ~ } } \\| d \\| = 1$",
+    "bbox": [
+      15,
+      345,
+      547,
+      400
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Equality holds $\\begin{array} { r } { \\Leftrightarrow d = \\frac { \\nabla f } { \\| \\nabla f \\| } } \\end{array}$",
+    "bbox": [
+      15,
+      458,
+      302,
+      533
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Therefore $- \\nabla f ( { \\pmb x } )$ is the max-rate descending direction. When $\\nabla f ( { \\pmb x } ) \\neq { \\bf 0 }$ , for α suficiently small, $f ( { \\pmb x } - \\alpha \\nabla f ( { \\pmb x } ) ) < f ( { \\pmb x } )$",
+    "bbox": [
+      13,
+      584,
+      977,
+      705
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Topic 3: Gradient Methods",
+    "bbox": [
+      13,
+      101,
+      370,
+      160
+    ],
+    "page_idx": 4,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Gradient Descent Algorithm:",
+    "bbox": [
+      17,
+      180,
+      231,
+      215
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Start from $\\mathbf { x } ^ { 0 }$ for $k = 0 , 1 , 2 , \\cdots$ till converge",
+    "bbox": [
+      17,
+      262,
+      355,
+      301
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {x} ^ {k + 1} = \\boldsymbol {x} ^ {k} - \\alpha_ {k} \\nabla f (\\boldsymbol {x} ^ {k})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      341,
+      209,
+      396
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Ideal condition: $\\left\\| \\nabla f \\left( { \\boldsymbol { x } } ^ { k } \\right) \\right\\| = 0$",
+    "bbox": [
+      17,
+      431,
+      260,
+      490
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Practical conditions:",
+    "bbox": [
+      17,
+      525,
+      172,
+      560
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "gradient condition $\\left\\| \\nabla f \\left( \\mathbf { x } ^ { k } \\right) \\right\\| < \\varepsilon$",
+    "bbox": [
+      17,
+      603,
+      275,
+      662
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "success objective condition $\\frac { \\left| f \\big ( x ^ { k + 1 } \\big ) - f \\big ( x ^ { k } \\big ) \\right| } { \\left| f \\big ( x ^ { k } \\big ) \\right| } < \\varepsilon$",
+    "bbox": [
+      15,
+      690,
+      368,
+      764
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "successive point difference $\\frac { \\left\\| \\mathbf { { x } } ^ { k + 1 } - \\mathbf { { x } } ^ { k } \\right\\| } { \\left\\| \\mathbf { { x } } ^ { k } \\right\\| } < \\varepsilon$",
+    "bbox": [
+      17,
+      800,
+      328,
+      870
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Replace denominator by max $\\left\\{ 1 , \\left| f \\left( \\pmb { x } ^ { k } \\right) \\right| \\right\\}$ or max $\\{ 1 , \\| \\pmb { x } ^ { k } \\| \\}$ to avoid division by tiny numbers",
+    "bbox": [
+      17,
+      905,
+      706,
+      960
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "**Topic 3: Gradient Methods Step size:**",
+    "bbox": [
+      15,
+      50,
+      373,
+      184
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "1. Exact line search. Expensive and not worth",
+    "bbox": [
+      17,
+      243,
+      450,
+      290
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "2. Fixed estimate value.",
+    "bbox": [
+      17,
+      356,
+      245,
+      400
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "3. Line search (Ch. 7).",
+    "bbox": [
+      17,
+      462,
+      236,
+      509
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "具体地",
+    "bbox": [
+      17,
+      568,
+      92,
+      619
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "1. Exact or “best” for $\\phi _ { k } ( \\alpha ) = f \\left( \\pmb { x } _ { k } - \\alpha \\nabla f \\left( \\pmb { x } _ { k } \\right) \\right)$",
+    "bbox": [
+      17,
+      678,
+      492,
+      729
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha_ {k} = \\operatorname * {a r g   m i n} _ {\\alpha \\geqslant 0} \\phi_ {k} (\\alpha)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      19,
+      788,
+      207,
+      862
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "This is called Steepest Descent method.",
+    "bbox": [
+      17,
+      909,
+      392,
+      952
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "**Steepest Descent method 的性质：相邻方向垂直**",
+    "bbox": [
+      13,
+      50,
+      675,
+      109
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha_ {k} = \\arg \\min _ {\\alpha \\geq 0} f (x _ {k} - \\alpha \\nabla f (x _ {k})).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      459,
+      152,
+      640,
+      192
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "令",
+    "bbox": [
+      289,
+      235,
+      309,
+      258
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi (\\alpha) = f (x _ {k} - \\alpha \\nabla f (x _ {k})).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      474,
+      301,
+      624,
+      329
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "由于 $\\alpha _ { k }$ 是内部极小点，所以",
+    "bbox": [
+      289,
+      368,
+      434,
+      400
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi^ {\\prime} (\\alpha_ {k}) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      516,
+      435,
+      584,
+      470
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "利用链式法则",
+    "bbox": [
+      289,
+      509,
+      364,
+      533
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi^ {\\prime} (\\alpha) = - \\nabla f (x _ {k} - \\alpha \\nabla f (x _ {k})) ^ {T} \\nabla f (x _ {k}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      439,
+      572,
+      662,
+      607
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "代入 $\\alpha _ { k }$ ，得到",
+    "bbox": [
+      289,
+      647,
+      366,
+      670
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n- \\nabla f (x _ {k + 1}) ^ {T} \\nabla f (x _ {k}) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      476,
+      709,
+      624,
+      741
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "因此",
+    "bbox": [
+      289,
+      784,
+      320,
+      807
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boxed {\\nabla f (x _ {k + 1}) ^ {T} \\nabla f (x _ {k}) = 0}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      483,
+      850,
+      620,
+      890
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "2. Based on properties of f, choose a fixed value",
+    "bbox": [
+      15,
+      188,
+      520,
+      239
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "small: converges slow",
+    "bbox": [
+      15,
+      309,
+      242,
+      356
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "large: may diverge faster",
+    "bbox": [
+      17,
+      427,
+      275,
+      478
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "convergence eficiency",
+    "bbox": [
+      17,
+      549,
+      247,
+      596
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "3. Several practical line search algorithms",
+    "bbox": [
+      17,
+      666,
+      445,
+      713
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "• Golden section • Newton’s method",
+    "bbox": [
+      19,
+      784,
+      399,
+      831
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "• Fibonacci • Secant method",
+    "bbox": [
+      19,
+      905,
+      322,
+      952
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "**梯度下降法缺点**",
+    "bbox": [
+      13,
+      50,
+      240,
+      113
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "image",
+    "img_path": "images/62ceeaf8b077cf019a04e65014f039f0d30b1191afb6534634534f18e3e2c371.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [
+      "we need $t = O ( 1 / \\epsilon )$ iterations to have $\\| \\nabla f ( x ^ { k } ) \\| \\leq \\epsilon$"
+    ],
+    "bbox": [
+      35,
+      141,
+      476,
+      701
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "作业",
+    "bbox": [
+      15,
+      50,
+      83,
+      109
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "编写一个完整的最速下降算法，",
+    "bbox": [
+      17,
+      250,
+      346,
+      301
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "1. 定义 f(x)",
+    "bbox": [
+      19,
+      368,
+      158,
+      419
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "2. 给出 $\\scriptstyle { \\pmb { x } } ^ { * }$ 的算法",
+    "bbox": [
+      17,
+      490,
+      216,
+      537
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "运行时，输入 f(x) 和 $\\scriptstyle { \\mathbf { { \\mathit { x } } } } _ { 0 }$",
+    "bbox": [
+      17,
+      607,
+      293,
+      658
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "输出 $\\mathbf { \\boldsymbol { x } } ^ { * }$",
+    "bbox": [
+      17,
+      729,
+      105,
+      776
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "补充：共轭梯度法",
+    "bbox": [
+      11,
+      50,
+      273,
+      113
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "https://mp.weixin.qq.com/s/Wr4adP1LYiNHBhYxcr5Wfg?scene=1",
+    "bbox": [
+      15,
+      443,
+      743,
+      494
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Consider  $\\min_{x\\in\\mathbb{R}^{n}}f(x)$ $\\cdot n=1$ $x_{k+1}=x_{k}-\\left(f''(x_{k})\\right)^{-1}f'(x_{k})$ $\\cdot n>1$ $x_{k+1}=x_{k}-\\left(\\nabla^{2}f(x_{k})\\right)^{-1}\\nabla f(x_{k})$\n\nAnother form ① solve  $\\nabla^{2}f(x_{k})d_{k}=-\\nabla f(x_{k})$\n\n② update  $x_{k+1}=x_{k}+d_{k}$\n\nRemark. Do not require  $\\nabla^{2}f(x_{k})>0$  only needs non-singular (invertible).\n\nNamely, Newton's method also works for non-convex optimization problems.\n\nbut may not find local min.",
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Topic 4: Newton’s method",
+    "bbox": [
+      11,
+      98,
+      368,
+      164
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "**Advantages.** Local quadratic convergence and affine invariance.",
+    "bbox": [
+      37,
+      262,
+      830,
+      376
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "**Limitations.** Local convergence requires $\\|x_0-x^*\\|$ to be sufficiently small.",
+    "bbox": [
+      39,
+      525,
+      966,
+      639
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "The Hessian has $O(n^2)$ entries. Direct dense inversion of $\\nabla^2 f(x_k)$ takes $O(n^3)$ operations.",
+    "bbox": [
+      136,
+      650,
+      977,
+      854
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "image",
+    "img_path": "images/369d7bc72a1f557bbf1521fb464a1c745b6d5e236ce125b4e641bc09304502f4.jpg",
+    "content": "",
+    "chart_caption": [
+      "Topic 4: Newton’s method"
+    ],
+    "chart_footnote": [],
+    "bbox": [
+      83,
+      188,
+      532,
+      800
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/afeb3930a399eb19bf37b88cc6fb84f312f28d294ccf10676edfce07b082f7d1.jpg",
+    "content": "",
+    "chart_caption": [
+      "Figure 12.3 The solid line in the left plot is $f ( x ) = ( e ^ { x } - e ^ { - x } ) / ( e ^ { x } + e ^ { - x } )$ The dashed line and the circles indicate the iterates in Newton's method for solving $f ( x ) = 0 .$ starting at ${ \\boldsymbol x } ^ { ( 0 ) } = ( 0 . 8 5 )$ (left) and $x ^ { ( 0 ) } = \\mathrm { ( 1 . 1 5 ) ( r i g h t ) }$ . In"
+    ],
+    "chart_footnote": [],
+    "bbox": [
+      536,
+      192,
+      933,
+      796
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Topic 4: Newton’s method",
+    "bbox": [
+      11,
+      98,
+      368,
+      164
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "At the current iterate $x_k$, approximate $f$ by its quadratic Taylor expansion.",
+    "bbox": [
+      19,
+      243,
+      916,
+      419
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x) \\approx f _ {g} (x; x _ {k}) := f (x _ {k}) + (\\nabla f (x _ {k}), x - x _ {k}) + \\frac {1}{2} (\\nabla^ {2} f (x _ {k}) (x - x _ {k}), x - x _ {k})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      75,
+      419,
+      935,
+      517
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l l} {\\underset {x \\in \\mathbb {R} ^ {n}} {\\min} f (x)} & {\\longrightarrow \\underset {x \\in \\mathbb {R} ^ {n}} {\\min} f _ {\\mathfrak {g}} (x; x _ {k}) \\longrightarrow \\nabla f _ {\\mathfrak {g}} (x _ {k + 1}; x _ {k}) = 0.} \\\\ & {\\quad \\downarrow} \\\\ {\\nabla f _ {\\mathfrak {g}} (x; x _ {k}) = \\nabla f (x _ {k}) + \\nabla^ {2} f (x _ {k}) (x - x _ {k})} & {\\mathrm {Newton^ {\\prime} s method}} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      44,
+      596,
+      838,
+      858
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "image",
+    "img_path": "images/8d1e2a75d9329299d2d87734f013491262e70e181e0e9fa15b13a5ccabee8ff1.jpg",
+    "image_caption": [
+      "Topic 4: Newton’s method"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      139,
+      207,
+      827,
+      937
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "image",
+    "img_path": "images/e5b23da270b0b4195d87ba70007f8f456f4d96ddc3aabe58ca8fa15387960afe.jpg",
+    "content": "",
+    "chart_caption": [
+      "Topic 4: Newton’s method"
+    ],
+    "chart_footnote": [],
+    "bbox": [
+      260,
+      250,
+      732,
+      823
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Topic 4: Newton’s method",
+    "bbox": [
+      11,
+      98,
+      368,
+      164
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "**Convergence Analysis.**",
+    "bbox": [
+      39,
+      223,
+      381,
+      321
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "**Theorem.** Suppose $f\\in C^3$, $\\nabla f(x^*)=0$, and $\\nabla^2 f(x^*)$ is invertible. If $x_0$ is sufficiently close to $x^*$, Newton's method is well defined for all $k$ and $\\|x_{k+1}-x^*\\|\\le C\\|x_k-x^*\\|^2$ for $k=0,1,2,\\ldots$.\n\n**Proof.** Let $F(x)=\\nabla^2 f(x)$. Since $\\det F(x^*)\\ne0$ and $\\det F$ is continuous, there is an $\\varepsilon>0$ such that $\\det F(x)\\ne0$ whenever $\\|x-x^*\\|<\\varepsilon$. Thus $F(x)$ is invertible in that neighborhood.",
+    "bbox": [
+      28,
+      360,
+      975,
+      886
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Furthermore  $\\|F^{-1}(x)\\|\\leqslant C,\\forall\\|x-x^{*}\\|\\leqslant\\varepsilon$ .\n\nAssume  $x_{k}$  satisfies  $\\|x_{k}-x^{*}\\|\\leqslant\\varepsilon$ , then  $F^{-1}(x_{k})$  exists and  $\\|F^{-1}(x_{k})\\|\\leqslant C$ .\n\nThen  $x_{k+1}-x^{*}=x_{k}-x^{*}-(\\nabla^{2}f(x_{k}))^{-1}\\nabla f(x_{k})$ $=\\left(\\nabla^{2}f(x_{k})\\right)^{-1}\\left[\\nabla^{2}f(x_{k})(x_{k}-x^{*})-\\nabla f(x_{k})\\right]$ .\n\nWe apply first order Taylor expansion to  $\\nabla f(x^{*})$  at  $x_{k}$  to get\n\n$\\nabla f(x^{*})=\\nabla f(x_{k})+\\nabla^{2}f(x_{k})(x^{*}-x_{k})+O(\\|x_{k}-x^{*}\\|^{2})$\n\nNote that  $\\nabla f(x^{*})=0$  and the sign change, we have\n\n$\\nabla^{2}f(x_{k})(x_{k}-x^{*})-\\nabla f(x_{k})=O(\\|x_{k}-x^{*}\\|^{2})$ .\n\nTherefore  $\\|x_{k+1}-x^{*}\\|\\leqslant C\\|\\left(\\nabla^{2}f(x_{k})\\right)^{-1}\\|\\|x_{k}-x^{*}\\|^{2}$ $\\leqslant C_{1}\\|x_{k}-x^{*}\\|^{2}$",
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "Topic 4: Newton’s method",
+    "bbox": [
+      13,
+      101,
+      366,
+      160
+    ],
+    "page_idx": 18,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Topic 4: Newton’s method",
+    "bbox": [
+      11,
+      98,
+      368,
+      164
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} \\text { Again   by   choosing } \\varepsilon \\text { sufficiently   small   s.t. } C _ {1} \\varepsilon^ {2} <   \\varepsilon , \\text { we   conclude } \\\\ \\| x _ {k + 1} - x ^ {*} \\| <   \\varepsilon \\text { and } F (x _ {k + 1}) ^ {- 1} \\text { exists   and } \\| F (x _ {k + 1}) ^ {- 1} \\| \\leqslant C. \\\\ \\text { So   if } \\varepsilon \\text { is   small   enough   and } \\| x _ {0} - x ^ {*} \\| <   \\varepsilon , \\text { all } \\| x _ {k} - x ^ {*} \\| <   \\varepsilon \\text { and } \\\\ \\| x _ {k + 1} - x ^ {*} \\| \\leqslant C, \\| x _ {k} - x ^ {*} \\| ^ {2} \\quad \\forall k = 0, 1, 2, \\dots \\\\ \\text { which   implies   the   local   quadratic   convergence. } \\quad \\#. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      19,
+      239,
+      902,
+      858
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "**Modification of Newton's method**",
+    "bbox": [
+      39,
+      180,
+      523,
+      278
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "Newton's method may not be a descent method, i.e. $f(x_{k+1}) > f(x_k)$ is possible (e.g. $x^*$ is a local maximum). Have to restrict to strictly convex functions.\n\nLemma. Assume $\\nabla^2 f(x) > 0, \\forall x$. If $\\nabla f(x_k) \\neq 0$, then Newton's direction $d_k = -(\\nabla^2 f(x_k))^{-1} \\nabla f(x_k)$ is a descent direction in the sense that $f(x_k + \\alpha d_k) < f(x_k)$ for sufficiently small $\\alpha$.",
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "**Proof.** Let $\\phi(\\alpha)=f(x_k+\\alpha d_k)$. Then $\\phi'(\\alpha)=\\nabla f(x_k+\\alpha d_k)^{\\mathsf T}d_k$, and",
+    "bbox": [
+      41,
+      784,
+      860,
+      870
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi'(0)=-\\nabla f(x_k)^{\\mathsf T}[\\nabla^2f(x_k)]^{-1}\\nabla f(x_k)<0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      61,
+      886,
+      783,
+      972
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "For convex functions, we can use the following modification 1. Compute dr $b y$ solving $v ^ { 2 } f ( x _ { k } ) d k = - \\sqrt { f } ( x _ { k } )$ 2. Find $\\alpha _ { k } = \\Delta r g \\min f ( x _ { k } + \\alpha d k )$ $b y$ line search. $U p d a t e$ $x _ { k + 1 } = x _ { k } + \\alpha _ { k } d _ { k }$",
+    "bbox": [
+      35,
+      203,
+      624,
+      498
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/ec493a3ee32bf6d2a6fe74fb44d7d0d5144bb3721ec8a05c530e8a6f8f398ea4.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      119,
+      564,
+      342,
+      870
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/f664fd30d662fc37055813fd172961477947f31d06890632973d078df6b7b656.jpg",
+    "content": "",
+    "chart_caption": [
+      "Figure 12.3 The solid line in the left plot is $f ( x ) = ( e ^ { x } - e ^ { - x } ) / ( e ^ { x } + e ^ { - x } )$ The dashed line and the circles indicate the iterates in Newton's method for solving f(x) = 0. starting at $ \\boldsymbol { x } ^ { ( 0 ) } = \\left( 0 . 8 5 \\right)$ (left) and $x ^ { ( 0 ) } = \\stackrel { \\left( 1 . 1 5 \\right) } { \\underbrace { \\big ( 1 . 1 5 \\big ) } }$ (right). In"
+    ],
+    "chart_footnote": [],
+    "bbox": [
+      339,
+      564,
+      540,
+      870
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "What if  $\\nabla^{2}f$  is not SPD? Note that for non-convex functions, the gradient method  $x_{k+1}=x_{k}-\\alpha_{k}I\\nabla f(x_{k})$  is always a descent method. This motivates the Levenberg-Marquardt modification",
+    "page_idx": 22
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {k + 1} = x _ {k} - \\alpha_ {k} (\\nabla^ {2} f (x _ {k}) + \\mu_ {k} I) ^ {- 1} \\nabla f (x _ {k}),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      249,
+      482,
+      726,
+      564
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "where μn>0 is chosen s.t. f(xk) + μRI > 0 and dk >0 is a step size",
+    "bbox": [
+      41,
+      596,
+      894,
+      678
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "It is a mixture of Newton and gradient methods:",
+    "bbox": [
+      46,
+      725,
+      637,
+      815
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "μk=0. Newton's method.",
+    "bbox": [
+      48,
+      827,
+      366,
+      894
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "μk→+o0. Gradient method.",
+    "bbox": [
+      46,
+      913,
+      417,
+      984
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "作业",
+    "bbox": [
+      13,
+      50,
+      83,
+      109
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "**9.3 目标函数为**",
+    "bbox": [
+      15,
+      152,
+      205,
+      203
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x) = x ^ {\\frac {4}{3}} = (\\sqrt [ 3 ]{x}) ^ {4}, \\quad x \\in \\mathbb {R}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      339,
+      207,
+      655,
+      274
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "显然，函数 f 的全局极小点为 0。",
+    "bbox": [
+      17,
+      309,
+      375,
+      364
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "(a) 利用牛顿法求解这一问题，请写出其迭代公式。",
+    "bbox": [
+      15,
+      376,
+      556,
+      431
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "(b) 证明只要初始点不为 0，牛顿法就不会收敛到 0 （无论初始点与 0 之间的距离有多近）。",
+    "bbox": [
+      17,
+      443,
+      977,
+      498
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "解： (a) 对于 $x \\neq 0$ ，有 $\\begin{array} { r } { f ^ { \\prime } ( x ) = \\frac { 4 } { 3 } x ^ { \\frac { 1 } { 3 } } , \\qquad f ^ { \\prime \\prime } ( x ) = \\frac { 4 } { 9 } x ^ { - \\frac { 2 } { 3 } } . } \\end{array}$",
+    "bbox": [
+      15,
+      501,
+      633,
+      568
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "牛顿法的迭代公式为 $\\begin{array} { r } { x ^ { k + 1 } = x ^ { k } - \\frac { f ^ { \\prime } ( x ^ { k } ) } { f ^ { \\prime \\prime } ( x ^ { k } ) } } \\end{array}$",
+    "bbox": [
+      15,
+      564,
+      452,
+      643
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "代入导数表达式，得到",
+    "bbox": [
+      17,
+      643,
+      267,
+      694
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} x ^ {k + 1} = x ^ {k} - \\frac {\\frac {4}{3} (x ^ {k}) ^ {1 / 3}}{\\frac {4}{9} (x ^ {k}) ^ {- 2 / 3}} \\\\ = x ^ {k} - 3 x ^ {k} = - 2 x ^ {k}. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      357,
+      686,
+      633,
+      878
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "(b) 由 (a) 中的迭代公式，",
+    "bbox": [
+      17,
+      23,
+      291,
+      78
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx ^ {k + 1} = - 2 x ^ {k},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      419,
+      86,
+      573,
+      141
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "可得",
+    "bbox": [
+      17,
+      172,
+      75,
+      223
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boxed {x ^ {k} = (- 2) ^ {k} x ^ {0}}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      412,
+      223,
+      580,
+      301
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "于是",
+    "bbox": [
+      17,
+      372,
+      75,
+      423
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\n| x ^ {k} | = 2 ^ {k} | x ^ {0} |.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      423,
+      431,
+      569,
+      490
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "只要 $x ^ { 0 } \\neq 0$ ，就有",
+    "bbox": [
+      17,
+      568,
+      222,
+      623
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {k \\to \\infty} | x ^ {k} | = \\lim _ {k \\to \\infty} 2 ^ {k} | x ^ {0} | = + \\infty .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      335,
+      631,
+      657,
+      713
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "因此，迭代序列不仅不会收敛到全局极小点 0，反而会不断远离 0。",
+    "bbox": [
+      15,
+      768,
+      726,
+      823
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "这一结论对任意非零初始点 $x ^ { 0 }$ 均成立，即使 $| x ^ { 0 } |$ 任意小，也不例外。",
+    "bbox": [
+      15,
+      886,
+      754,
+      941
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "Topic 5: Quasi-Newton’s method",
+    "bbox": [
+      11,
+      98,
+      452,
+      164
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "**Search directions**",
+    "bbox": [
+      52,
+      231,
+      370,
+      329
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "· Gradient method",
+    "bbox": [
+      52,
+      360,
+      364,
+      458
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Conjugate gradient method",
+    "bbox": [
+      52,
+      470,
+      536,
+      584
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "$N e w t o n ^ { \\prime } s$ method",
+    "bbox": [
+      59,
+      596,
+      373,
+      686
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "$Q u a s i - N e w t o n m e \\tan d$",
+    "bbox": [
+      57,
+      701,
+      485,
+      800
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd _ {k} = - g _ {k}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      615,
+      364,
+      761,
+      462
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd _ {k} = - g _ {k} + \\beta d _ {k - 1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      615,
+      478,
+      869,
+      576
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd _ {k} = - (\\nabla^ {2} f (x _ {k})) ^ {- 1} g _ {k}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      615,
+      588,
+      924,
+      698
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd _ {k} = - H _ {k} g _ {k}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      620,
+      701,
+      827,
+      937
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Topic 5: Quasi-Newton’s method $A l g o r i t h m$ $S + a r t w i t h \\ x _ { 0 } , q _ { 0 } , H _ { 0 }$ $f o r k = 0 . 1 , 2 , \\cdots$ B B $d _ { k } = - H _ { k } g _ { k }$ $\\alpha _ { k } = a r g m i n f ( x _ { k } + \\alpha d k ) _ { j }$ $x _ { k + 1 } = x _ { k } + \\alpha _ { k } d _ { k }$ $g _ { k + 1 } = \\eta f ( x _ { k + 1 } ) ;$ ☆ $U _ { P } d a + e ^ { \\psi } H _ { k + 1 }$ $m a n y \\Delta h o l c e z$ end B",
+    "bbox": [
+      13,
+      98,
+      516,
+      952
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Topic 5: Quasi-Newton’s method",
+    "bbox": [
+      13,
+      98,
+      450,
+      160
+    ],
+    "page_idx": 27,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Construction of Nk B Two consideration ① $H _ { k } \\approx ( \\nabla ^ { 2 } f ( x _ { k } ) ) ^ { - 1 }$ approximation to inverse of Hessian ② Hr gr is efficient to compute. B",
+    "bbox": [
+      22,
+      180,
+      543,
+      411
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Approximation. Recall for 1-d line search, $f ^ { \\prime } ( x _ { k } ) = \\frac { f ^ { \\prime } ( x _ { k } ) - f ^ { \\prime } ( x _ { k - 1 } ) } { x _ { k } - x _ { k - 1 } }$ the quoient only suitable for scalors $\\nabla f ( x _ { k } ) - \\nabla f ( x _ { k - 1 } ) = \\nabla ^ { 2 } f ( 3 ) ( x _ { k } - x _ { k - 1 } )$ by mean value theorem $( \\nabla ^ { 2 } f ( 3 ) ) ^ { - 1 } ( \\nabla f ( x _ { k } ) - \\nabla f ( x _ { k - 1 } ) ) = x _ { k } - x _ { k - 1 }$ △gk-1 △xk-1",
+    "bbox": [
+      28,
+      458,
+      538,
+      874
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "equation",
+    "text": "$$\nB H _ {k + 1} \\Delta g _ {k} = \\Delta x _ {k}\\tag{*}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      165,
+      866,
+      320,
+      925
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Topic 5: Quasi-Newton’s method",
+    "bbox": [
+      13,
+      98,
+      450,
+      164
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Rank One Correction Hk+1 = Hk + 子kJR ZkZk is a nxn matrix with rank 1.",
+    "bbox": [
+      24,
+      200,
+      547,
+      411
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\nH _ {k + 1} = H _ {0}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      573,
+      741,
+      664,
+      858
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Topic 5: Quasi-Newton’s method",
+    "bbox": [
+      13,
+      98,
+      450,
+      160
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\nH _ {k + 1} \\Delta g _ {k} = H _ {k} \\Delta g _ {k} + z _ {k} (z _ {k}, \\Delta g _ {k}) = \\Delta x _ {k}\\tag{1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      48,
+      203,
+      514,
+      325
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\nS _ {0} z _ {k} = \\underbrace {\\frac {\\Delta x _ {k} - H _ {k} \\Delta g _ {k}}{(z _ {k} , \\Delta g _ {k})}} _ {\\text { number }} \\text { still   unknown. }\n$$",
+    "text_format": "latex",
+    "bbox": [
+      37,
+      337,
+      443,
+      521
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "Multiply $w i t h \\Delta g k t o t ( 1 ) t o g e t$",
+    "bbox": [
+      33,
+      560,
+      392,
+      639
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left(H _ {k} \\Delta g _ {k}, \\Delta g _ {k}\\right) + \\quad \\left(z _ {k}, \\Delta g _ {k}\\right) ^ {2} = (\\Delta x _ {k}, \\Delta g _ {k})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      61,
+      650,
+      516,
+      756
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "which implies",
+    "bbox": [
+      39,
+      764,
+      185,
+      839
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r l} {(z _ {k}, \\Delta g _ {k}) ^ {2}} & {= (\\Delta x _ {k}, \\Delta g _ {k}) - (H _ {k} \\Delta g _ {k}, \\Delta g _ {k})} \\\\ & {= (\\Delta x _ {k} - H _ {k} \\Delta g _ {k}, \\Delta g _ {k})} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      229,
+      756,
+      646,
+      952
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "Question: RHs may not be positive! That's why we add ar",
+    "bbox": [
+      44,
+      192,
+      618,
+      258
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "We can skip ak and skip the sgrt to compute (3k, ∆gk). Continue to",
+    "bbox": [
+      46,
+      274,
+      724,
+      345
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "equation",
+    "text": "$$\nz _ {k} z _ {k} ^ {T} = \\frac {(\\Delta x _ {k} - H _ {k} \\Delta g _ {k})}{(\\Delta x _ {k} - H _ {k} \\Delta g _ {k} , \\Delta g _ {k})} \\frac {(\\Delta x _ {k} - H _ {k} \\Delta g _ {k}) ^ {T}}{B}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      152,
+      368,
+      562,
+      568
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "Notational simplification $\\Delta E _ { k } = \\Delta X _ { k } - H _ { k } \\Delta g k$",
+    "bbox": [
+      39,
+      631,
+      562,
+      698
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "$u v ^ { \\tau } = u Q v$ tensor procuct $u \\otimes v = ( u \\otimes u ) ^ { T }$ uu is symmetric",
+    "bbox": [
+      46,
+      705,
+      739,
+      776
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "equation",
+    "text": "$$\nH _ {k + 1} = H _ {k} + \\frac {\\Delta e _ {k} \\otimes \\Delta e _ {k}}{(\\Delta e _ {k} , \\Delta g _ {k})}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      216,
+      815,
+      472,
+      933
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘子法",
+    "bbox": [
+      13,
+      50,
+      339,
+      113
+    ],
+    "page_idx": 31,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "A series of steps by which you could get the answer if you didn’t understand what you were trying to do.",
+    "bbox": [
+      15,
+      321,
+      977,
+      439
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Feynman",
+    "bbox": [
+      880,
+      505,
+      977,
+      556
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "即使你不明白自己在做什么，也能通过一系列步骤得到答案。",
+    "bbox": [
+      17,
+      623,
+      662,
+      678
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "**Video： Lagrange 乘子法 (Constrained Optimization)**",
+    "bbox": [
+      11,
+      50,
+      719,
+      113
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "1. Constrained optimization introduction",
+    "bbox": [
+      17,
+      133,
+      370,
+      172
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=vwUV2IDLP8Q",
+    "bbox": [
+      17,
+      192,
+      481,
+      231
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "2. Lagrange multipliers, using tangency to solve constrained optimization",
+    "bbox": [
+      17,
+      290,
+      642,
+      329
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=yuqB-d5MjZA",
+    "bbox": [
+      17,
+      345,
+      481,
+      388
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "3. Finishing the introduction to Lagrange multiplier example",
+    "bbox": [
+      17,
+      443,
+      536,
+      486
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=aep6lwPqm6I",
+    "bbox": [
+      17,
+      505,
+      479,
+      545
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "4. Meaning of Lagrange multiplier",
+    "bbox": [
+      17,
+      600,
+      315,
+      639
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=m-G3K2GPmEQ",
+    "bbox": [
+      17,
+      658,
+      481,
+      698
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "5. Proof for the meaning of Lagrange multipliers",
+    "bbox": [
+      17,
+      756,
+      437,
+      800
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=b9B2FZ5cqbM",
+    "bbox": [
+      17,
+      811,
+      481,
+      854
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "约 30min",
+    "bbox": [
+      19,
+      913,
+      103,
+      952
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "**问题引入**",
+    "bbox": [
+      15,
+      50,
+      145,
+      109
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "很多极值问题, 目标函数的自变量不能在其定义域上自由变化, 而是要受到某些条件的约束.\n\n例 (1)\n\n要设计一个容积为 V 的长方形无盖水箱, 试问长、宽、高各等于多少时, 可使得表面积最小?\n\n若设长、宽、高各等于 x, y, z, 则\n\n目标函数:  $S = 2z(x + y) + xy$ ;\n\n约束条件: xyz = V.",
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "定义 (极值（最值）)",
+    "bbox": [
+      17,
+      98,
+      209,
+      145
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "设目标函数为",
+    "bbox": [
+      19,
+      156,
+      136,
+      196
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "equation",
+    "text": "$$\ny = f \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right), \\quad \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) \\in D \\subset \\mathbb {R} ^ {n};\n$$",
+    "text_format": "latex",
+    "bbox": [
+      172,
+      203,
+      600,
+      250
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "约束条件为如下一组方程:",
+    "bbox": [
+      17,
+      274,
+      236,
+      317
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\Phi : \\varphi_ {k} (x _ {1}, x _ {2}, \\dots , x _ {n}) = 0, \\quad k = 1, 2, \\dots , m \\quad (m <   n).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      158,
+      360,
+      615,
+      403
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "为简便起见, 记 $P = ( x _ { 1 } , x _ { 2 } , \\cdots , x _ { n } )$ , 并设",
+    "bbox": [
+      19,
+      443,
+      366,
+      486
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\Omega = \\left\\{P \\mid P \\in D, \\varphi_ {k} (P) = 0, k = 1, 2, \\dots , m \\right\\}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      192,
+      525,
+      571,
+      572
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "若存在 $P _ { 0 } \\in \\Omega , \\delta > 0$ , 使得",
+    "bbox": [
+      17,
+      611,
+      242,
+      654
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf \\left(P _ {0}\\right) \\leq f (P), \\quad \\forall P \\in \\Omega \\cap U \\left(P _ {0}; \\delta\\right) (\\text {或} \\forall P \\in \\Omega),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      181,
+      694,
+      587,
+      741
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "则称 $f \\left( P _ { 0 } \\right)$ 是 f(P) 在约束条件 $\\Phi$ 之下的极小值 (或最小值), 称 $P _ { 0 }$ 是相应的极小值点 (或最小值点).",
+    "bbox": [
+      15,
+      780,
+      759,
+      874
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "类似地, 可定义条件极大 (或最大) 值.",
+    "bbox": [
+      17,
+      882,
+      328,
+      925
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "**拉格朗日乘数法**",
+    "bbox": [
+      11,
+      50,
+      242,
+      113
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘数法探源 先从 $n = 2 , m = 1$ 的最简情形说起，即设目标函数与约束条件分别为",
+    "bbox": [
+      15,
+      168,
+      977,
+      286
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "equation",
+    "text": "$$\nz = f (x, y) \\quad {\\text {与}} \\quad \\varphi (x, y) = 0.\\tag{1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      333,
+      301,
+      660,
+      356
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "若由 $\\varphi ( x , y ) = 0$ 确定了隐函数 $y = y ( x )$ , 则使得目标函数成为一元函数 $z = f ( x , y ( x ) )$ ). 再由",
+    "bbox": [
+      15,
+      447,
+      977,
+      564
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\mathrm{d} z}{\\mathrm{d} x} = f _ {x} + f _ {y} \\cdot \\frac {\\mathrm{d} y}{\\mathrm{d} x} = f _ {x} - f _ {y} \\cdot \\frac {\\varphi_ {x}}{\\varphi_ {y}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      293,
+      552,
+      704,
+      662
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "求出稳定点 $P _ { 0 } \\left( x _ { 0 } , y _ { 0 } \\right) = \\left( x _ { 0 } , y \\left( x _ { 0 } \\right) \\right)$ , 在此点处满足",
+    "bbox": [
+      15,
+      682,
+      562,
+      737
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. (f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}) \\right| _ {P _ {0}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      384,
+      792,
+      615,
+      854
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. \\left(f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}\\right) \\right| _ {P _ {0}} = 0, \\quad \\text { i   .   e   .   , } \\quad \\frac {f _ {x}}{f _ {y}} = \\frac {\\varphi_ {x}}{\\varphi_ {y}}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      289,
+      66,
+      708,
+      176
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "而 f 的梯度为 $( f _ { x } , f _ { y } ) , \\varphi$ 的梯度为 $( \\varphi _ { x } , \\varphi _ { y } )$ , 所以 $( f _ { x } , f _ { y } )$ 与 $( \\varphi _ { x } , \\varphi _ { y } )$ 成比例。",
+    "bbox": [
+      15,
+      184,
+      847,
+      243
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "或者说，表示 f 的等值线",
+    "bbox": [
+      15,
+      305,
+      298,
+      356
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x, y) = z _ {0}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      432,
+      372,
+      562,
+      423
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "与曲线 $\\varphi ( x , y ) = 0$ 在点 $P _ { 0 }$ 有公共切线, 见图.",
+    "bbox": [
+      17,
+      450,
+      509,
+      505
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "image",
+    "img_path": "images/771fde2734da9bfcb4f27977904fbf61106e746631c8385ea7d7dfaf5d521749.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      19,
+      552,
+      399,
+      996
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "由此推知: 存在比例常数 $\\lambda _ { 0 } ,$ , 满足 $\\left( f _ { x } \\left( P _ { 0 } \\right) , f _ { y } \\left( P _ { 0 } \\right) \\right) + \\lambda _ { 0 } \\left( \\varphi _ { x } \\left( P _ { 0 } \\right) , \\varphi _ { y } \\left( P _ { 0 } \\right) \\right) = \\left( 0 , 0 \\right)$",
+    "bbox": [
+      15,
+      23,
+      896,
+      78
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "这又表示: 对于函数",
+    "bbox": [
+      15,
+      145,
+      238,
+      196
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL (x, y, \\lambda) = f (x, y) + \\lambda \\varphi (x, y),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      331,
+      211,
+      662,
+      266
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "在点 $( x _ { 0 } , y _ { 0 } , \\lambda _ { 0 } )$ 处恰好满足:",
+    "bbox": [
+      15,
+      290,
+      328,
+      345
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. (f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}) \\right| _ {P _ {0}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      384,
+      356,
+      615,
+      419
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "即",
+    "bbox": [
+      17,
+      490,
+      50,
+      541
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} L _ {x} = f _ {x} (x, y) + \\lambda \\varphi_ {x} (x, y) = 0, \\\\ L _ {y} = f _ {y} (x, y) + \\lambda \\varphi_ {y} (x, y) = 0, \\\\ L _ {\\lambda} = \\varphi (x, y) = 0. \\end{array} \\right.\\tag{2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      317,
+      545,
+      668,
+      733
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "也就是说, (2) 式是函数 $L ( x , y , \\lambda )$ 在其极值点处所满足的必要条件.",
+    "bbox": [
+      15,
+      752,
+      728,
+      803
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "由此产生了一个重要思想:",
+    "bbox": [
+      17,
+      870,
+      295,
+      921
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘数法 对于前面定义中所设的一般目标函数和约束条件组, 应引入辅助函数",
+    "bbox": [
+      15,
+      239,
+      922,
+      290
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} L \\left(x _ {1}, x _ {2}, \\dots , x _ {n}, \\lambda_ {1}, \\lambda_ {2}, \\dots , \\lambda_ {m}\\right) \\\\ = f \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) + \\sum_ {k = 1} ^ {m} \\lambda_ {k} \\varphi_ {k} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right). \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      238,
+      337,
+      754,
+      533
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "称此函数为拉格朗日函数, 其中 $\\lambda _ { 1 } , \\lambda _ { 2 } , \\cdots , \\lambda _ { m }$ 称为拉格朗日乘数.",
+    "bbox": [
+      17,
+      576,
+      715,
+      627
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "**拉格朗日乘数法应用举例**",
+    "bbox": [
+      13,
+      50,
+      368,
+      113
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "例 (1)",
+    "bbox": [
+      19,
+      172,
+      92,
+      231
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "求 $S = 2 ( x z + y z ) + x y$ 在约束条件 $V = x y z$ 下的极值.",
+    "bbox": [
+      17,
+      250,
+      609,
+      301
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "解 此例 以往的解法是从条件式解出显函数, 例如 $\\begin{array} { r } { z = \\frac { V } { x y } } \\end{array}$ , 代入目标函数后, 转而求解",
+    "bbox": [
+      15,
+      407,
+      918,
+      470
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "equation",
+    "text": "$$\nS = \\frac {2 V}{x y} (x + y) + x y\n$$",
+    "text_format": "latex",
+    "bbox": [
+      386,
+      505,
+      611,
+      615
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "的普通极值问题.",
+    "bbox": [
+      17,
+      650,
+      198,
+      705
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "无法将条件式作显化处理时, 此法就无法进行了.",
+    "bbox": [
+      17,
+      772,
+      527,
+      823
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "现在作拉格朗日函数",
+    "bbox": [
+      15,
+      58,
+      242,
+      109
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "并求解以下方程组:",
+    "bbox": [
+      15,
+      219,
+      225,
+      270
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL = 2 (x z + y z) + x y + \\lambda (x y z - V),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      306,
+      125,
+      688,
+      180
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} L _ {x} = 2 z + y + \\lambda y z = 0 \\\\ L _ {y} = 2 z + x + \\lambda x z = 0 \\\\ L _ {z} = 2 (x + y) + \\lambda x y = 0, \\\\ L _ {\\lambda} = x y z - V = 0. \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      342,
+      266,
+      642,
+      529
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "为消去 λ, 将前三式分别乘以 $x , y , z ,$ 则得",
+    "bbox": [
+      17,
+      556,
+      459,
+      611
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} 2 x z + x y = - \\lambda x y z \\\\ 2 y z + x y = - \\lambda x y z \\\\ 2 z (x + y) = - \\lambda x y z \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      375,
+      650,
+      611,
+      847
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "两两相减后, $x = y = 2 z$ . 再代入第四式, 得",
+    "bbox": [
+      15,
+      74,
+      476,
+      125
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx = \\sqrt [ 3 ]{2 V} = y, z = \\sqrt [ 3 ]{2 V} / 2.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      344,
+      176,
+      637,
+      235
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "注 由以上结果还可以得到一个不等式 (这是获得不等式的一种好方法). 那就是具体算出目标函数 (表面积) 的最小值:",
+    "bbox": [
+      15,
+      345,
+      975,
+      466
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "equation",
+    "text": "$$\nS _ {\\mathrm{min}} = 2 \\cdot \\frac {\\sqrt [ 3 ]{2 V}}{2} (\\sqrt [ 3 ]{2 V} + \\sqrt [ 3 ]{2 V}) + (\\sqrt [ 3 ]{2 V}) ^ {2} = 3 \\sqrt [ 3 ]{4 V ^ {2}}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      222,
+      505,
+      772,
+      611
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "于是有 $2 z ( x + y ) + x y \\ge 3 \\sqrt [ 3 ] { 4 V ^ { 2 } }$ , 其中 $V = x y z$ . 消去 V 后便得不等式",
+    "bbox": [
+      15,
+      650,
+      774,
+      709
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "例 (2)",
+    "bbox": [
+      19,
+      62,
+      92,
+      121
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "抛物面 $z = x ^ { 2 } + y ^ { 2 }$ 被平面 x+y +z = 1 截成一个椭圆. 求该椭圆到原点的最长和最短距离.",
+    "bbox": [
+      15,
+      137,
+      977,
+      258
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "解 这个问题的目标函数是 $f ( x , y , z ) = { \\sqrt { x ^ { 2 } + y ^ { 2 } + z ^ { 2 } } }$ 在条件 $z = x ^ { 2 } + y ^ { 2 }$ 及 $x + y + z = 1$ 下的最值问题.",
+    "bbox": [
+      15,
+      360,
+      977,
+      486
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "为了计算方便, 把目标函数改取距离的平方 (这是等价的)，即设",
+    "bbox": [
+      17,
+      549,
+      693,
+      603
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL = x ^ {2} + y ^ {2} + z ^ {2} + \\lambda (x ^ {2} + y ^ {2} - z) + \\mu (x + y + z - 1).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      203,
+      647,
+      788,
+      725
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "求解以下方程组:",
+    "bbox": [
+      17,
+      768,
+      200,
+      819
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. \\begin{array}{l} L _ {x} = 2 x + 2 \\lambda x + \\mu = 0, \\\\ L _ {y} = 2 y + 2 \\lambda y + \\mu = 0, \\\\ L _ {z} = 2 z - \\lambda + \\mu = 0, \\\\ L _ {\\lambda} = x ^ {2} + y ^ {2} - z = 0, \\\\ L _ {\\mu} = x + y + z - 1 = 0. \\end{array} \\right\\} \\Rightarrow \\left\\{ \\begin{array}{r l} & 2 (x + \\lambda x) \\\\ & = 2 (y + \\lambda y) \\\\ & = 2 z - \\lambda . \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      253,
+      141,
+      735,
+      478
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "由此又得 $( 1 + \\lambda ) ( x - y ) = 0 \\Rightarrow x = y$ . 再代入条件式, 继而得到: ( 这里 $\\lambda \\neq - 1$ , 否则将无解)",
+    "bbox": [
+      15,
+      501,
+      980,
+      623
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} {2 x ^ {2} + 2 x - 1 = 0} \\\\ {x = y = \\frac {- 1 \\pm \\sqrt {3}}{2}, z = 1 - (- 1 \\pm \\sqrt {3}) = 2 \\mp \\sqrt {3}} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      238,
+      623,
+      759,
+      807
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "这是拉格朗日函数的稳定点. 由于所求问题存在最大值和最小值, 所以",
+    "bbox": [
+      15,
+      156,
+      754,
+      207
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} x ^ {2} + y ^ {2} + z ^ {2} = \\frac {2 (- 1 \\pm \\sqrt {3}) ^ {2}}{4} + (2 \\mp \\sqrt {3}) ^ {2} \\\\ = \\left\\{ \\begin{array}{l l} \\frac {1}{2} (1 - 2 \\sqrt {3} + 3) + 4 - 4 \\sqrt {3} + 3 = 9 - 5 \\sqrt {3}, \\\\ \\frac {1}{2} (1 + 2 \\sqrt {3} + 3) + 4 + 4 \\sqrt {3} + 3 = 9 + 5 \\sqrt {3}. \\end{array} \\right. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      233,
+      243,
+      746,
+      501
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "故原点至已知曲线上点的最小距离与最大距离分别为",
+    "bbox": [
+      15,
+      541,
+      578,
+      592
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd _ {\\mathrm{min}} = \\sqrt {9 - 5 \\sqrt {3}}, d _ {\\mathrm{max}} = \\sqrt {9 + 5 \\sqrt {3}}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      631,
+      708,
+      713
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "例 (3)",
+    "bbox": [
+      19,
+      0,
+      92,
+      54
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "已知圆柱面",
+    "bbox": [
+      19,
+      66,
+      147,
+      121
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx ^ {2} + y ^ {2} + z ^ {2} - x y - y z - z x - 1 = 0,\\tag{4}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      298,
+      125,
+      695,
+      188
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "它与平面 x+y −z = 0 相交得一椭圆, 试求此椭圆的面积.",
+    "bbox": [
+      17,
+      223,
+      637,
+      282
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "分析",
+    "bbox": [
+      17,
+      380,
+      72,
+      435
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "(i) 如果能求得该椭圆的长、短半轴 a 与 b, 则椭圆面积为 $\\pi a b ;$",
+    "bbox": [
+      17,
+      501,
+      677,
+      560
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "(ii) 由方程 (4) , 此圆柱面关于坐标原点是对称的, 故此圆柱面的中心轴是通过坐标原点的某一直线;",
+    "bbox": [
+      15,
+      619,
+      977,
+      741
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "(iii) 因为所给平面也是通过坐标原点的, 所以此平面上的椭圆截线必以坐标原点为其中心点.",
+    "bbox": [
+      15,
+      807,
+      977,
+      929
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "解 由以上分析, 自原点至椭圆上任意点 (x,y,z) 的距离 $d = { \\sqrt { x ^ { 2 } + y ^ { 2 } + z ^ { 2 } } }$ 之最大、小值,就是该椭圆的长、短半轴.",
+    "bbox": [
+      15,
+      137,
+      977,
+      258
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "(说明: 本例的题型与例 2 相类似, 但在具体计算策略上将有较大差异.)",
+    "bbox": [
+      17,
+      325,
+      761,
+      376
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "设拉格朗日函数为",
+    "bbox": [
+      17,
+      443,
+      218,
+      494
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} L = x ^ {2} + y ^ {2} + z ^ {2} + \\lambda (x + y - z) \\\\ - \\mu \\left(x ^ {2} + y ^ {2} + z ^ {2} - x y - y z - z x - 1\\right) \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      242,
+      537,
+      750,
+      690
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "并令",
+    "bbox": [
+      17,
+      729,
+      72,
+      780
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left[ L _ {x} = 2 x + \\lambda - \\mu (2 x - y - z) = 0, \\right.\\tag{5}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      101,
+      573,
+      160
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL _ {y} = 2 y + \\lambda - \\mu (2 y - z - x) = 0,\\tag{6}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      168,
+      573,
+      223
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL _ {z} = 2 z - \\lambda - \\mu (2 z - x - y) = 0,\\tag{7}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      235,
+      573,
+      286
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL _ {\\lambda} = x + y - z = 0,\\tag{8}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      289,
+      298,
+      456,
+      349
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\lfloor L _ {\\mu} = - \\left(x ^ {2} + y ^ {2} + z ^ {2} - x y - y z - z x - 1\\right) = 0. \\right.\\tag{9}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      282,
+      356,
+      677,
+      419
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "对 (5), (6), (7) 三式分别乘以 $x , y , z$ 后相加, 得到",
+    "bbox": [
+      233,
+      501,
+      759,
+      556
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} 2 \\left(x ^ {2} + y ^ {2} + z ^ {2}\\right) + \\lambda (x + y - z) \\\\ - 2 \\mu \\left(x ^ {2} + y ^ {2} + z ^ {2} - x y - y z - z x\\right) = 0, \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      592,
+      715,
+      756
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "借助 (8),(9) 两式进行化简, 又得",
+    "bbox": [
+      15,
+      101,
+      370,
+      156
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "equation",
+    "text": "$$\nd ^ {2} = x ^ {2} + y ^ {2} + z ^ {2} = \\mu .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      373,
+      203,
+      620,
+      262
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "这说明 $d ^ { 2 }$ 的极值就是这里的 $\\mu$ (即 d 的极值就是 $\\sqrt { \\mu } ~ )$ . 问题便转而去计算 $\\mu .$",
+    "bbox": [
+      15,
+      321,
+      838,
+      376
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "为此先从 (5) −(8) 式消去 λ, 得到一个线性方程组:",
+    "bbox": [
+      17,
+      439,
+      558,
+      494
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l l} (2 - \\mu) x + 2 \\mu y + (2 - \\mu) z = 0 \\\\ 2 \\mu x + (2 - \\mu) y + (2 - \\mu) z = 0 \\\\ x + y - z = 0 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      317,
+      537,
+      671,
+      729
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "它有非零解 (x,y,z) 的充要条件是",
+    "bbox": [
+      17,
+      776,
+      386,
+      827
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left| \\begin{array}{c c c} 2 - \\mu & 2 \\mu & 2 - \\mu \\\\ 2 \\mu & 2 - \\mu & 2 - \\mu \\\\ 1 & 1 & - 1 \\end{array} \\right| = - 3 \\mu^ {2} + 2 0 \\mu - 1 2 = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      245,
+      184,
+      754,
+      376
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "即",
+    "bbox": [
+      17,
+      403,
+      52,
+      450
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mu^ {2} - \\frac {2 0}{3} \\mu + 4 = 0.\\tag{10}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      395,
+      443,
+      596,
+      541
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "由前面讨论知道, 方程 (10) 的两个根 $\\mu _ { 1 } , \\mu _ { 2 }$ 就是 $d ^ { 2 }$ 的最大、小值, 即 $a ^ { 2 }$ 与 $b ^ { 2 } ;$ ; 而 $\\mu _ { 1 } \\mu _ { 2 } = 4$ 于是",
+    "bbox": [
+      15,
+      560,
+      977,
+      678
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "equation",
+    "text": "$$\nS = \\pi a b = \\pi \\sqrt {\\mu_ {1} \\mu_ {2}} = 2 \\pi .\\tag{0.1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      359,
+      694,
+      635,
+      749
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "**说明**",
+    "bbox": [
+      17,
+      125,
+      72,
+      176
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "(i) 一旦由方程 (5) -(9) 能直接求得椭圆的长、短半轴, 那就不必再去计算椭圆的顶点坐标$( x , y , z )$ 了, 这使解题过程简单了许多.",
+    "bbox": [
+      15,
+      243,
+      977,
+      364
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "(ii) 若用解析几何方法来处理本例的问题, 则需要先求出圆柱面的中心轴所在直线 $l : x =$ $y = z ,$ , 再求出纬圆半径 $r = { \\sqrt { \\frac { 2 } { 3 } } }$ 和纬圆面积 $\\begin{array} { r } { A = \\frac { 2 \\pi } { 3 } } \\end{array}$ ; 还有平面 $x + y - z = 0$ 的法线与 l 夹角的余弦",
+    "bbox": [
+      15,
+      427,
+      977,
+      615
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\cos \\theta = \\frac {(1 , 1 , 1) \\cdot (1 , 1 , - 1)}{\\sqrt {3} \\cdot \\sqrt {3}} = \\frac {1}{3}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      320,
+      603,
+      662,
+      717
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "然后根据面积投影关系 $A = S \\cos \\theta$ , 最后求得椭圆面积为 $\\begin{array} { r } { S = \\frac { A } { \\cos { \\theta } } = \\frac { 2 \\pi } { 3 } / \\frac { 1 } { 3 } = 2 \\pi } \\end{array}$",
+    "bbox": [
+      15,
+      737,
+      871,
+      800
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\Gamma : F (x, y) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      412,
+      235,
+      582,
+      290
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "证明: Γ 上任意两个相距最远点处的切线互相平行, 且垂直于这两点间的连线.",
+    "bbox": [
+      17,
+      325,
+      832,
+      380
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "证 由于 Γ 是光滑封闭曲线, 所以满足：",
+    "bbox": [
+      15,
+      482,
+      434,
+      537
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "(i) F 在一个包含 Γ 的开域内有连续的一阶偏导数, 且 $F _ { x } { } ^ { 2 } + F _ { y } ^ { 2 } \\neq 0 ;$",
+    "bbox": [
+      15,
+      600,
+      743,
+      662
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "(ii) 在 Γ 上必有相距最远的点.",
+    "bbox": [
+      17,
+      721,
+      342,
+      776
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "设 $P _ { 0 } \\left( x _ { 0 } , y _ { 0 } \\right) , Q _ { 0 } \\left( u _ { 0 } , v _ { 0 } \\right)$ 为 Γ 上相距最远的两点. 题目转化为：",
+    "bbox": [
+      15,
+      62,
+      690,
+      117
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "求目标函数",
+    "bbox": [
+      17,
+      184,
+      147,
+      235
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x, y, u, v) = (x - u) ^ {2} + (y - v) ^ {2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      320,
+      243,
+      677,
+      301
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "在约束条件",
+    "bbox": [
+      17,
+      341,
+      147,
+      392
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "equation",
+    "text": "$$\nF (x, y) = 0, F (u, v) = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      370,
+      407,
+      626,
+      462
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "之下的极大值 $f \\left( x _ { 0 } , y _ { 0 } , u _ { 0 } , v _ { 0 } \\right)$",
+    "bbox": [
+      17,
+      498,
+      342,
+      552
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "于是由拉格朗日乘数法, 存在 $\\lambda _ { 0 } , \\mu _ { 0 }$ , 使点 $M _ { 0 }$ 成为拉格朗日函数",
+    "bbox": [
+      17,
+      619,
+      701,
+      670
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL = (x - u) ^ {2} + (y - v) ^ {2} + \\lambda F (x, y) + \\mu F (u, v)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      251,
+      721,
+      743,
+      780
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "的稳定点. 从而满足",
+    "bbox": [
+      17,
+      839,
+      236,
+      890
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{r l} 2 (x _ {0} - u _ {0}) + \\lambda_ {0} F _ {x} (x _ {0}, y _ {0}) & = 0 \\\\ 2 (y _ {0} - v _ {0}) + \\lambda_ {0} F _ {y} (x _ {0}, y _ {0}) & = 0 \\\\ - 2 (x _ {0} - u _ {0}) + \\mu_ {0} F _ {u} (u _ {0}, v _ {0}) & = 0 \\\\ - 2 (y _ {0} - v _ {0}) + \\mu_ {0} F _ {v} (u _ {0}, v _ {0}) & = 0 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      309,
+      121,
+      682,
+      384
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "由前两式与后两式分别得到",
+    "bbox": [
+      17,
+      411,
+      315,
+      462
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} (x _ {0} - u _ {0}, y _ {0} - v _ {0}) / / (F _ {x}, F _ {y}) | _ {P _ {0}}, \\\\ (x _ {0} - u _ {0}, y _ {0} - v _ {0}) / / (F _ {u}, F _ {v}) | _ {Q _ {0}} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      326,
+      509,
+      671,
+      650
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "前者表示 $\\overline { { P _ { 0 } Q _ { 0 } } }$ 与 Γ 在 $P _ { 0 }$ 的切线垂直, 后者表示 $\\overline { { P _ { 0 } Q _ { 0 } } }$ 与 Γ 在 $Q _ { 0 }$ 的切线垂直.所以 Γ 在 $P _ { 0 } , Q _ { 0 }$ 两点处的切线互相平行, 且垂直于 $\\overline { { P _ { 0 } Q _ { 0 } } }$",
+    "bbox": [
+      15,
+      690,
+      865,
+      870
+    ],
+    "page_idx": 53
+  }
+]

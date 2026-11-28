@@ -1,0 +1,4400 @@
+[
+  {
+    "type": "text",
+    "text": "今天内容",
+    "bbox": [
+      15,
+      50,
+      145,
+      109
+    ],
+    "page_idx": 1,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "复习上次要点 / 拓展（Ch 5)",
+    "bbox": [
+      41,
+      349,
+      373,
+      403
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "优化 topic 1: Introduction",
+    "bbox": [
+      41,
+      427,
+      339,
+      478
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "优化 topic 2: Conditions",
+    "bbox": [
+      41,
+      505,
+      324,
+      556
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "一维搜索方法",
+    "bbox": [
+      41,
+      584,
+      218,
+      635
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "上次: Elements of Calculus\n5.1 Sequences and Limits\n5.2 Differentiability\n5.3 The Derivative Matrix\n5.4 Differentiation Rules\n5.5 Level Sets and Gradients\n5.6 Taylor Series",
+    "bbox": [
+      15,
+      50,
+      386,
+      854
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "5.1 Sequences and Limits",
+    "bbox": [
+      11,
+      47,
+      439,
+      113
+    ],
+    "page_idx": 3,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "A sequence of real numbers is a function whose domain is the set of natural numbers $1 , 2 , \\ldots , k , \\ldots$ and whose range is contained in R. Thus, a sequence of real numbers can be viewed as a set of numbers $\\{ x _ { 1 } , x _ { 2 } , \\ldots , x _ { k } , \\ldots \\}$ , which is often also denoted as $\\{ x _ { k } \\}$ (or sometimes as $\\{ \\boldsymbol { x } _ { k } \\} _ { k = 1 } ^ { \\infty }$ , to indicate explicitly the range of values that k can take).",
+    "bbox": [
+      81,
+      141,
+      905,
+      396
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "A sequence $\\{ x _ { k } \\}$ is increasing if $x _ { 1 } < x _ { 2 } < \\cdots < x _ { k } \\cdots$ that is, $x _ { k } < x _ { k + 1 }$ for all k. If $x _ { k } \\leq x _ { k + 1 }$ , then we say that the sequence is nondecreasing. Similarly, we can define decreasing and nonincreasing sequences. Nonincreasing or nondecreasing sequences are called monotone sequences",
+    "bbox": [
+      83,
+      400,
+      902,
+      603
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "A number ${ \\boldsymbol { x } } ^ { * } \\in  { \\mathbb { R } }$ is called the limit of the sequence $\\{ x _ { k } \\}$ if for any positive ε there is a number K (which may depend on $\\varepsilon )$ such that for all $k > K$ $| x _ { k } - x ^ { * } | < \\varepsilon ;$ that is, $x _ { k }$ lies between ${ \\boldsymbol x } ^ { * } - \\varepsilon$ and ${ \\boldsymbol { x } } ^ { * } + { \\boldsymbol { \\varepsilon } }$ for all $k > K$ . In this case we write",
+    "bbox": [
+      83,
+      603,
+      905,
+      807
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx ^ {*} = \\lim _ {k \\rightarrow \\infty} x _ {k}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      419,
+      807,
+      567,
+      882
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "or",
+    "bbox": [
+      86,
+      886,
+      116,
+      921
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {k} \\rightarrow x ^ {*}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      441,
+      929,
+      547,
+      980
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits $\\left( \\mathbb { R } ^ { n } \\right)$**",
+    "bbox": [
+      11,
+      50,
+      417,
+      113
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "The notion of a sequence can be extended to sequences with elements in $\\mathbb { R } ^ { n }$ Specifically, a sequence in $\\textstyle \\mathbb { R } ^ { n }$ is a function whose domain is the set of natural numbers $1 , 2 , \\ldots , k , \\ldots$ . and whose range is contained in $\\mathbb { R } ^ { n }$ . We use the notation $\\{ \\pmb { x } ^ { ( 1 ) } , \\pmb { x } ^ { ( 2 ) } , \\ldots \\}$ or $\\{ \\pmb { x } ^ { ( k ) } \\}$ for sequences in $\\mathbb { R } ^ { n }$ . For limits of sequences in $\\mathbb { R } ^ { n }$ , we need to replace absolute values with vector norms. In other words, $\\pmb { x } ^ { * }$ is the limit of $\\{ \\pmb { x } ^ { ( k ) } \\}$ if for any positive ε there is a number K (which may depend on ε) such that for all $k > K , \\| \\pmb { x } ^ { ( k ) } - \\pmb { x } ^ { * } \\| < \\varepsilon$ . As before, if a sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ is convergent, we write $\\begin{array} { r } { \\pmb { x } ^ { * } = \\mathrm { l i m } _ { k  \\infty } \\pmb { x } ^ { ( k ) } } \\end{array}$ or ${ \\pmb x } ^ { ( k ) }  { \\pmb x } ^ { * }$",
+    "bbox": [
+      39,
+      278,
+      949,
+      737
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits (唯一性)**",
+    "bbox": [
+      11,
+      50,
+      474,
+      113
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "**Theorem 5.1 A convergent sequence has only one limit.**",
+    "bbox": [
+      28,
+      133,
+      426,
+      168
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Proof. We prove this result by contradiction. Suppose that a sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ has two different limits, say $\\pmb { x } _ { 1 }$ and ${ \\pmb x } _ { 2 } .$ . Then, we have $\\| { \\pmb x } _ { 1 } - { \\pmb x } _ { 2 } \\| > { \\pmb 0 } .$ . Let",
+    "bbox": [
+      30,
+      192,
+      556,
+      262
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\varepsilon = \\frac {1}{2} \\| \\boldsymbol {x} _ {1} - \\boldsymbol {x} _ {2} \\|.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      233,
+      282,
+      353,
+      349
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "From the definition of a limit, there exist $K _ { 1 }$ and $K _ { 2 }$ such that for $k > K _ { 1 }$ we have $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 1 } \\| < \\varepsilon ,$ and for $k > K _ { 2 }$ we have $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 2 } \\| < \\varepsilon ,$ . Let $K =$ max $\\{ K _ { 1 } , K _ { 2 } \\}$ . Then, $\\mathrm { i f } \\ k > K$ , we have $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 1 } \\| < \\varepsilon$ and $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 2 } \\| < \\varepsilon .$ Adding $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 1 } \\| < \\varepsilon$ and $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } _ { 2 } \\| < \\varepsilon$ yields",
+    "bbox": [
+      30,
+      368,
+      556,
+      505
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {1} \\right\\| + \\left\\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {2} \\right\\| <   2 \\varepsilon .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      183,
+      521,
+      403,
+      564
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Applying the triangle inequality gives",
+    "bbox": [
+      30,
+      588,
+      293,
+      627
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r l} \\| - \\boldsymbol {x} _ {1} + \\boldsymbol {x} _ {2} \\| & = \\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {1} - \\boldsymbol {x} ^ {(k)} + \\boldsymbol {x} _ {2} \\| \\\\ & = \\| (\\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {1}) - (\\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {2}) \\| \\\\ & \\leq \\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {1} \\| + \\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} _ {2} \\|. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      143,
+      643,
+      443,
+      780
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Therefore,",
+    "bbox": [
+      30,
+      803,
+      105,
+      835
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\| - \\boldsymbol {x} _ {1} + \\boldsymbol {x} _ {2} \\| = \\| \\boldsymbol {x} _ {1} - \\boldsymbol {x} _ {2} \\| <   2 \\varepsilon .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      181,
+      835,
+      406,
+      870
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "However, this contradicts the assumption that $\\| { \\pmb x } _ { 1 } - { \\pmb x } _ { 2 } \\| = 2 \\varepsilon$ , which completes the proof. 1",
+    "bbox": [
+      28,
+      886,
+      558,
+      952
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits （有界性）**",
+    "bbox": [
+      11,
+      50,
+      496,
+      113
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "A sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ in $\\mathbb { R } ^ { n }$ is bounded if there exists a number $B \\geq 0$ such that $\\| \\pmb { x } ^ { ( k ) } \\| \\leq \\dot { B }$ for all $k = 1 , 2 , \\ldots$",
+    "bbox": [
+      30,
+      137,
+      593,
+      211
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.2 Every convergent sequence is bounded",
+    "bbox": [
+      30,
+      239,
+      428,
+      274
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Proof. Let $\\{ \\pmb { x } ^ { ( k ) } \\}$ be a convergent sequence with limit ${ \\pmb x } ^ { * } .$ Choose $\\varepsilon = 1$ Then, by definition of the limit, there exists a natural number K such that for all $k > K$",
+    "bbox": [
+      30,
+      301,
+      593,
+      411
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} ^ {*} \\right\\| <   1.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      249,
+      403,
+      377,
+      447
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "By the result of Exercise $^ { 2 . 9 , }$ , we get",
+    "bbox": [
+      46,
+      521,
+      309,
+      556
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\| \\boldsymbol {x} ^ {(k)} \\| - \\| \\boldsymbol {x} ^ {*} \\| \\leq \\| \\boldsymbol {x} ^ {(k)} - \\boldsymbol {x} ^ {*} \\| <   1 \\quad \\text { for   all } k > K.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      147,
+      580,
+      496,
+      623
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Therefore,",
+    "bbox": [
+      46,
+      647,
+      128,
+      682
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\| \\boldsymbol {x} ^ {(k)} \\| <   \\| \\boldsymbol {x} ^ {*} \\| + 1 \\quad \\text { for   all } k > K.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      198,
+      674,
+      445,
+      717
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Letting",
+    "bbox": [
+      46,
+      733,
+      108,
+      768
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\nB = \\max \\left\\{\\| \\boldsymbol {x} ^ {(1)} \\|, \\| \\boldsymbol {x} ^ {(2)} \\|, \\dots , \\| \\boldsymbol {x} ^ {(K)} \\|, \\| \\boldsymbol {x} ^ {*} \\| + 1 \\right\\},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      145,
+      760,
+      496,
+      819
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "we have",
+    "bbox": [
+      48,
+      831,
+      112,
+      862
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\nB \\geq \\| \\boldsymbol {x} ^ {(k)} \\| \\quad \\text { for   all } k,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      240,
+      858,
+      403,
+      901
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "which means that the sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ is bounded.",
+    "bbox": [
+      48,
+      913,
+      410,
+      952
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits （上确界）**",
+    "bbox": [
+      11,
+      47,
+      498,
+      113
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "For a sequence $\\{ x _ { k } \\}$ in R, a number B is called an upper bound if $x _ { k } \\leq B$ for all $k = 1 , 2 , \\ldots$ In this case, we say that $\\{ x _ { k } \\}$ is bounded above. Similarly B is called a lower bound if $x _ { k } \\ge B$ for all $k = 1 , 2 , \\ldots$ . In this case, we say that $\\{ x _ { k } \\}$ is bounded below. Clearly, a sequence is bounded if it is both bounded above and bounded below.",
+    "bbox": [
+      26,
+      152,
+      969,
+      447
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "Any sequence $\\{ x _ { k } \\}$ in R that has an upper bound has a least upper bound (also called the supremum), which is the smallest number B that is an upper bound of $\\{ x _ { k } \\}$ . Similarly, any sequence $\\{ x _ { k } \\}$ in R that has a lower bound has a greatest lower bound (also called the infimum). If B is the least upper bound of the sequence $\\{ x _ { k } \\}$ , then $x _ { k } \\le B$ for all k, and for any $\\varepsilon > 0$ , there exists a number K such that $x _ { K } > B - \\varepsilon$ . An analogous statement applies to the greatest lower bound: If B is the greatest lower bound of $\\{ x _ { k } \\}$ , then $x _ { k } \\ge B$ for all k, and for any $\\varepsilon > 0$ , there exists a number K such that $x _ { K } < B + \\varepsilon$",
+    "bbox": [
+      26,
+      450,
+      969,
+      921
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits （单调有界必收敛）**",
+    "bbox": [
+      11,
+      137,
+      624,
+      200
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "**Theorem 5.3 Every monotone bounded sequence in R is convergent. 口**",
+    "bbox": [
+      46,
+      243,
+      704,
+      286
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Proof. We prove the theorem for nondecreasing sequences. The proof for nonincreasing sequences is analogous.",
+    "bbox": [
+      46,
+      321,
+      704,
+      400
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Let $\\{ x _ { k } \\}$ be a bounded nondecreasing sequence in R and $x ^ { * }$ the least upper bound. Fix a number $\\varepsilon > 0$ . Then, there exists a number K such that $x _ { K } > x ^ { * } - \\varepsilon$ . Because $\\{ x _ { k } \\}$ is nondecreasing, for any $k \\geq K$",
+    "bbox": [
+      46,
+      403,
+      704,
+      529
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {k} \\geq x _ {K} > x ^ {*} - \\varepsilon .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      293,
+      560,
+      456,
+      603
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Also, because $x ^ { * }$ is an upper bound of $\\{ x _ { k } \\}$ , we have",
+    "bbox": [
+      46,
+      635,
+      505,
+      678
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {k} \\leq x ^ {*} <   x ^ {*} + \\varepsilon .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      295,
+      713,
+      454,
+      752
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "Therefore, for any $k \\geq K$",
+    "bbox": [
+      46,
+      788,
+      273,
+      831
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left| x _ {k} - x ^ {*} \\right| <   \\varepsilon ,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      315,
+      831,
+      437,
+      874
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "which means that $x _ { k } \\to x ^ { * }$",
+    "bbox": [
+      46,
+      890,
+      286,
+      933
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "**5.1 Sequences and Limits （收敛序列的子序列必收敛）**",
+    "bbox": [
+      11,
+      98,
+      750,
+      160
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.4 Consider a convergent sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ with limit $\\scriptstyle { \\pmb x } ^ { * }$ . Then, any subsequence of $\\{ \\pmb { x } ^ { ( k ) } \\}$ also converges to ${ \\pmb x } ^ { * }$ □",
+    "bbox": [
+      30,
+      192,
+      693,
+      278
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Proof. Let $\\{ \\pmb { x } ^ { ( m _ { k } ) } \\}$ be a subsequence of $\\{ \\pmb { x } ^ { ( k ) } \\}$ , where $\\{ m _ { k } \\}$ is an increasing sequence of natural numbers. Observe that $m _ { k } \\ge k$ for all $k = 1 , 2 , \\dots$ . To show this, first note that $m _ { 1 } \\geq 1$ because $m _ { 1 }$ is a natural number. Next, we proceed by induction by assuming that $m _ { k } \\ge k .$ Then, we have $m _ { k + 1 } > m _ { k } \\geq$ $k ,$ which implies that $m _ { k + 1 } \\geq k + 1$ . Therefore, we have shown that $m _ { k } \\ge k$ for all $k = 1 , 2 , \\ldots$",
+    "bbox": [
+      30,
+      305,
+      693,
+      556
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Let $\\varepsilon > 0$ be given. Then, by definition of the limit, there exists K such that $\\| \\pmb { x } ^ { ( k ) } - \\pmb { x } ^ { * } \\| < \\varepsilon$ for any $k > K$ .Because $m _ { k } \\ge k$ , we also have $\\| \\pmb { x } ^ { ( m _ { k } ) } - \\pmb { x } ^ { * } \\| < \\varepsilon$ for any $k > K$ . This means that",
+    "bbox": [
+      30,
+      556,
+      693,
+      682
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {k \\rightarrow \\infty} \\boldsymbol {x} ^ {(m _ {k})} = \\boldsymbol {x} ^ {*}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      705,
+      439,
+      776
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "It turns out that any bounded sequence contains a convergent subsequence. This result is called the Bolzano-Weierstrass theorem (see $[ 2 , { \\mathfrak { p } } , 7 0 ] )$",
+    "bbox": [
+      30,
+      874,
+      690,
+      960
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Consider a function $\\pmb { f } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ and a point $\\pmb { x } _ { 0 } \\in \\mathbb { R } ^ { n }$ . Suppose that there exists $f ^ { * }$ such that for any convergent sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ with limit ${ \\mathbf { \\mathit { x } } } _ { 0 } ,$ we have",
+    "bbox": [
+      46,
+      188,
+      679,
+      305
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {k \\rightarrow \\infty} \\boldsymbol {f} (\\boldsymbol {x} ^ {(k)}) = \\boldsymbol {f} ^ {*}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      282,
+      301,
+      443,
+      364
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "Then, we use the notation",
+    "bbox": [
+      46,
+      380,
+      269,
+      419
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {\\boldsymbol {x} \\rightarrow \\boldsymbol {x} _ {0}} \\boldsymbol {f} (\\boldsymbol {x})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      317,
+      419,
+      408,
+      474
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "to represent the limit $\\pmb { f } ^ { * }$",
+    "bbox": [
+      46,
+      494,
+      256,
+      533
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "It turns out that $\\pmb { f }$ is continuous at $\\pmb { x } _ { 0 }$ if and only if for any convergent sequence $\\{ \\pmb { x } ^ { ( k ) } \\}$ with limit $\\scriptstyle { \\pmb x } _ { 0 } .$ , we have",
+    "bbox": [
+      46,
+      533,
+      679,
+      615
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {k \\rightarrow \\infty} f (x ^ {(k)}) = f \\left(\\lim _ {k \\rightarrow \\infty} x ^ {(k)}\\right) = f (x _ {0})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      200,
+      639,
+      527,
+      725
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "(see $[ 2 , \\mathrm { p } . 1 3 7 ] )$ . Therefore, using the notation introduced above, the function $\\pmb { f }$ is continuous at $\\scriptstyle { \\pmb { x } } _ { 0 }$ if and only if",
+    "bbox": [
+      48,
+      752,
+      679,
+      835
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {\\boldsymbol {x} \\rightarrow \\boldsymbol {x} _ {0}} \\boldsymbol {f} (\\boldsymbol {x}) = \\boldsymbol {f} (\\boldsymbol {x} _ {0}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      862,
+      448,
+      921
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "**矩阵的极限**",
+    "bbox": [
+      15,
+      184,
+      136,
+      231
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "We say that a sequence $\\left\\{ A _ { k } \\right\\}$ of m × n matrices converges to the $m \\times n$ matrix A if",
+    "bbox": [
+      35,
+      305,
+      849,
+      407
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {k \\rightarrow \\infty} \\| \\boldsymbol {A} - \\boldsymbol {A} _ {k} \\| = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      333,
+      407,
+      554,
+      482
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Lemma 5.1 Let $\\pmb { A } \\in \\mathbb { R } ^ { n \\times n }$ . Then, $\\scriptstyle \\operatorname* { l i m } _ { k \\to \\infty } A ^ { k } = O$ if and only if the eigenvalues of A satisfy $| \\lambda _ { i } ( A ) | < 1 , i = 1 , . . . , n$ □",
+    "bbox": [
+      35,
+      517,
+      852,
+      623
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "Proof. To prove this theorem, we use the Jordan form (see, e.g., [47]). Specifically, it is well known that any square matrix is similar to the Jordan form: There exists a nonsingular T such that",
+    "bbox": [
+      35,
+      658,
+      852,
+      811
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {T} \\boldsymbol {A} \\boldsymbol {T} ^ {- 1} = \\operatorname{diag} \\left[ \\boldsymbol {J} _ {m _ {1}} (\\lambda_ {1}), \\dots , \\boldsymbol {J} _ {m _ {s}} (\\lambda_ {1}), \\boldsymbol {J} _ {n _ {1}} (\\lambda_ {2}), \\dots , \\boldsymbol {J} _ {t _ {\\nu}} (\\lambda_ {q}) \\right] \\triangleq \\boldsymbol {J},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      90,
+      843,
+      796,
+      909
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "5.2 Differentiability",
+    "bbox": [
+      13,
+      101,
+      267,
+      160
+    ],
+    "page_idx": 12,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Differential calculus is based on the idea of approximating an arbitrary function by an affine function. A function $\\mathcal { A } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ is affine if there exists a linear function $\\mathcal { L } : \\mathbb { R } ^ { n } \\longrightarrow \\mathbb { R } ^ { m }$ and a vector $\\pmb { y } \\in \\mathbb { R } ^ { m }$ such that",
+    "bbox": [
+      28,
+      188,
+      512,
+      282
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathcal {A} (\\boldsymbol {x}) = \\mathcal {L} (\\boldsymbol {x}) + \\boldsymbol {y}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      211,
+      301,
+      328,
+      333
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "for every $\\pmb { x } \\in \\mathbb { R } ^ { n }$ . Consider a function $\\pmb { f } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ and a point $\\pmb { x } _ { 0 } \\in \\mathbb { R } ^ { n }$ We wish to find an affine function $\\boldsymbol { A }$ that approximates $\\pmb { f }$ near the point $x _ { 0 } .$ First, it is natural to impose the condition",
+    "bbox": [
+      28,
+      356,
+      509,
+      450
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathcal {A} (\\boldsymbol {x} _ {0}) = \\boldsymbol {f} (\\boldsymbol {x} _ {0}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      218,
+      466,
+      320,
+      501
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Because $\\mathcal { A } ( \\pmb { x } ) = \\mathcal { L } ( \\pmb { x } ) + \\pmb { y }$ we obtain $\\pmb { y } = \\pmb { f } ( \\pmb { x } _ { 0 } ) - \\pmb { \\mathcal { L } } ( \\pmb { x } _ { 0 } )$ . By the linearity of ${ \\mathcal { L } } ,$",
+    "bbox": [
+      28,
+      521,
+      512,
+      584
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathcal {L} (\\boldsymbol {x}) + \\boldsymbol {y} = \\mathcal {L} (\\boldsymbol {x}) - \\mathcal {L} (\\boldsymbol {x} _ {0}) + \\boldsymbol {f} (\\boldsymbol {x} _ {0}) = \\mathcal {L} (\\boldsymbol {x} - \\boldsymbol {x} _ {0}) + \\boldsymbol {f} (\\boldsymbol {x} _ {0}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      90,
+      580,
+      448,
+      615
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Hence, we may write",
+    "bbox": [
+      28,
+      627,
+      165,
+      658
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathcal {A} (\\boldsymbol {x}) = \\mathcal {L} (\\boldsymbol {x} - \\boldsymbol {x} _ {0}) + \\boldsymbol {f} (\\boldsymbol {x} _ {0}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      181,
+      682,
+      359,
+      713
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "Next. we require that $\\pmb { A } ( \\pmb { x } )$ approaches $\\pmb { f } ( \\pmb { x } )$ faster than x approaches ${ \\pmb x } _ { 0 } ;$ that ${ \\bf i s } ,$",
+    "bbox": [
+      28,
+      733,
+      512,
+      796
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {\\boldsymbol {x} \\rightarrow \\boldsymbol {x} _ {0}, \\boldsymbol {x} \\in \\Omega} \\frac {\\| \\boldsymbol {f} (\\boldsymbol {x}) - \\mathcal {A} (\\boldsymbol {x}) \\|}{\\| \\boldsymbol {x} - \\boldsymbol {x} _ {0} \\|} = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      174,
+      792,
+      366,
+      858
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "The conditions above on $\\boldsymbol { A }$ ensure that $\\boldsymbol { A }$ approximates $^ f$ near $\\scriptstyle \\mathbf { x } _ { 0 }$ in the sense that the error in the approximation at a given point is \"small\" compared with the distance of the point from $\\scriptstyle { \\pmb { x } } _ { 0 }$",
+    "bbox": [
+      28,
+      866,
+      512,
+      960
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.3 The Derivative Matrix",
+    "bbox": [
+      13,
+      98,
+      456,
+      160
+    ],
+    "page_idx": 13,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Any linear transformation from R\" to $\\mathbb { R } ^ { m }$ , and in particular the derivative L $\\operatorname { o f } f : \\mathbb { R } ^ { n } \\to \\mathbb { R } ^ { m }$ . can be represented by an m × n matrix. To find the matrix representation L of the derivative $\\mathcal { L } \\cot \\mathfrak { a }$ differentiable function $\\pmb { f } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ we use the natural basis $\\{ e _ { 1 } , \\ldots , e _ { n } \\}$ for R\". Consider the vectors",
+    "bbox": [
+      24,
+      172,
+      366,
+      258
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {x} _ {j} = \\boldsymbol {x} _ {0} + t \\boldsymbol {e} _ {j}, \\quad j = 1, \\dots , n.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      128,
+      274,
+      262,
+      298
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "By the definition of the derivative, we have",
+    "bbox": [
+      24,
+      309,
+      220,
+      333
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {t \\rightarrow 0} \\frac {\\boldsymbol {f} (\\boldsymbol {x} _ {j}) - (t \\boldsymbol {L e} _ {j} + \\boldsymbol {f} (\\boldsymbol {x} _ {0}))}{t} = \\mathbf {0}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      121,
+      341,
+      269,
+      388
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "for $j = 1 , \\ldots , n$ This means that",
+    "bbox": [
+      22,
+      427,
+      174,
+      450
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lim _ {t \\rightarrow 0} \\frac {\\boldsymbol {f} (\\boldsymbol {x} _ {j}) - \\boldsymbol {f} (\\boldsymbol {x} _ {0})}{t} = \\boldsymbol {L e} _ {j}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      132,
+      462,
+      251,
+      505
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "for $j = 1 , \\dotsc , n ,$ But $\\pmb { L e _ { j } }$ is the jth column of the matrix L. On the other hand, the vector x, differs from $\\scriptstyle { \\pmb { x } } _ { j }$ $\\scriptstyle { \\pmb { x } } _ { 0 }$ only in the jth coordinate, and in tha coordinate the difference is just the number t. Therefore, the left side of the preceding equation is the partial derivative",
+    "bbox": [
+      19,
+      517,
+      364,
+      607
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial \\boldsymbol {f}}{\\partial x _ {j}} (\\boldsymbol {x} _ {0}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      169,
+      615,
+      214,
+      666
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Because vector limits are computed by taking the limit of each coordinate function, it follows that if",
+    "bbox": [
+      22,
+      678,
+      364,
+      725
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {f} (\\boldsymbol {x}) = \\left[ \\begin{array}{c} f _ {1} (\\boldsymbol {x}) \\\\ \\vdots \\\\ f _ {m} (\\boldsymbol {x}) \\end{array} \\right],\n$$",
+    "text_format": "latex",
+    "bbox": [
+      150,
+      733,
+      236,
+      827
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "then",
+    "bbox": [
+      22,
+      839,
+      48,
+      862
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial \\boldsymbol {f}}{\\partial x _ {j}} (\\boldsymbol {x} _ {0}) = \\left[ \\begin{array}{c} \\frac {\\partial f _ {1}}{\\partial x _ {j}} (\\boldsymbol {x} _ {0}) \\\\ \\vdots \\\\ \\frac {\\partial f _ {m}}{\\partial x _ {j}} (\\boldsymbol {x} _ {0}) \\end{array} \\right],\n$$",
+    "text_format": "latex",
+    "bbox": [
+      139,
+      854,
+      249,
+      949
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "**5.3 The Derivative Matrix $\\left( 2 / 4 \\right)$**",
+    "bbox": [
+      11,
+      98,
+      456,
+      160
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.5 If a function $f : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ is differentiable at $\\scriptstyle { \\pmb x } _ { 0 }$ , then the derivative of f at $\\pmb { x } _ { 0 }$ is determined uniquely and is represented by the m × n derivative matrix $D f ( { \\pmb x } _ { 0 } )$ . The best affine approximation to $\\pmb { f }$ near $\\scriptstyle { \\pmb x } _ { 0 }$ is then given by",
+    "bbox": [
+      26,
+      188,
+      766,
+      380
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathcal {A} (\\boldsymbol {x}) = \\boldsymbol {f} \\left(\\boldsymbol {x} _ {0}\\right) + D \\boldsymbol {f} \\left(\\boldsymbol {x} _ {0}\\right) \\left(\\boldsymbol {x} - \\boldsymbol {x} _ {0}\\right),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      229,
+      376,
+      562,
+      427
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "in the sense that",
+    "bbox": [
+      28,
+      450,
+      196,
+      494
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {f} (\\boldsymbol {x}) = \\mathcal {A} (\\boldsymbol {x}) + \\boldsymbol {r} (\\boldsymbol {x})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      293,
+      494,
+      496,
+      545
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "and $\\begin{array} { r } { \\operatorname* { l i m } _ { x  x _ { 0 } } \\| r ( { \\pmb x } ) \\| / \\| { \\pmb x } - { \\pmb x } _ { 0 } \\| = 0 } \\end{array}$ . The columns of the derivative matrix $D f ( { \\pmb x } _ { 0 } )$ are vector partial derivatives. The vector",
+    "bbox": [
+      19,
+      611,
+      766,
+      705
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial \\boldsymbol {f}}{\\partial x _ {j}} (\\boldsymbol {x} _ {0})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      350,
+      733,
+      439,
+      839
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "is a tangent vector at $\\pmb { x } _ { 0 }$ to the curve f obtained by varying only the jth coordinate of x. □",
+    "bbox": [
+      19,
+      862,
+      766,
+      960
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "If $f : \\mathbb { R } ^ { n } \\to \\mathbb { R }$ is differentiable, then the function $\\nabla f$ defined by",
+    "bbox": [
+      50,
+      192,
+      509,
+      227
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\nabla f (\\boldsymbol {x}) = \\left[ \\begin{array}{c} \\frac {\\partial f}{\\partial x _ {1}} (\\boldsymbol {x}) \\\\ \\vdots \\\\ \\frac {\\partial f}{\\partial x _ {n}} (\\boldsymbol {x}) \\end{array} \\right] = D f (\\boldsymbol {x}) ^ {\\top}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      194,
+      247,
+      421,
+      396
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "is called the gradient of $f .$ . The gradient is a function from $\\mathbb { R } ^ { n }$ to $\\mathbb { R } ^ { n }$ , and can be pictured as a vector field, by drawing the arrow representing $\\nabla f ( { \\pmb x } )$ so that its tail starts at x.",
+    "bbox": [
+      30,
+      415,
+      584,
+      517
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Given $f : \\mathbb { R } ^ { n }  \\mathbb { R } ,$ , if $\\nabla f$ is differentiable, we say that $f$ is twice differentiable, and we write the derivative of $\\nabla f$ as",
+    "bbox": [
+      33,
+      517,
+      584,
+      588
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD ^ {2} f = \\left[ \\begin{array}{c c c c} \\frac {\\partial^ {2} f}{\\partial x _ {1} ^ {2}} & \\frac {\\partial^ {2} f}{\\partial x _ {2} \\partial x _ {1}} & \\dots & \\frac {\\partial^ {2} f}{\\partial x _ {n} \\partial x _ {1}} \\\\ \\frac {\\partial^ {2} f}{\\partial x _ {1} \\partial x _ {2}} & \\frac {\\partial^ {2} f}{\\partial x _ {2} ^ {2}} & \\dots & \\frac {\\partial^ {2} f}{\\partial x _ {n} \\partial x _ {2}} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ \\frac {\\partial^ {2} f}{\\partial x _ {1} \\partial x _ {n}} & \\frac {\\partial^ {2} f}{\\partial x _ {2} \\partial x _ {n}} & \\dots & \\frac {\\partial^ {2} f}{\\partial x _ {n} ^ {2}} \\end{array} \\right].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      156,
+      607,
+      459,
+      815
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "(The notation $\\frac { \\partial ^ { 2 } f } { \\partial x _ { i } \\partial x _ { j } }$ represents taking the partial derivative of f with respect to $x _ { j }$ first, then with respect to $\\left| x _ { i \\cdot } \\right.$ The matrix $D ^ { 2 } f ( { \\pmb x } )$ is called the Hessian matrix of $f$ at ${ \\mathbf { } } x ,$ and is often also denoted ${ \\pmb F } ( { \\pmb x } )$",
+    "bbox": [
+      30,
+      835,
+      584,
+      960
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "Note that the Hessian matrix of a function $f : \\mathbb { R } ^ { n } \\to \\mathbb { R }$ at x is symmetric if f is twice continuously differentiable at x. This is a well-known result from calculus called Clairaut's theorem or Schwarz's theorem. However, if the second partial derivatives of f are not continuous, then there is no guarantee that the Hessian is symmetric, as shown in the following well-known example",
+    "bbox": [
+      30,
+      211,
+      951,
+      501
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "Example 5.1Consider the function",
+    "bbox": [
+      33,
+      541,
+      481,
+      596
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (\\boldsymbol {x}) = \\left\\{ \\begin{array}{l l} x _ {1} x _ {2} (x _ {1} ^ {2} - x _ {2} ^ {2}) / (x _ {1} ^ {2} + x _ {2} ^ {2}) & \\text { if } \\boldsymbol {x} \\neq \\boldsymbol {0} \\\\ 0 & \\text { if } \\boldsymbol {x} = \\boldsymbol {0}. \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      220,
+      635,
+      757,
+      788
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "5.4 Differentiation Rules",
+    "bbox": [
+      13,
+      101,
+      331,
+      156
+    ],
+    "page_idx": 17,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "We now introduce the chain rule for differentiating the composition $g ( \\pmb { f } ( t ) )$ of a function $\\pmb { f } : \\mathbb { R }  \\mathbb { R } ^ { n }$ and a function $g : \\mathbb { R } ^ { n } \\to \\mathbb { R } .$",
+    "bbox": [
+      28,
+      172,
+      417,
+      227
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.6 Let $g : \\mathcal { D }  \\mathbb { R }$ be differentiable on an open set $\\mathcal { D } \\subset \\mathbb { R } ^ { n }$ , and let $\\pmb { f } : ( a , b )  \\mathcal { D }$ be differentiable on $( a , b )$ . Then. the composite functior $h : ( a , b )  \\mathbb { R }$ given by $h ( t ) = g ( f ( t ) )$ is differentiable on $( a , b )$ , and",
+    "bbox": [
+      28,
+      239,
+      417,
+      321
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\nh ^ {\\prime} (t) = D g (\\boldsymbol {f} (t)) D \\boldsymbol {f} (t) = \\nabla g (\\boldsymbol {f} (t)) ^ {\\top} \\left[ \\begin{array}{c} f _ {1} ^ {\\prime} (t) \\\\ \\vdots \\\\ f _ {n} ^ {\\prime} (t) \\end{array} \\right].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      105,
+      329,
+      339,
+      435
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Proof. By definition,",
+    "bbox": [
+      28,
+      486,
+      139,
+      513
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\nh ^ {\\prime} (t) = \\lim _ {s \\rightarrow t} \\frac {h (s) - h (t)}{s - t} = \\lim _ {s \\rightarrow t} \\frac {g (\\boldsymbol {f} (s)) - g (\\boldsymbol {f} (t))}{s - t}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      101,
+      525,
+      342,
+      576
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "if the limit exists. By Theorem 5.5 we write",
+    "bbox": [
+      28,
+      588,
+      253,
+      615
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng (\\boldsymbol {f} (s)) - g (\\boldsymbol {f} (t)) = D g (\\boldsymbol {f} (t)) (\\boldsymbol {f} (s) - \\boldsymbol {f} (t)) + r (s),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      94,
+      631,
+      348,
+      662
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "where lin $\\iota _ { \\vartheta \\longrightarrow t } r ( s ) / ( s - t ) = 0 .$ Therefore,",
+    "bbox": [
+      28,
+      674,
+      238,
+      701
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {h (s) - h (t)}{s - t} = D g (\\boldsymbol {f} (t)) \\frac {\\boldsymbol {f} (s) - \\boldsymbol {f} (t)}{s - t} + \\frac {r (s)}{s - t}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      110,
+      717,
+      335,
+      768
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Letting $s \\to t$ yields",
+    "bbox": [
+      22,
+      807,
+      128,
+      835
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\nh ^ {\\prime} (t) = \\lim _ {s \\rightarrow t} D g (\\boldsymbol {f} (t)) \\frac {\\boldsymbol {f} (s) - \\boldsymbol {f} (t)}{s - t} + \\frac {r (s)}{s - t} = D g (\\boldsymbol {f} (t)) D \\boldsymbol {f} (t).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      66,
+      847,
+      368,
+      901
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "Next, we present the product rule. Let $\\pmb { f } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ and $\\pmb { \\mathscr { g } } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ be two differentiable functions. Define the function h : $\\mathbb { R } ^ { n } \\to \\mathbb { R }$ by $h ( { \\pmb x } ) =$ $\\pmb { f } ( \\pmb { x } ) ^ { \\top } \\pmb { g } ( \\pmb { x } )$ . Then, h is also differentiable and",
+    "bbox": [
+      24,
+      188,
+      589,
+      298
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD h (\\boldsymbol {x}) = \\boldsymbol {f} (\\boldsymbol {x}) ^ {\\top} D \\boldsymbol {g} (\\boldsymbol {x}) + \\boldsymbol {g} (\\boldsymbol {x}) ^ {\\top} D \\boldsymbol {f} (\\boldsymbol {x}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      161,
+      317,
+      450,
+      360
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "We end this section with a list of some useful formulas from multivariable calculus. In each case, we compute the derivative with respect to x. Let $\\pmb { A } \\in \\mathbb { R } ^ { m \\times n }$ be a given matrix and $\\pmb { y } \\in \\mathbb { R } ^ { m }$ a given vector. Then,",
+    "bbox": [
+      24,
+      384,
+      589,
+      494
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} D (\\boldsymbol {y} ^ {\\top} \\boldsymbol {A} \\boldsymbol {x}) = \\boldsymbol {y} ^ {\\top} \\boldsymbol {A} \\\\ D (\\boldsymbol {x} ^ {\\top} \\boldsymbol {A} \\boldsymbol {x}) = \\boldsymbol {x} ^ {\\top} (\\boldsymbol {A} + \\boldsymbol {A} ^ {\\top}) \\quad \\text { if } m = n. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      165,
+      513,
+      448,
+      607
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "It follows from the first formula above that if $\\boldsymbol { y } \\in \\mathbb { R } ^ { n }$ , then",
+    "bbox": [
+      24,
+      631,
+      459,
+      670
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD (\\boldsymbol {y} ^ {\\top} \\boldsymbol {x}) = \\boldsymbol {y} ^ {\\top}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      249,
+      690,
+      366,
+      737
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "It follows from the second formula above that if $\\pmb { Q }$ is a symmetric matrix, then",
+    "bbox": [
+      24,
+      760,
+      589,
+      831
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD (\\boldsymbol {x} ^ {\\top} \\boldsymbol {Q} \\boldsymbol {x}) = 2 \\boldsymbol {x} ^ {\\top} \\boldsymbol {Q}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      231,
+      827,
+      384,
+      870
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "In particular,",
+    "bbox": [
+      24,
+      886,
+      130,
+      921
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD (\\boldsymbol {x} ^ {\\top} \\boldsymbol {x}) = 2 \\boldsymbol {x} ^ {\\top}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      245,
+      913,
+      370,
+      956
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "5.5 Level Sets and Gradients",
+    "bbox": [
+      11,
+      98,
+      492,
+      160
+    ],
+    "page_idx": 19,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "The level set of a function $f : \\mathbb { R } ^ { n } \\to \\mathbb { R }$ at level c is the set of points",
+    "bbox": [
+      33,
+      200,
+      704,
+      250
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\nS = \\{\\boldsymbol {x}: f (\\boldsymbol {x}) = c \\}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      313,
+      286,
+      514,
+      337
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "For $f : \\mathbb { R } ^ { 2 }  \\mathbb { R } ,$ we are usually interested in S when it is a curve. For $f : \\mathbb { R } ^ { 3 }  \\mathbb { R } .$ the sets S most often considered are surfaces.",
+    "bbox": [
+      33,
+      372,
+      794,
+      470
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/55064e99d2c246657ba2dd5c3918384ecebd5159d62592524a0886bb927c9224.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      86,
+      568,
+      375,
+      917
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/2e3922145526e7c8e23403b37be4f71d3c3aff84dc6ad2f7f6d17ac59eed97db.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      456,
+      600,
+      754,
+      854
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Example 5.2 Consider the following real-valued function on $\\mathbb { R } ^ { 2 }$",
+    "bbox": [
+      28,
+      200,
+      593,
+      243
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (\\boldsymbol {x}) = 1 0 0 (x _ {2} - x _ {1} ^ {2}) ^ {2} + (1 - x _ {1}) ^ {2}, \\quad \\boldsymbol {x} = [ x _ {1}, x _ {2} ] ^ {\\top}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      132,
+      270,
+      584,
+      325
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "The function above is called Rosenbrock's function. A plot of the function f is shown in Figure 5.2. The level sets of f at levels 0.7, 7, 70, 200, and 700 are depicted in Figure 5.3. These level sets have a particular shape resembling",
+    "bbox": [
+      28,
+      352,
+      690,
+      482
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/81440128280ebcdbe9e4d75e8ae93ac716979a69e315ed7ed5ea58240117940d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      75,
+      627,
+      320,
+      905
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/317c1ce7f9e7474840459090c48b86d9fb42b0828e9952895b39a625c8e43da6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      428,
+      603,
+      644,
+      913
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/898a21f324d5f7839b1d84a7b64f24dc62d6f3b7bd9c44236114a45fea202a98.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      331,
+      192,
+      657,
+      631
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "To say that a point $\\scriptstyle { \\pmb x } _ { 0 }$ is on the level set $s$ at level c means that $\\pmb { f } ( \\pmb { x } _ { 0 } ) =$ c. Now suppose that there is a curve $\\gamma$ lying in $s$ and parameterized by a continuously differentiable function $\\pmb { g } : \\mathbb { R }  \\mathbb { R } ^ { n }$ . Suppose also that $g ( t _ { 0 } ) = \\pmb { x } _ { 0 }$ and $D \\pmb { g } ( t _ { 0 } ) = \\pmb { v } \\neq \\mathbf { 0 }$ , so that v is a tangent vector to $\\gamma$ at $\\pmb { x } _ { 0 }$ (see Figure 5.4) Applying the chain rule to the function $h ( t ) = f ( \\pmb { g } ( t ) )$ at $t _ { 0 }$ gives",
+    "bbox": [
+      227,
+      686,
+      781,
+      866
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "equation",
+    "text": "$$\nh ^ {\\prime} (t _ {0}) = D f (\\boldsymbol {g} (t _ {0})) D \\boldsymbol {g} (t _ {0}) = D f (\\boldsymbol {x} _ {0}) \\boldsymbol {v}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      364,
+      886,
+      642,
+      929
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "But since γ lies on $S _ { \\epsilon }$ we have",
+    "bbox": [
+      227,
+      952,
+      450,
+      992
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "5.6 Taylor Series",
+    "bbox": [
+      11,
+      101,
+      236,
+      160
+    ],
+    "page_idx": 22,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "演示：https://www.geogebra.org/m/rfdkjwpx",
+    "bbox": [
+      15,
+      188,
+      540,
+      239
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.8 Taylor's Theorem. Assume that a function $f : \\mathbb { R } \\to \\mathbb { R }$ is m times continuously differentiable $( i . e . , f \\in \\mathcal { C } ^ { m } )$ on an interval [a, b]. Denote $h = b - a$ . Then,",
+    "bbox": [
+      50,
+      313,
+      962,
+      486
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (b) = f (a) + \\frac {h}{1 !} f ^ {(1)} (a) + \\frac {h ^ {2}}{2 !} f ^ {(2)} (a) + \\dots + \\frac {h ^ {m - 1}}{(m - 1) !} f ^ {(m - 1)} (a) + R _ {m},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      90,
+      517,
+      920,
+      639
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "(called Taylor's formula) where $\\boldsymbol { f } ^ { ( i ) }$ is the ith derivative of f, and",
+    "bbox": [
+      55,
+      682,
+      836,
+      745
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "equation",
+    "text": "$$\nR _ {m} = \\frac {h ^ {m} (1 - \\theta) ^ {m - 1}}{(m - 1) !} f ^ {(m)} (a + \\theta h) = \\frac {h ^ {m}}{m !} f ^ {(m)} (a + \\theta^ {\\prime} h),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      181,
+      772,
+      830,
+      901
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "with $\\theta , \\theta ^ { \\prime } \\in ( 0 , 1 )$",
+    "bbox": [
+      55,
+      933,
+      264,
+      992
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "Theorem 5.9 If a function $\\pmb { f } : \\mathbb { R } ^ { n }  \\mathbb { R } ^ { m }$ is differentiable on an open set $\\Omega \\subset \\mathbb { R } ^ { n }$ , then for any pair of points $\\pmb { x } , \\pmb { y } \\in \\Omega$ , there exists a matrix M such that",
+    "bbox": [
+      26,
+      270,
+      955,
+      439
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {f} (\\boldsymbol {x}) - \\boldsymbol {f} (\\boldsymbol {y}) = M (\\boldsymbol {x} - \\boldsymbol {y}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      328,
+      443,
+      655,
+      509
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "The mean value theorem follows from Tavlor's theorem (for the case where $m = 1 )$ applied to each component of f. It is easy to see that M is a matrix whose rows are the rows of $_ { D f }$ evaluated at points that lie on the line segment joining x and y (these points may differ from row to row).",
+    "bbox": [
+      26,
+      631,
+      955,
+      870
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "Topic 1: Introduction",
+    "bbox": [
+      11,
+      98,
+      487,
+      164
+    ],
+    "page_idx": 24,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "⋆ Problem",
+    "bbox": [
+      30,
+      188,
+      167,
+      239
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {\\boldsymbol {x} \\in \\Omega} f (\\boldsymbol {x})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      470,
+      321,
+      571,
+      396
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "$f \\colon$ objective function",
+    "bbox": [
+      41,
+      403,
+      286,
+      454
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "● $\\Omega \\subset \\mathbb { R } ^ { n }$ : feasible set / constraint set",
+    "bbox": [
+      41,
+      470,
+      445,
+      521
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "max f(x) can be changed to min −f(x)",
+    "bbox": [
+      64,
+      600,
+      485,
+      658
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "**⋆ Optimization**",
+    "bbox": [
+      30,
+      733,
+      220,
+      784
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "1. Modeling: Practical problems → Optimization problems",
+    "bbox": [
+      61,
+      800,
+      708,
+      854
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "2. Algorithms: Methods to solve",
+    "bbox": [
+      61,
+      866,
+      430,
+      917
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "3. Software: Implement",
+    "bbox": [
+      64,
+      933,
+      364,
+      984
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "⋆ Types of Optimization Problems",
+    "bbox": [
+      28,
+      188,
+      331,
+      227
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Constrained vs. Non-Constrained $\\pmb { x } \\in \\Omega$ $\\mathbf { x } \\in \\mathbb { R } ^ { n }$ , i.e., x is free",
+    "bbox": [
+      35,
+      235,
+      439,
+      329
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Convex vs. nonconvex: in the convex case, both $f$ and $\\Omega$ are convex.",
+    "bbox": [
+      35,
+      337,
+      339,
+      427
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Smooth vs. nonsmooth: $\\nabla f$ and $\\partial f$, respectively.\n\nOne-dimensional ($\\mathbb R$) vs. multidimensional ($\\mathbb R^n$).",
+    "bbox": [
+      35,
+      435,
+      344,
+      580
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "illustration motivation Harder due to infinite directions understanding",
+    "bbox": [
+      66,
+      615,
+      490,
+      800
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/6815f0793e39a3ffad652e9f643757234e5d2d08e565fedd8ec5204492d26e4e.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      94,
+      803,
+      604,
+      933
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "Topic 1: Introduction",
+    "bbox": [
+      24,
+      50,
+      309,
+      109
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Example 1. $\\mathrm { m i n } _ { x \\in [ 0 , 5 ] } f ( x )$ $f ( x ) = x ^ { 3 } - 6 x ^ { 2 } + 9 x + 1$",
+    "bbox": [
+      15,
+      133,
+      596,
+      196
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "image",
+    "img_path": "images/f1238a4b37eb8dc1c95b463b5c65c6645cc64f0c126a7371b87fb273f0e810c4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      399,
+      258,
+      596,
+      545
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "This is a 1-d smooth, non-convex, and constrained optimization",
+    "bbox": [
+      17,
+      643,
+      668,
+      690
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "sol. (only outline, not detailed solution)",
+    "bbox": [
+      15,
+      760,
+      423,
+      811
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "critical pts: $f ^ { \\prime } ( x ) = 0 , \\quad x = 1 \\quad \\mathsf { o r } \\quad x = 3$",
+    "bbox": [
+      15,
+      878,
+      461,
+      929
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "Topic 1: Introduction",
+    "bbox": [
+      13,
+      50,
+      298,
+      113
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Question: how about the case $f ^ { \\prime \\prime } ( x ) = 0 ?$",
+    "bbox": [
+      282,
+      200,
+      715,
+      258
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Can we conclude the answer is $x = 3 ?$",
+    "bbox": [
+      15,
+      392,
+      412,
+      443
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "No! This is a constrained opt. problem. Check",
+    "bbox": [
+      15,
+      509,
+      501,
+      564
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "1. $x = 3 \\in \\Omega = [ 0 , 5 ] ,$",
+    "bbox": [
+      17,
+      631,
+      245,
+      686
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "2. compare with values on boundary: f(0), f(5)",
+    "bbox": [
+      15,
+      752,
+      509,
+      803
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "The final answer is $\\textstyle \\operatorname* { m i n } _ { x \\in [ 0 , 5 ] } f ( x ) = 1$ , and is achieved at $x = 0 , 3$",
+    "bbox": [
+      17,
+      937,
+      710,
+      996
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "Topic 1: Introduction",
+    "bbox": [
+      13,
+      50,
+      295,
+      113
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Example 2.",
+    "bbox": [
+      17,
+      137,
+      143,
+      188
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} f (x, y) = (x - 1) ^ {2} + (y - 1) ^ {2} \\\\ \\min _ {(x, y) \\in \\mathbb {R} ^ {2}} f (x, y) \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      342,
+      215,
+      651,
+      384
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "image",
+    "img_path": "images/2022c928c8fa37f781098c0d8dc77c7be7f276ea123a197840b653192cb721c0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      392,
+      486,
+      604,
+      709
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Critical pts:",
+    "bbox": [
+      17,
+      843,
+      143,
+      898
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l l} \\frac {\\partial f}{\\partial x} (x, y) = 0, & 2 (x - 1) = 0 \\quad \\Rightarrow \\quad x = 1 \\\\ \\frac {\\partial f}{\\partial y} (x, y) = 0, & 2 (y - 1) = 0 \\quad \\Rightarrow \\quad y = 1 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      147,
+      800,
+      635,
+      945
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "Second order conditions. 1-d: $f ^ { \\prime \\prime } ( x ) > 0$",
+    "bbox": [
+      33,
+      215,
+      306,
+      250
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "2-d: Hessian matrix",
+    "bbox": [
+      33,
+      258,
+      178,
+      290
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\nabla^ {2} f = \\left( \\begin{array}{c c} \\frac {\\partial^ {2} f}{\\partial x ^ {2}} & \\frac {\\partial^ {2} f}{\\partial y \\partial x} \\\\ \\frac {\\partial^ {2} f}{\\partial x \\partial y} & \\frac {\\partial^ {2} f}{\\partial y ^ {2}} \\end{array} \\right), \\text { formally } \\nabla^ {2} f \\succ 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      178,
+      360,
+      452,
+      454
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "For a symmetric matrix $A = { \\binom { a _ { 1 1 } \\quad a _ { 1 2 } } { a _ { 2 1 } \\quad a _ { 2 2 } } }$",
+    "bbox": [
+      17,
+      494,
+      286,
+      592
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA \\succ 0 \\text {   if   } (u, v) A \\binom{u}{v} > 0 \\forall (u, v) \\in \\mathbb {R} ^ {2},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      178,
+      611,
+      452,
+      705
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "i.e., $\\alpha _ { 1 1 } u ^ { 2 } + 2 a _ { 1 2 } u v + a _ { 2 2 } v ^ { 2 } > 0 ,$ ∀u, v",
+    "bbox": [
+      17,
+      725,
+      284,
+      764
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "特殊值: Set $v = 0 , u = 1 \\quad  \\quad a _ { 1 1 } > 0$",
+    "bbox": [
+      17,
+      803,
+      282,
+      835
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\text { Set   } u = 0, v = 1 \\quad \\rightarrow \\quad a _ {2 2} > 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      72,
+      847,
+      284,
+      878
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\det (A) = a _ {1 1} a _ {2 2} - a _ {1 2} ^ {2} > 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      917,
+      194,
+      952
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "$2 \\times 2$ symmetric $A \\succ 0 \\mathrm { ~ i f ~ } a _ { 1 1 }$ and $\\operatorname* { d e t } ( A ) > 0$",
+    "bbox": [
+      17,
+      180,
+      392,
+      223
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "A can be better viewed as $A = Q ^ { T } \\Lambda Q$ , where $\\Lambda = \\left( \\begin{array} { c c } { { \\lambda _ { 1 } } } & { { 0 } } \\\\ { { 0 } } & { { \\lambda _ { 2 } } } \\end{array} \\right)$ and Q consists of corresponding eigenvectors, and $Q ^ { T } Q = I$",
+    "bbox": [
+      15,
+      258,
+      781,
+      423
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA \\succ 0 \\Leftrightarrow \\lambda_ {1} > 0, \\lambda_ {2} > 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      19,
+      470,
+      222,
+      517
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA \\not \\asymp 0 \\left\\{ \\begin{array}{l} \\lambda_ {1} \\leq 0, \\lambda_ {2} \\leq 0 \\\\ \\lambda_ {1} \\lambda_ {2} \\leq 0 (+, -) \\quad \\text {   saddle   pt   } \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      549,
+      335,
+      690
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "image",
+    "img_path": "images/0aed8d3973239c37ae3608cb69b93fb069f46476b79d18562090b58517480d56.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      331,
+      760,
+      465,
+      847
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "Notation. $f : \\mathbb { R } ^ { n } \\to \\mathbb { R } \\quad \\pmb { x } \\in \\mathbb { R } ^ { n } , \\quad \\pmb { x } = ( x _ { 1 } , x _ { 2 } , . . . , x _ { n } )$",
+    "bbox": [
+      17,
+      184,
+      498,
+      227
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\nD f \\triangleq (\\frac {\\partial f}{\\partial x _ {1}}, \\frac {\\partial f}{\\partial x _ {2}},..., \\frac {\\partial f}{\\partial x _ {n}}), \\quad \\nabla f = (D f) ^ {T} = \\left( \\begin{array}{c} \\frac {\\partial f}{\\partial x _ {1}} \\\\ ... \\\\ \\frac {\\partial f}{\\partial x _ {n}} \\end{array} \\right)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      270,
+      472,
+      447
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "特例: 1-d, $f ^ { \\prime } ( x )$ is the slope of the tangent line $\\textstyle { \\frac { \\partial f } { \\partial x _ { n } } }$ at x",
+    "bbox": [
+      15,
+      490,
+      520,
+      549
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/e6eb9443acf8aebe31866b3284d6102b2cbde88fc3391dfdc1e8f2c6f9848f91.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      264,
+      615,
+      357,
+      745
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/8aabd5e8d369f2eef2ad22598c28f2e27df15d5143c7a39817c61eeb08ce4960.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      390,
+      615,
+      476,
+      733
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\vec {n} = (- f ^ {\\prime} (x), 1)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      267,
+      749,
+      339,
+      780
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n(x, y) \\rightarrow (x, y, f (x, y))\n$$",
+    "text_format": "latex",
+    "bbox": [
+      481,
+      635,
+      593,
+      674
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "a parametriation",
+    "bbox": [
+      483,
+      674,
+      587,
+      713
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\vec {t} = (1, f ^ {\\prime} (x))\n$$",
+    "text_format": "latex",
+    "bbox": [
+      269,
+      780,
+      339,
+      815
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\vec {t} _ {1} = \\frac {\\partial \\vec {Y}}{\\partial x} = (1, 0, \\partial_ {x} f)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      395,
+      741,
+      512,
+      784
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\vec {t} _ {2} = \\frac {\\partial \\vec {r}}{\\partial y} = (0, 1, \\partial_ {y} f)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      395,
+      780,
+      509,
+      823
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\vec {n} = \\vec {t} _ {1} \\times \\vec {t} _ {2} = (- \\partial_ {x} f, - \\partial_ {y} f, 1)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      392,
+      827,
+      558,
+      862
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "$\\begin{array} { r } { \\boldsymbol { H } = \\nabla ^ { 2 } f = ( \\frac { \\partial ^ { 2 } f } { \\partial x _ { i } \\partial x _ { j } } ) . \\mathsf { A s } \\frac { \\partial ^ { 2 } f } { \\partial x _ { i } \\partial x _ { j } } = \\frac { \\partial ^ { 2 } f } { \\partial x _ { j } \\partial x _ { i } } , \\nabla ^ { 2 } } \\end{array}$ is symmetric",
+    "bbox": [
+      17,
+      898,
+      543,
+      968
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "Example 3. min f(x, y) s.t. $x + y = 3$ x,y",
+    "bbox": [
+      19,
+      172,
+      260,
+      219
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x, y) = (x - 1) ^ {2} + (y - 1) ^ {2}, \\quad \\Omega = \\{(x, y) \\in \\mathbb {R} ^ {2} | x + y = 3 \\}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      17,
+      247,
+      397,
+      282
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "分析：This is a 2-d smooth, convex and constrained optimization.",
+    "bbox": [
+      17,
+      321,
+      421,
+      352
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "image",
+    "img_path": "images/8856a537e8bc6721df4bb9165d4fa84975368c416bfba3fc5bd330fb024ce481.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      249,
+      400,
+      359,
+      568
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Level set $S _ { c } = \\{ { \\pmb x } : \\quad f ( { \\pmb x } ) = c \\}$",
+    "bbox": [
+      19,
+      635,
+      218,
+      670
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Level set $S _ { c }$ is a curve in $\\mathbb { R } ^ { 2 }$",
+    "bbox": [
+      19,
+      705,
+      194,
+      737
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Graph of f $( { \\pmb x } , f ( { \\pmb x } ) ) \\in \\mathbb { R } ^ { 3 }$ is a surface in $\\mathbb { R } ^ { 3 }$",
+    "bbox": [
+      19,
+      776,
+      304,
+      811
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "Non-constrained minimum is at (1, 1) red pt $\\nabla f ( 1 , 1 ) = 0$",
+    "bbox": [
+      17,
+      850,
+      373,
+      882
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "With an equality constraint, the minimum is changed to brown where $\\nabla f \\neq 0$",
+    "bbox": [
+      17,
+      921,
+      492,
+      952
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "For this problem, we can eliminate y to get a 1-d non-constraint smooth and convex opt problem.",
+    "bbox": [
+      15,
+      188,
+      977,
+      239
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "equation",
+    "text": "$$\ny = 3 - x \\quad \\tilde {f} (x) \\triangleq f (x, 3 - x) = (x - 1) ^ {2} + (x - 2) ^ {2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      216,
+      364,
+      777,
+      427
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\tilde {f} ^ {\\prime} (x) = 0, \\mathrm{so} x = \\frac {3}{2}, y = \\frac {3}{2} \\tilde {f} ^ {\\prime \\prime} (x) = 4 > 0 \\forall x\n$$",
+    "text_format": "latex",
+    "bbox": [
+      240,
+      545,
+      754,
+      647
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "$\\begin{array} { r } { x = \\frac { 3 } { 2 } } \\end{array}$ is a local minimum, and as $\\tilde { f }$ is convex, it is a global min. So min $f ( x , y )$ s.t. $x + y = 3$ is ${ \\frac { 1 } { 2 } } ,$ , and the minimum pt $\\bigl ( \\frac { 3 } { 2 } , \\frac { 3 } { 2 } \\bigr )$",
+    "bbox": [
+      15,
+      705,
+      977,
+      835
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "Fact: for a convex function, a local minimum is also a global one (to be proved soon)",
+    "bbox": [
+      15,
+      894,
+      891,
+      949
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "level sets and gradient\n\n$S_c = \\{\\pmb{x} | f(\\pmb{x}) = c\\}$. This is a smooth curve for most $c$.\n\nHow to represent/describe a curve $f(\\pmb{x}) = c$? Parametrization.\n\n$g: \\mathbb{R} \\to \\mathbb{R}^n g(t) = (x(t), y(t))$ in $\\mathbb{R}^2$ $h: \\mathbb{R} \\to \\mathbb{R} h(t) \\triangleq f(g(t))$ $h(t) = c$ by definition. So $h'(t) = 0$\n\nBy chain rule, $h'(t) = \\nabla f(g(t)) \\cdot g'(t)$. So for a pt $\\pmb{x_0} \\in S_c$, we have $\\nabla f(\\pmb{x_0}) \\cdot \\pmb{v} = 0$ where $\\pmb{v}$ is a tangent vector of $S_c$ at $\\pmb{x_0}$.\n\nTheorem. $\\nabla f(\\pmb{x_0}) \\perp \\pmb{v}$, $\\forall \\pmb{v}$ tangent vector at $\\pmb{x_0}$ of the level set $S_c$ for $c = f(\\pmb{x_0})$ $\\nabla f(\\pmb{x})$ is the direction of maximum rate of increase of $f$ at $\\pmb{x}$ $-\\nabla f(\\pmb{x})$ is the direction of maximum rate of decrease of $f$ at $\\pmb{x}$ $-\\nabla f(x)$: steepest descent direction",
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "**⋆ Examples**",
+    "bbox": [
+      28,
+      184,
+      130,
+      219
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "4. Rosenbrock function $f ( x _ { 1 } , x _ { 2 } ) = 1 0 0 ( x _ { 2 } - { x _ { 1 } } ^ { 2 } ) ^ { 2 } + ( 1 - x _ { 1 } ) ^ { 2 }$",
+    "bbox": [
+      50,
+      227,
+      498,
+      266
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {\\boldsymbol {x} \\in \\mathbb {R} ^ {2}} f\n$$",
+    "text_format": "latex",
+    "bbox": [
+      337,
+      321,
+      388,
+      376
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "non-constrained, smooth, but non-convex",
+    "bbox": [
+      50,
+      384,
+      346,
+      419
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "$\\nabla f ( { \\pmb x } ) = \\left( ^ { - 4 0 0 x _ { 1 } ( x _ { 2 } - { x _ { 1 } } ^ { 2 } ) - 2 ( 1 - x _ { 1 } ) } \\right)$ , critical point (1, 1)",
+    "bbox": [
+      50,
+      415,
+      505,
+      513
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "equation",
+    "text": "$$\nH (\\boldsymbol {x}) = \\nabla^ {2} f (\\boldsymbol {x}) = \\left( \\begin{array}{c c} 1 2 0 0 x _ {1} ^ {2} - 4 0 0 x _ {2} + 2 & - 4 0 0 x _ {1} \\\\ - 4 0 0 x _ {1} & 2 0 0 \\end{array} \\right)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      52,
+      513,
+      432,
+      611
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "$H ( 1 , 1 ) = \\left( \\begin{array} { c c } { { 8 0 2 } } & { { - 4 0 0 } } \\\\ { { - 4 0 0 } } & { { 2 0 0 } } \\end{array} \\right)$ , so (1, 1) is a local minimum.",
+    "bbox": [
+      52,
+      611,
+      454,
+      709
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "(1, 1) is also a global minimum. It is inside a long, narrow, parabolic shaped flab valley.",
+    "bbox": [
+      50,
+      709,
+      657,
+      745
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "image",
+    "img_path": "images/e54cdac29c824dd1ab7c2812247decd2951fef8bf9665b415a42c55b4b5b2f98.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      236,
+      752,
+      350,
+      929
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "image",
+    "img_path": "images/d9878a473871a6d49cc21940a7565cc6f8f7db30b8ed936a65354adaf2e96c07.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      ""
+    ],
+    "content": "",
+    "bbox": [
+      381,
+      745,
+      492,
+      917
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "**6.1 Consider the problem**",
+    "bbox": [
+      52,
+      215,
+      377,
+      270
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l l} \\text { minimize } & f (\\boldsymbol {x}) \\\\ \\text { subject   to } & \\boldsymbol {x} \\in \\Omega , \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      392,
+      313,
+      624,
+      447
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "where $f \\in { \\mathcal { C } } ^ { 2 }$ . For each of the following specifications for $\\Omega , { \\pmb x } ^ { * }$ , and $f , { \\mathrm { d e } } -$ termine if the given point ${ \\pmb x } ^ { * }$ is: (i) definitely a local minimizer; (ii) definitely not a local minimizer; or (iii) possibly a local minimizer.",
+    "bbox": [
+      50,
+      486,
+      964,
+      662
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "b. $\\begin{array} { r l } & { f : \\mathbb { R } ^ { 2 }  \\mathbb { R } , \\Omega = \\{ \\pmb { x } = [ \\pmb { x } _ { 1 } , \\pmb { x } _ { 2 } ] ^ { \\top } : x _ { 1 } \\geq 1 , \\pmb { x } _ { 2 } \\geq 2 \\} , \\pmb { x } ^ { * } = [ 1 , 2 ] ^ { \\top } } \\\\ & { \\mathrm { g r a d i e n t ~ } \\nabla f ( \\pmb { x } ^ { * } ) = [ 1 , 0 ] ^ { \\top } . } \\end{array}$ , and",
+    "bbox": [
+      19,
+      768,
+      973,
+      905
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "**习题**",
+    "bbox": [
+      15,
+      101,
+      81,
+      160
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "**6.1 Consider the problem**",
+    "bbox": [
+      41,
+      227,
+      260,
+      266
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l l} \\text { minimize } & f (\\boldsymbol {x}) \\\\ \\text { subject   to } & \\boldsymbol {x} \\in \\Omega , \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      294,
+      426,
+      384
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "where $f \\in { \\mathcal { C } } ^ { 2 }$ . For each of the following specifications for $\\Omega , { \\pmb x } ^ { * }$ , and $f ,$ determine if the given point ${ \\pmb x } ^ { * }$ is: (i) definitely a local minimizer; (ii) definitely not a local minimizer; or (iii) possibly a local minimizer.",
+    "bbox": [
+      41,
+      411,
+      655,
+      529
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "C. $f : \\mathbb { R } ^ { 2 }  \\mathbb { R } , \\Omega = \\lbrace x = \\lbrace x _ { 1 } , x _ { 2 } \\rbrace ^ { \\top } : x _ { 1 } \\geq 0 , x _ { 2 } \\geq 0 \\rbrace , x ^ { * } = [ 1 , 2 ] ^ { \\top }$ , gradient $\\nabla f ( { \\pmb x } ^ { * } ) = [ 0 , 0 ] ^ { \\top }$ , and Hessian $\\pmb { F } ( \\pmb { x } ^ { * } ) = \\pmb { I }$ (identity matrix).",
+    "bbox": [
+      30,
+      607,
+      653,
+      694
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "d. $f : \\mathbb { R } ^ { 2 }  \\mathbb { R } , \\Omega = \\{ \\pmb { x } = \\{ x _ { 1 } , x _ { 2 } \\} ^ { \\top } : x _ { 1 } \\geq 1 , x _ { 2 } \\geq 2 \\} , \\pmb { x } ^ { * } = \\{ 1 , 2 \\} ^ { \\top }$ , gradient $\\nabla f ( \\pmb { x } ^ { * } ) = [ 1 , 0 ] ^ { \\top }$ , and Hessian",
+    "bbox": [
+      28,
+      713,
+      653,
+      800
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {F} (\\boldsymbol {x} ^ {*}) = \\left[ \\begin{array}{c c} 1 & 0 \\\\ 0 & - 1 \\end{array} \\right].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      823,
+      439,
+      933
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "**知识点、重点、难点**",
+    "bbox": [
+      13,
+      50,
+      304,
+      113
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "**知识点**",
+    "bbox": [
+      19,
+      215,
+      105,
+      274
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "**优化问题的一般形式：**",
+    "bbox": [
+      41,
+      352,
+      320,
+      407
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {\\boldsymbol {x} \\in \\Omega} f (\\boldsymbol {x})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      465,
+      419,
+      573,
+      494
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "其中 f(x) 为目标函数，Ω 为约束集合。",
+    "bbox": [
+      64,
+      517,
+      525,
+      576
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "优化问题的主要分类：有约束 / 无约束、凸 / 非凸、光滑 / 非光滑。",
+    "bbox": [
+      41,
+      600,
+      860,
+      658
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "局部最小点与全局最小点的概念。",
+    "bbox": [
+      41,
+      678,
+      454,
+      733
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "梯度（Gradient）与 Hessian 矩阵在多维函数中的几何意义。",
+    "bbox": [
+      41,
+      756,
+      750,
+      815
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "**知识点、重点、难点**",
+    "bbox": [
+      13,
+      50,
+      304,
+      113
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "**重点**",
+    "bbox": [
+      17,
+      137,
+      79,
+      192
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "优化问题的核心在于通过一阶条件 $\\nabla f(x)=0$ 寻找候选极值点，并利用二阶条件（Hessian 的正定性）判断其为极小点；凸函数中局部最小即为全局最小，而含约束问题则常可通过变量消元化为无约束形式。",
+    "bbox": [
+      15,
+      203,
+      980,
+      400
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "**难点**",
+    "bbox": [
+      17,
+      462,
+      79,
+      517
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "区分局部最小点、鞍点与约束最小点。",
+    "bbox": [
+      41,
+      545,
+      507,
+      603
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "约束优化中如何判断最优解是否在边界上。",
+    "bbox": [
+      41,
+      623,
+      558,
+      682
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "**一句话总结：**",
+    "bbox": [
+      17,
+      756,
+      169,
+      811
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "本节核心在于理解优化问题的建模、分类与基本求解原则，掌握梯度和 Hessian 在判断极值中的作用，为后续最优条件的学习奠定基础。",
+    "bbox": [
+      15,
+      823,
+      977,
+      952
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "Topic 2: Conditions",
+    "bbox": [
+      13,
+      98,
+      370,
+      164
+    ],
+    "page_idx": 41,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Three acronyms:",
+    "bbox": [
+      17,
+      188,
+      194,
+      239
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "FONC (First Order Necessary Condition)",
+    "bbox": [
+      41,
+      274,
+      485,
+      329
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "SONC (Second Order Necessary Condition)",
+    "bbox": [
+      41,
+      341,
+      512,
+      396
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "SOSC (Second Order Sufficient Condition)",
+    "bbox": [
+      41,
+      407,
+      505,
+      462
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/3edfcf90fbe63673b20821dfe1abe3bb3a3bf211b2bdb36a8ded068556a57caf.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      112,
+      533,
+      869,
+      992
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "Interior point: $\\nabla f(x^*)=0$ and $\\nabla^2 f(x^*)\\succeq 0$ are necessary conditions.",
+    "bbox": [
+      116,
+      827,
+      481,
+      878
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "General feasible point: $\\nabla f(x^*)\\cdot d\\ge0$ for all feasible directions $d$.",
+    "bbox": [
+      116,
+      886,
+      423,
+      933
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      24,
+      50,
+      273,
+      109
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "**⋆ Conditions for Local Minimizers**",
+    "bbox": [
+      30,
+      149,
+      392,
+      192
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "Global minimizer $\\pmb { x } ^ { \\ast } : f ( \\pmb { x } ) \\geqslant f \\left( \\pmb { x } ^ { \\ast } \\right) \\quad \\forall \\pmb { x } \\in \\Omega \\backslash \\left\\{ \\pmb { x } ^ { \\ast } \\right\\}$",
+    "bbox": [
+      39,
+      207,
+      565,
+      254
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "Strict global minimizer $\\pmb { x } ^ { \\ast } : f ( \\pmb { x } ) > f \\left( \\pmb { x } ^ { \\ast } \\right) \\quad \\forall \\pmb { x } \\in \\Omega \\backslash \\left\\{ \\pmb { x } ^ { \\ast } \\right\\}$",
+    "bbox": [
+      39,
+      270,
+      620,
+      317
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "Mathematically, “near” can be characterized as $\\| { \\pmb x } - { \\pmb x } ^ { * } \\| < \\varepsilon$",
+    "bbox": [
+      39,
+      329,
+      644,
+      376
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "● $\\scriptstyle { \\pmb { x } } ^ { * }$ is a local minimizer if ∃ε > 0, s.t.",
+    "bbox": [
+      39,
+      392,
+      412,
+      435
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (\\boldsymbol {x}) \\geqslant f \\left(\\boldsymbol {x} ^ {*}\\right) \\quad \\forall \\boldsymbol {x} \\in \\Omega \\backslash \\left\\{\\boldsymbol {x} ^ {*} \\right\\} \\& \\| \\boldsymbol {x} - \\boldsymbol {x} ^ {*} \\| <   \\varepsilon\n$$",
+    "text_format": "latex",
+    "bbox": [
+      256,
+      513,
+      710,
+      564
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/1f641b8d84bdadc06746aa9eda7da59d95705953e12a4ac29c9fe50520dda5b3.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      315,
+      654,
+      600,
+      909
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      24,
+      50,
+      273,
+      109
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "**⋆ First Order Necessary Condition**",
+    "bbox": [
+      28,
+      137,
+      320,
+      176
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Theorem. $\\mathbf { \\boldsymbol { x } } ^ { * }$ is a local minimizer of f over Ω. Then for any feasible direction d at $\\mathbf { \\boldsymbol { x } } ^ { * }$ , we have",
+    "bbox": [
+      50,
+      188,
+      721,
+      270
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\nabla f \\left(\\boldsymbol {x} ^ {*}\\right) \\cdot \\boldsymbol {d} \\geqslant 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      324,
+      282,
+      450,
+      325
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Explanation. 1 feasible direction d at a point $\\pmb { x } \\in \\Omega$ is a direction so that: starting from x and moving towards d remains in Ω.",
+    "bbox": [
+      52,
+      352,
+      719,
+      435
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Math language: ∃α > 0 s.t. $\\pmb { x } + \\alpha \\pmb { d } \\in \\Omega , \\forall \\alpha \\in [ 0 , \\alpha _ { 0 } ]$",
+    "bbox": [
+      52,
+      447,
+      465,
+      486
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "image",
+    "img_path": "images/a9e9b15d9ea8a09251f5fcefdc46b99aab53b994c25dedcc551baf98d657e7fa.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      317,
+      490,
+      456,
+      607
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "2 $\\nabla f \\left( \\mathbf { x } ^ { * } \\right) \\cdot d$ : inner product of two vectors.",
+    "bbox": [
+      52,
+      631,
+      395,
+      670
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "Also write as $\\begin{array} { r l r l } { d ^ { \\top } \\nabla f \\left( { \\pmb x } ^ { * } \\right) } & { { } \\mathrm { o r } } & { \\left( \\nabla f \\left( { \\pmb x } ^ { * } \\right) , { \\pmb d } \\right) , } & { \\left. \\nabla f \\left( { \\pmb x } ^ { * } \\right) , { \\pmb d } \\right. } \\end{array}$",
+    "bbox": [
+      52,
+      678,
+      518,
+      721
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "${ \\frac { \\partial f } { \\partial d } } \\triangleq \\nabla f$ · d is the directional derivative when $\\| \\pmb { d } \\| = 1$",
+    "bbox": [
+      55,
+      721,
+      465,
+      768
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "3 Define $\\phi ( \\alpha ) = f \\left( \\boldsymbol { x } ^ { * } + \\alpha d \\right)$ for $\\alpha \\in [ 0 , \\alpha _ { 0 } ]$ , then",
+    "bbox": [
+      35,
+      776,
+      456,
+      815
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi^ {\\prime} (0) = \\left\\{ \\begin{array}{l l} \\lim _ {\\alpha \\to 0 ^ {+}} \\frac {\\phi (\\alpha) - \\phi (0)}{\\alpha} = \\lim _ {\\alpha \\to 0 ^ {+}} \\frac {f (\\boldsymbol {x} ^ {*} + \\alpha \\boldsymbol {d}) - f (\\boldsymbol {x} ^ {*})}{\\alpha} & \\text {Def} \\\\ \\nabla f \\left(\\boldsymbol {x} ^ {*}\\right) \\cdot \\boldsymbol {d} & \\text {Chain rule} \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      50,
+      815,
+      562,
+      937
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      13,
+      101,
+      264,
+      160
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "Proof. Let d be any feasible direction at $\\scriptstyle { \\pmb { x } } ^ { * }$",
+    "bbox": [
+      41,
+      192,
+      516,
+      239
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "Define $\\phi ( \\alpha ) = f \\left( \\boldsymbol { x } ^ { * } + \\alpha \\boldsymbol { d } \\right)$ ，then",
+    "bbox": [
+      64,
+      254,
+      419,
+      305
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} f \\left(\\boldsymbol {x} ^ {*} + \\alpha \\boldsymbol {d}\\right) - f \\left(\\boldsymbol {x} ^ {*}\\right) & = & \\phi (\\alpha) - \\phi (0) = \\phi^ {\\prime} (0) \\alpha + o (\\alpha) \\\\ & = & \\langle \\nabla f \\left(\\boldsymbol {x} ^ {*}\\right) \\cdot \\boldsymbol {d} \\rangle \\alpha + o (\\alpha) \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      229,
+      337,
+      812,
+      470
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "If $\\scriptstyle { \\pmb { x } } ^ { * }$ is a local minimizer,",
+    "bbox": [
+      64,
+      505,
+      331,
+      552
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left(\\text { i.e., } \\exists \\varepsilon , \\text { s.t. } f (\\boldsymbol {x}) \\geqslant f \\left(\\boldsymbol {x} ^ {*}\\right), \\forall \\boldsymbol {x} \\in \\Omega \\backslash \\left\\{\\boldsymbol {x} ^ {*} \\right\\} \\& \\| \\boldsymbol {x} - \\boldsymbol {x} ^ {*} \\| <   \\varepsilon\\right)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      66,
+      572,
+      697,
+      627
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "for suficiently small α (e.g. $\\| \\alpha \\pmb { d } \\| < \\varepsilon ) , f \\left( \\pmb { x } ^ { * } + \\alpha \\pmb { d } \\right) - f \\left( \\pmb { x } ^ { * } \\right) \\geqslant 0 ,$ , then",
+    "bbox": [
+      64,
+      635,
+      801,
+      690
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi^ {\\prime} (0) = \\nabla f \\left(\\boldsymbol {x} ^ {*}\\right) \\cdot \\boldsymbol {d} \\geqslant 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      395,
+      721,
+      649,
+      776
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "FONC Two possibilities for a given feasible direction d.",
+    "bbox": [
+      41,
+      811,
+      644,
+      858
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "$\\nabla f(x^{*}) \\cdot d > 0$ then $f(x^{*} + \\alpha d) > f(x^{*})$ for all sufficiently small $\\alpha > 0$ $\\nabla f(x^{*}) \\cdot d = 0$. check second-order derivative",
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      24,
+      50,
+      275,
+      109
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "**⋆ Second Order Necessary Condition**",
+    "bbox": [
+      30,
+      141,
+      456,
+      188
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "Theorem If $\\mathbf { \\boldsymbol { x } } ^ { * }$ is a local minimizer of $f$ over $\\Omega ,$ and there exists a feasible direction d at $\\scriptstyle { \\pmb { x } } ^ { * }$ s.t. $\\nabla f \\left( \\pmb { x } ^ { * } \\right) \\cdot \\pmb { d } = 0$ , then",
+    "bbox": [
+      41,
+      207,
+      977,
+      321
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {d} ^ {\\top} \\nabla^ {2} f (\\boldsymbol {x} ^ {*}) \\boldsymbol {d} \\geqslant 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      423,
+      333,
+      620,
+      392
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "Proof Consider $\\phi ( \\alpha ) = f \\left( \\boldsymbol { x } ^ { * } + \\alpha d \\right)$ and its Taylor series at $\\alpha = 0$",
+    "bbox": [
+      41,
+      419,
+      754,
+      470
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\phi (\\alpha) = \\phi (0) + \\phi^ {\\prime} (0) \\alpha + \\frac {1}{2} \\phi^ {\\prime \\prime} (0) \\alpha^ {2} + o \\left(\\alpha^ {2}\\right).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      286,
+      486,
+      754,
+      580
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\text { as } \\phi^ {\\prime} (0) = \\nabla f (\\boldsymbol {x} ^ {*}) \\cdot \\boldsymbol {d} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      384,
+      592,
+      668,
+      647
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "So we have $\\begin{array} { r } { \\phi ( \\alpha ) - \\phi ( 0 ) = \\frac { 1 } { 2 } \\phi ^ { \\prime \\prime } ( 0 ) \\alpha ^ { 2 } + o \\left( \\alpha ^ { 2 } \\right) } \\end{array}$ . Written in terms f is $f \\left( \\pmb { x } ^ { * } + \\alpha \\pmb { d } \\right) - f \\left( \\pmb { x } ^ { * } \\right) =$ $\\begin{array} { r } { \\frac { \\alpha ^ { 2 } } { 2 } \\pmb { d } ^ { \\top } \\nabla ^ { 2 } f \\left( x ^ { * } \\right) \\pmb { d } + o \\left( \\alpha ^ { 2 } \\right) } \\end{array}$",
+    "bbox": [
+      64,
+      670,
+      977,
+      800
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "If $\\pmb { d } ^ { \\top } \\nabla ^ { 2 } f \\left( \\pmb { x } ^ { * } \\right) \\pmb { d } < 0$ , then for suficiently small $\\alpha$ (how small?)",
+    "bbox": [
+      64,
+      803,
+      710,
+      862
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "which contradicts that $x ^ { * }$ is a local minimizer.",
+    "bbox": [
+      61,
+      878,
+      540,
+      921
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "so, $\\pmb { d } ^ { \\top } \\nabla ^ { 2 } f \\left( \\pmb { x } ^ { * } \\right) \\pmb { d } \\geq 0 .$",
+    "bbox": [
+      64,
+      937,
+      300,
+      992
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      24,
+      50,
+      273,
+      109
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "Corollary $\\mathbf { x } ^ { \\ast }$ is an interior local minimizer of f. Then",
+    "bbox": [
+      17,
+      133,
+      459,
+      176
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "FONC $\\nabla f \\left( \\pmb { x } ^ { * } \\right) = 0$",
+    "bbox": [
+      37,
+      239,
+      227,
+      278
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "SONC d $\\Gamma \\nabla ^ { 2 } f \\left( \\pmb { x } ^ { * } \\right) d \\geqslant 0 .$ , $\\forall d \\in \\mathbb { R } ^ { n }$",
+    "bbox": [
+      37,
+      290,
+      370,
+      333
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "Examples. 6.3 (p.86), 6.5 (p.89)",
+    "bbox": [
+      57,
+      345,
+      337,
+      388
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "Necessary conditions are not suficient",
+    "bbox": [
+      57,
+      400,
+      375,
+      439
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/91a250d96dcf795eddc86180637d5af8e24729402c38ae28aabad6921e7447c2.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      172,
+      450,
+      397,
+      768
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x) = x ^ {3}, f ^ {\\prime} (x) = 3 x ^ {2}, f ^ {\\prime \\prime} (x) = 6 x\n$$",
+    "text_format": "latex",
+    "bbox": [
+      200,
+      800,
+      403,
+      835
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/be4de42560fc0b14eb784701aead752e97f1632080a6a5b39c2135e84c969411.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      437,
+      478,
+      637,
+      737
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (\\pmb {x}) = x _ {1} ^ {2} - x _ {2} ^ {2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      494,
+      768,
+      584,
+      800
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "0 is a saddle point $\\nabla f ( \\mathbf { 0 } ) = \\mathbf { 0 }$ but neither a local minimizer nor maximizer By SONC, 0 is not a local minimizer!",
+    "bbox": [
+      432,
+      800,
+      646,
+      882
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "**Topic 2: Condition**",
+    "bbox": [
+      13,
+      101,
+      264,
+      160
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "**⋆ Second Order Sufficient Condition**",
+    "bbox": [
+      30,
+      188,
+      452,
+      239
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "Th 6.3 (SOSC) $f \\in C ^ { 2 } ( \\Omega ) , x ^ { * } \\in \\Omega$ is an interior point.",
+    "bbox": [
+      41,
+      254,
+      626,
+      305
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "Suppose that (1) $\\nabla f \\left( { { \\pmb x } ^ { * } } \\right) = { \\bf 0 } ; \\left( 2 \\right) \\nabla ^ { 2 } f \\left( { { \\pmb x } ^ { * } } \\right) \\succ 0 .$",
+    "bbox": [
+      64,
+      321,
+      580,
+      376
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "Then $\\mathbf { \\boldsymbol { x } } ^ { * }$ is a strict local minimizer of $f .$",
+    "bbox": [
+      66,
+      388,
+      476,
+      439
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "Pf. $\\nabla ^ { 2 } f \\left( x ^ { * } \\right) \\succ 0 \\Leftrightarrow \\lambda _ { \\operatorname* { m i n } } \\left( \\nabla ^ { 2 } f \\left( x ^ { * } \\right) \\right) > 0$",
+    "bbox": [
+      66,
+      450,
+      496,
+      509
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "(Prove by diagonaligation of $\\nabla ^ { 2 } f ( \\mathbf { x } ^ { * } ) = Q ^ { \\top } \\wedge Q )$",
+    "bbox": [
+      66,
+      513,
+      584,
+      576
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "For a feasible direction $\\mathbf { \\nabla } d \\neq 0$ , define $\\phi ( \\alpha ) = f \\left( \\boldsymbol { x } ^ { * } + \\alpha \\boldsymbol { d } \\right)$",
+    "bbox": [
+      66,
+      584,
+      653,
+      639
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r l} & f (\\pmb {x} ^ {*} + \\alpha \\pmb {d}) - f (\\pmb {x} ^ {*}) = \\phi (\\alpha) - \\phi (0) = \\frac {1}{2} \\phi^ {\\prime \\prime} (0) \\alpha^ {2} + o (\\alpha^ {2}) \\\\ & \\qquad = \\frac {1}{2} \\pmb {d} ^ {\\top} \\nabla^ {2} f (\\pmb {x} ^ {*}) \\pmb {d} \\alpha^ {2} + o (\\alpha^ {2}) \\\\ & \\qquad \\geqslant \\frac {1}{2} \\lambda_ {\\min} \\| d \\| ^ {2} \\alpha^ {2} + o (\\alpha^ {2}) > 0 \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      66,
+      639,
+      666,
+      929
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "if α is suficiently small.",
+    "bbox": [
+      66,
+      925,
+      311,
+      972
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "image",
+    "img_path": "images/370ff668d46e7b6e233e783e90b78fb5f0464e3cbb6ac9f2dae8695c7605813b.jpg",
+    "image_caption": [
+      "Topic 2: Condition"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      15,
+      243,
+      964,
+      807
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "**习题**",
+    "bbox": [
+      15,
+      101,
+      83,
+      160
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "**6.1 Consider the problem**",
+    "bbox": [
+      46,
+      247,
+      362,
+      301
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l l} \\text { minimize } & f (\\boldsymbol {x}) \\\\ \\text { subject   to } & \\boldsymbol {x} \\in \\Omega , \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      377,
+      345,
+      600,
+      474
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "where $f \\in { \\mathcal { C } } ^ { 2 }$ . For each of the following specifications for $\\Omega , { \\pmb x } ^ { * }$ , and $f ,$ , determine if the given point ${ \\pmb x } ^ { * }$ is: (i) definitely a local minimizer; (ii) definitely not a local minimizer; or (iii) possibly a local minimizer.",
+    "bbox": [
+      46,
+      509,
+      931,
+      682
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "a. $\\begin{array} { r l } & { f : \\mathbb { R } ^ { 2 } \\to \\mathbb { R } , \\Omega = \\{ \\mathbf { x } = [ x _ { 1 } , x _ { 2 } ] ^ { \\top } : x _ { 1 } \\geq 1 \\} , \\alpha ^ { * } = [ 1 , 2 ] ^ { \\top } } \\\\ & { \\nabla f ( \\mathbf { x } ^ { * } ) = [ 1 , 1 ] ^ { \\top } . } \\end{array}$ , and gradient",
+    "bbox": [
+      61,
+      709,
+      931,
+      831
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "**一定不是**",
+    "bbox": [
+      17,
+      905,
+      121,
+      956
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "**3. 几何直观**",
+    "bbox": [
+      282,
+      94,
+      357,
+      125
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/bd8382aafd02655f1ae7f94a6c4399dbcea02d9f711c71b86b49966d88fbd79f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      324,
+      172,
+      719,
+      705
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "• 绿色箭头：梯度方向，函数值上升最快",
+    "bbox": [
+      293,
+      760,
+      540,
+      792
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "• 红色箭头：可行的下降方向，函数值减小。",
+    "bbox": [
+      291,
+      796,
+      554,
+      827
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "• 蓝色直线：约束边界 $x _ { 1 } = 1 ,$",
+    "bbox": [
+      293,
+      835,
+      485,
+      866
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "Ch 7. One-Dimensional Search Methods",
+    "bbox": [
+      11,
+      50,
+      540,
+      109
+    ],
+    "page_idx": 52,
+    "text_level": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/2ae607e74820fdf9ffc1a323daed5fb3f91e84af4c5320de8c6583695fc4cd0c.jpg",
+    "image_caption": [
+      "Figure 7.1 Unimodal function."
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      222,
+      156,
+      520,
+      443
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.1 Introduction",
+    "bbox": [
+      17,
+      576,
+      145,
+      615
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.2 Golden Section Search",
+    "bbox": [
+      19,
+      627,
+      218,
+      662
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.3 Fibonacci Method",
+    "bbox": [
+      19,
+      674,
+      187,
+      713
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.4 Bisection Method",
+    "bbox": [
+      19,
+      721,
+      183,
+      760
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.5 Newton’s Method",
+    "bbox": [
+      19,
+      768,
+      185,
+      807
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.6 Secant Method",
+    "bbox": [
+      19,
+      815,
+      167,
+      854
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.7 Bracketing",
+    "bbox": [
+      19,
+      866,
+      134,
+      905
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "7.8 Line Search in Multidimensional Optimization",
+    "bbox": [
+      17,
+      913,
+      388,
+      952
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "**§2 单因素**",
+    "bbox": [
+      503,
+      258,
+      587,
+      290
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "我们知道，钢要用某种化学元素来加强其强度，太少不好，太多也不好，例如，碳太多了成为生铁，碳太少了成为熟铁，都不成钢材，每吨要加多少碳才能达到强度最高？假定从理论上算出)每吨在1000克到2000克之间，普通的方法是加1001克，1002克，……，做下去，做了一千次以后，才能发现最好的选择，这种方法称为均分法，做一千次实验既浪费时又浪费原材料，为了迅速找出最优方案，我们建议以下的“折迭纸条法”",
+    "bbox": [
+      22,
+      309,
+      1000,
+      392
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "请牢记一个数0.618",
+    "bbox": [
+      46,
+      411,
+      161,
+      443
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/a8703eb537b168e1fdd88c6548cf54aa2220725583ea30a68bd71507e5146d3b.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      465,
+      466,
+      622,
+      529
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "用一个有刻度的纸条表达1000\\~2000克，在这纸条长度的0.618的地方划一条线，在这条线所指示的刻度做一次实验，也就是按1618克做一次实验",
+    "bbox": [
+      46,
+      560,
+      838,
+      596
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/3c06690abe4abd78f8881e43172eece9ce2a9a5faec7cf9a3f763b507761963c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      461,
+      615,
+      618,
+      666
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "然后把纸条对中迭起，前一线落在另一层上的地方，再划一条线，这条线在1382克处，再按1382克做一次实验",
+    "bbox": [
+      46,
+      690,
+      649,
+      721
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/da6cd264cf876fef2ee877813f22c623470b2b540fe524fa89e084aa4bc81227.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      461,
+      745,
+      620,
+      811
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "两次实验进行比较，如果1382克的好一些，我们在1618处把纸条的右边一段剪掉，得",
+    "bbox": [
+      46,
+      847,
+      516,
+      878
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/a7a4364853b1edfa708d5b872e735932bae78ee642c98d47d52065b975a0e7a1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      485,
+      901,
+      591,
+      968
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/81d1bf86cdea6c29916f298b2649b78bad228f613a1a0b4086e1079d27b6490d.jpg",
+    "image_caption": [
+      "Figure 7.4 Finding value of ρ resulting in only one new evaluation of"
+    ],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      105,
+      254,
+      988,
+      792
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "7.3 Fibonacci Method",
+    "bbox": [
+      17,
+      188,
+      249,
+      235
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "image",
+    "img_path": "images/be8775d56c93192119453895626ff792bd6133563575de98d756d417e91544ed.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      112,
+      372,
+      988,
+      909
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "image",
+    "img_path": "images/93bf60b60122692f19820312614860ab5b1b369dad78c991e243e0b92c87718f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      176,
+      341,
+      843,
+      980
+    ],
+    "page_idx": 56
+  }
+]

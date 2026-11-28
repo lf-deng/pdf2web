@@ -1,5 +1,5 @@
-site_name: 高级工程数学
-site_description: 2026 年高级工程数学课程讲义
+site_name: 高级工程数学（全日制）
+site_description: 2026 年高级工程数学全日制课程讲义
 site_author: 课程讲义
 docs_dir: docs
 site_dir: site
@@ -57,13 +57,17 @@ extra_javascript:
 nav:
 - 首页: index.md
 - 课程讲义:
-  - 2026-09-27 · 证明与矩阵: chapters/lecture-2026-09-27.md
-  - 2026-10-04 · 线性变换与凸集: chapters/lecture-2026-10-04.md
-  - 2026-10-06 · 微积分与优化: chapters/lecture-2026-10-06.md
-  - 2026-10-11 · 最优性与搜索: chapters/lecture-2026-10-11.md
-  - 2026-10-18 · 约束优化: chapters/lecture-2026-10-18.md
-  - 2026-10-25 · KKT 与近端方法: chapters/lecture-2026-10-25.md
+  - 09-24 · 证明与矩阵: chapters/lecture-2026-09-24.md
+  - 10-08 · 矩阵与变换: chapters/lecture-2026-10-08.md
+  - 10-15 · 特征值与投影: chapters/lecture-2026-10-15.md
+  - 10-22 · 微积分与优化: chapters/lecture-2026-10-22.md
+  - 10-29 · 最优性与搜索: chapters/lecture-2026-10-29.md
+  - 11-05 · 梯度法与牛顿法: chapters/lecture-2026-11-05.md
+  - 11-12 · 拉格朗日乘子法: chapters/lecture-2026-11-12.md
+  - 11-19 · KKT 条件: chapters/lecture-2026-11-19.md
+  - 11-26 · 近端法与次梯度: chapters/lecture-2026-11-26.md
 - 课程报告建议:
+  - report-guides/index.md
   - 应用型: report-guides/application.md
   - 理论型: report-guides/theory.md
   - 项目选题建议: report-guides/project-ideas.md

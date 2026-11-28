@@ -5,7 +5,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-Set-Location -LiteralPath $PSScriptRoot
+Push-Location -LiteralPath $PSScriptRoot
 
 try {
     $projectRoot = Split-Path -Parent $PSScriptRoot
@@ -40,8 +40,11 @@ try {
 
     $selectedPort = $null
     for ($candidate = $Port; $candidate -lt $Port + 100; $candidate++) {
-        $listeners = @(Get-NetTCPConnection -State Listen -ErrorAction SilentlyContinue |
-            Where-Object { $_.LocalPort -eq $candidate })
+        if (Test-FreePort $candidate) {
+            $selectedPort = $candidate
+            break
+        }
+        $listeners = @(Get-NetTCPConnection -LocalPort $candidate -State Listen -ErrorAction SilentlyContinue)
         $owners = @($listeners | Select-Object -ExpandProperty OwningProcess -Unique)
         if ($owners.Count -gt 0) {
             $foreignOwners = @($owners | Where-Object { -not (Test-ProjectPreview $_) })
@@ -85,4 +88,6 @@ try {
 } catch {
     Write-Host "ERROR: $_" -ForegroundColor Red
     exit 1
+} finally {
+    Pop-Location
 }

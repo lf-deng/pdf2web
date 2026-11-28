@@ -1,6 +1,7 @@
 PYTHON     := python3
 DOCS_OUT   := docs
 REPORTS    := reports
+PAGES_PROJECT := engineering-math-2026-fulltime
 
 .PHONY: all export fetch lint fmt-check fingerprint serve build deploy clean help
 
@@ -39,10 +40,8 @@ build:
 	mkdocs build --strict
 
 ## deploy: Build and deploy to Cloudflare Pages
-## Set PAGES_PROJECT to your project name before running.
 deploy: build
-	-npx wrangler pages project create $(PAGES_PROJECT) --production-branch main
-	npx wrangler pages deploy site --project-name $(PAGES_PROJECT) --branch main --commit-dirty=true
+	npx --yes wrangler@4.47.0 pages deploy site --project-name $(PAGES_PROJECT) --branch main --commit-dirty=true
 
 ## clean: Remove generated docs/chapters, docs/images, site/, reports/
 clean:

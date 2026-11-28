@@ -1,0 +1,3991 @@
+[
+  {
+    "type": "text",
+    "text": "教科书",
+    "bbox": [
+      13,
+      50,
+      114,
+      113
+    ],
+    "page_idx": 3,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "An Introduction to Optimization (Fourth Edition)",
+    "bbox": [
+      17,
+      137,
+      525,
+      192
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "作者: Edwin K.P. Chong & Stanislaw H. Zak",
+    "bbox": [
+      17,
+      254,
+      483,
+      309
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "出版社: Wiley, 2013 (电子版)",
+    "bbox": [
+      19,
+      376,
+      331,
+      431
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "今天内容",
+    "bbox": [
+      15,
+      50,
+      145,
+      113
+    ],
+    "page_idx": 4,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "**开场白 (第一时间段)**",
+    "bbox": [
+      41,
+      188,
+      293,
+      239
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "一些具体的 logistics: 上课/考试形式、课件、微信群等为什么要开这门课？",
+    "bbox": [
+      66,
+      254,
+      646,
+      372
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "本课程与整个研究生学习的关系",
+    "bbox": [
+      66,
+      388,
+      410,
+      439
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "这门课具体内容",
+    "bbox": [
+      66,
+      454,
+      242,
+      505
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "学习方法",
+    "bbox": [
+      66,
+      521,
+      169,
+      572
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "正式内容: Ch. 1",
+    "bbox": [
+      41,
+      745,
+      251,
+      792
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "Ch. 2 (视时间)",
+    "bbox": [
+      41,
+      823,
+      229,
+      874
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "**引子：《双城记》**",
+    "bbox": [
+      15,
+      50,
+      240,
+      113
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "It was the best of times, it was the worst of times,",
+    "bbox": [
+      17,
+      290,
+      534,
+      333
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "it was the age of wisdom, it was the age of foolishness…",
+    "bbox": [
+      17,
+      356,
+      596,
+      407
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "这是最好的时代，也是最坏的时代；",
+    "bbox": [
+      17,
+      470,
+      397,
+      525
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "这是智慧的时代，也是愚昧的时代；",
+    "bbox": [
+      17,
+      541,
+      397,
+      588
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "这是信仰的时期，也是怀疑的时期；",
+    "bbox": [
+      17,
+      607,
+      397,
+      658
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "这是光明的季节，也是黑暗的季节...",
+    "bbox": [
+      17,
+      670,
+      406,
+      721
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "Bill Thurston：数学的本质是推进人类的理解，而不仅仅是制造产出",
+    "bbox": [
+      17,
+      372,
+      735,
+      427
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "**学习方法**",
+    "bbox": [
+      15,
+      50,
+      145,
+      113
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "「學生不需要一個完美的老師他們需要一個快樂的老師，能讓他們興奮地來到學校，培養他們對學習的熱愛。」",
+    "bbox": [
+      337,
+      317,
+      677,
+      564
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "理察·費曼美國物理學家，1918年—1988年",
+    "bbox": [
+      410,
+      713,
+      622,
+      784
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "大疑大悟、小疑小悟、不疑不悟 《金刚经》",
+    "bbox": [
+      17,
+      862,
+      527,
+      921
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "数学分析 Why",
+    "bbox": [
+      19,
+      27,
+      192,
+      78
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "高等数学 How",
+    "bbox": [
+      19,
+      145,
+      192,
+      196
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "高中毕业时的数学水平：400 年前",
+    "bbox": [
+      19,
+      266,
+      381,
+      313
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "学完高数的数学水平：150 年前",
+    "bbox": [
+      19,
+      384,
+      359,
+      435
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "学完本课程后的数学水平：50 年前（部分内容前沿）",
+    "bbox": [
+      19,
+      501,
+      573,
+      556
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "74 232132132132132132132132132132321321-99889989877666555443327",
+    "bbox": [
+      37,
+      627,
+      675,
+      717
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "232,132,132,132,132,132,132,132,132,132,132,132,321,321+9,988,998,987,766,655,544,332",
+    "bbox": [
+      94,
+      827,
+      774,
+      866
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "equals 9,988,998,987,998,787,687,006",
+    "bbox": [
+      97,
+      882,
+      403,
+      921
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "**数学符号如何读？**",
+    "bbox": [
+      13,
+      47,
+      264,
+      113
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l}{\\mathrm{HowtoReadCalculusOutLoud!}}\\\\{\\lim _ {h \\rightarrow 0} f (x) \\quad \\lim _ {x \\rightarrow 2 ^ {-}} \\sqrt [ 3 ]{x} \\quad \\lim _ {x \\rightarrow - 1 ^ {+}} e ^ {x}}\\\\{\\frac {d y}{d x} \\quad \\left. \\frac {d V}{d r} \\right| _ {r = 1} \\quad \\frac {d}{d x} (x ^ {2} + 1) \\quad \\frac {d}{d x} (\\log_ {a} x) = \\frac {1}{x \\ln a}}\\\\{\\frac {d}{d x} (\\frac {d y}{d x}) = \\frac {d ^ {2} y}{d x ^ {2}} \\quad f ^ {\\prime} (x) = \\sin x - x \\quad h _ {0} ^ {\\prime \\prime} (1)}\\\\{S ^ {\\prime \\prime \\prime} (+)} \\quad f ^ {(n)} (x) \\quad \\int_ {0} ^ {\\pi / 2} 2 \\pi x \\cos x d x \\quad \\int t d t\\\\{\\int_ {t _ {1}} ^ {t _ {2}} | v (+) | d t} \\quad \\lim _ {n \\rightarrow \\infty} \\sum_ {i = 1} ^ {n} 2 x _ {i} \\Delta x = \\int_ {0} ^ {\\infty} 2 x d x = x ^ {2} \\Big | _ {0} ^ {\\infty}\\\\{\\mathrm{howtoverballyexpressquestionsorideasincalculu}}\\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      19,
+      109,
+      690,
+      839
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "**跟随伟大人物的思想，是一门最引人入胜的科学普希金**",
+    "bbox": [
+      19,
+      301,
+      977,
+      572
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "**数学史**",
+    "bbox": [
+      13,
+      50,
+      114,
+      113
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "https://www.bilibili.com/video/BV1Ef4y197wQ?from=search&seid=5832620057198290064如果不知道远溯古希腊各代前辈所建立和发展的概念、方法和结果，我们就不可能理解近五十年来数学的目标，也不可能理解它的成就.——外尔 (C. H. H. Weyl, 1885–1955)",
+    "bbox": [
+      17,
+      137,
+      951,
+      192
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "GREECE AND ITS COLONIES IN 550 B.C.",
+    "bbox": [
+      81,
+      815,
+      256,
+      847
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "數學詞源: 希腊语 µαθηµατικζ (Mathematikós)，",
+    "bbox": [
+      15,
+      23,
+      532,
+      78
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "意思是“学问的基础”，源于 µαθηµα (máthema，“科学，知识，学问”)",
+    "bbox": [
+      15,
+      90,
+      792,
+      145
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Thales （624 B.C. – 546 B.C.) 半圆内切的角度是直角",
+    "bbox": [
+      15,
+      211,
+      637,
+      266
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Pythagoras (570 B.C. – 495 B.C.) “数学”一词的专门化使用是源于毕达哥拉斯的想法",
+    "bbox": [
+      15,
+      329,
+      955,
+      384
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Euclid (325 B.C. – 265 B.C.) 公理化方法",
+    "bbox": [
+      15,
+      450,
+      474,
+      501
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "Archimedes （287 B.C. – 212 B.C.)",
+    "bbox": [
+      15,
+      568,
+      390,
+      623
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "有史以来最重要的 3 个数学家: Archimedes、Newton、(Euler/Gauss)",
+    "bbox": [
+      15,
+      807,
+      741,
+      862
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "微积分的创立者：Newton、Leibnitz （Leibniz / von Leibniz）",
+    "bbox": [
+      15,
+      925,
+      657,
+      980
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "**Archimedes 的贡献**",
+    "bbox": [
+      11,
+      50,
+      273,
+      109
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "已知：π 的定义为 $\\pi = C / d , { \\mathsf { i . e . , } } C = 2 \\pi r$",
+    "bbox": [
+      17,
+      137,
+      476,
+      188
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "求证： $S = \\pi r ^ { 2 }$",
+    "bbox": [
+      17,
+      203,
+      181,
+      254
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/0f8e3f3493b410246fd888d202deabde24d0a739761321feac16129270ab37b7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      192,
+      356,
+      490,
+      760
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/de035444af81eb5c1f7f9596837fb87b6b7180534e1167df6f0e77bc3cbfb55f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      498,
+      360,
+      807,
+      756
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/a0999bee68b05b90ab79716dd6834c04584c7fc481ae22b2195e9603c56fef25.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      189,
+      125,
+      415,
+      521
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/936e15b4115e419407a8367ed75c10392d9c333a86f655c8381ca3089bc40b4d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      189,
+      125,
+      415,
+      521
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "东京大学入学考试题 (2003)：证明 $\\pi > 3 . 0 5$",
+    "bbox": [
+      11,
+      50,
+      622,
+      113
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/1cc89d1999922d33112d9325110f6dab68ca803d758b6df3269ea11d7fd38604.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      189,
+      125,
+      415,
+      521
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "比如，在一个半径为1的圆里面做一个正六边形，可知圆的周长大于正六边形的周长，也就是：",
+    "bbox": [
+      52,
+      580,
+      554,
+      647
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\n2 \\pi > 6\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      678,
+      331,
+      713
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "因此：",
+    "bbox": [
+      55,
+      752,
+      92,
+      784
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\pi > 3\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      811,
+      331,
+      847
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "思考：或用其它方法求得更精确的 π 值",
+    "bbox": [
+      17,
+      945,
+      441,
+      1000
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "**数学史**",
+    "bbox": [
+      13,
+      50,
+      114,
+      113
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "https://www.bilibili.com/video/BV1Ef4y197wQ?from=search&seid=5832620057198290064",
+    "bbox": [
+      17,
+      137,
+      949,
+      192
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "已经85岁的吴先生思想十分活跃，他兴致勃勃地谈起科技发展的观点和数学的研究方向。",
+    "bbox": [
+      187,
+      290,
+      790,
+      376
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "他说：“从‘文化大革命’以后，我的研究方向有一个很大的转变，这是受中国数学的启发。中国传统科学中，也有珍贵的宝藏。要把东西方优秀的成果结合起来，为我所用。学习中国数学的历史，我发现中国数学发展的途径、思想方法和现在的科学理论是相反的，是根本不相同的。中国是算法式的。算法是你做了第一步，就知道第二步该怎么做，做了第二步就知道第三步该怎么做。而西方的现代数学，每一步的证明都要经过思考，走了第一步不知道第二步怎么做。我受了这个启发，就想是不是在数学的许多领域也可以按照中国这种算法的方式。这在现在的实现条件，就是我们有计算机。”",
+    "bbox": [
+      185,
+      431,
+      799,
+      764
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "我说：“有人这么概括说，计算机和数学的结合是思维和工具的结合，是科学和机械的结合。",
+    "bbox": [
+      185,
+      815,
+      803,
+      901
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "**如何证明负负得正？**",
+    "bbox": [
+      15,
+      50,
+      295,
+      109
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "可以运用：分配律、-1+1=0",
+    "bbox": [
+      19,
+      443,
+      324,
+      490
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "逻辑",
+    "bbox": [
+      13,
+      50,
+      83,
+      113
+    ],
+    "page_idx": 28,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "税。有一次平原君家不肯交租，赵奢依法办理这事件，杀了平原君家九个主事的人。平原君发怒，准备杀赵奢。赵奢趁机劝说道：“您在赵国是贵公子，今天纵容您家不奉公守法，那么国法就会削弱，国法削弱那么国家就会衰弱；国家衰弱那么各诸侯国就会进兵来侵犯；各诸侯国进兵来侵犯，赵国就不能存在了，您怎么还能得到这样的富足呢？凭着您这样高贵的地位，能够奉公守法，那么全国上下就会公平；上下公平，国家就强盛；国家强盛，赵国的统治就稳固。而您作",
+    "bbox": [
+      30,
+      141,
+      264,
+      792
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "错误类型：Slippery Slope Fallacy",
+    "bbox": [
+      17,
+      870,
+      366,
+      921
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "| $A$ | $B$ | $A\\land B$ | $A\\lor B$ | $\\neg A$ | $\\neg B$ | $\\neg(A\\land B)$ | $(\\neg A)\\lor(\\neg B)$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 假 | 假 | 假 | 假 | 真 | 真 | 真 | 真 |\n| 假 | 真 | 假 | 真 | 真 | 假 | 真 | 真 |\n| 真 | 假 | 假 | 真 | 假 | 真 | 真 | 真 |\n| 真 | 真 | 真 | 真 | 假 | 假 | 假 | 假 |\n\n德摩根律：$\\neg(A\\land B)\\iff (\\neg A)\\lor(\\neg B)$。",
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "运算符 and, or, not 可组成 A and B A or B not A not(A and B)",
+    "bbox": [
+      6,
+      219,
+      200,
+      494
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "(True or False) 运算符 and, or, not 可组成 A and B A or B not A not(A and B)",
+    "bbox": [
+      8,
+      164,
+      200,
+      494
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "1.1 Method of Proof",
+    "bbox": [
+      11,
+      50,
+      302,
+      105
+    ],
+    "page_idx": 39,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "两个命题 A, B",
+    "bbox": [
+      8,
+      109,
+      143,
+      156
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "(True or False)",
+    "bbox": [
+      8,
+      164,
+      147,
+      211
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "运算符 and, or, not",
+    "bbox": [
+      8,
+      219,
+      189,
+      266
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "| $A$ | $B$ | $A\\to B$ |\n| --- | --- | --- |\n| 真 | 真 | 真 |\n| 真 | 假 | 假 |\n| 假 | 真 | 真 |\n| 假 | 假 | 真 |",
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "1.1. Method of Proof (续)A implies B A ⇒ B⇕(not A) or B 要么 not A (B 的情况不知), 要么 B上述表达式可以理解为: A 分成 2 种情况. 1) A 成立, 则B 成立;2) A 不成立;• If A then B• A only if B 只有 B 成立时, A 才成立 (B 不成立, A 不可能成立)• A is suficient for B A 对 B 足够了, A 是 B 的充分条件• B is necessary for A B 是 A 的必要条件",
+    "bbox": [
+      13,
+      43,
+      631,
+      984
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA \\Leftrightarrow B \\quad \\text {   simply   means   } \\quad (A \\Rightarrow B) \\text {   and   } (B \\Rightarrow A)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      15,
+      172,
+      516,
+      227
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "A if and only if B, 或 A is equivalent to B",
+    "bbox": [
+      15,
+      294,
+      452,
+      345
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "如果在 A 推出 B 的前提下, 而假设 not B 得出 not A 不成立, 则 A 成立, 但 A 成立意味着B 成立, 同 not B 矛盾",
+    "bbox": [
+      15,
+      650,
+      977,
+      772
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "⇐ 同理",
+    "bbox": [
+      17,
+      839,
+      156,
+      890
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "如何证明 $\\mathsf { A } \\Rightarrow \\mathsf { B } ?$",
+    "bbox": [
+      19,
+      250,
+      211,
+      298
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "1. The direct method",
+    "bbox": [
+      19,
+      372,
+      242,
+      415
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "2. Proof by contraposition (证明逆否命题)",
+    "bbox": [
+      17,
+      490,
+      461,
+      541
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "3. Proof by contradiction",
+    "bbox": [
+      17,
+      611,
+      280,
+      658
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "4. Principle of induction",
+    "bbox": [
+      17,
+      729,
+      269,
+      776
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "text",
+    "text": "**数学归纳法需要满足 2 个条件**",
+    "bbox": [
+      13,
+      50,
+      434,
+      113
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "例 (选自华罗庚科普著作选) 所有的正整数都相等",
+    "bbox": [
+      17,
+      133,
+      467,
+      176
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "这个命题显然是荒谬的",
+    "bbox": [
+      17,
+      235,
+      233,
+      278
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "但是如果我们丢开“当 n = 1 的时候，这个命题是正确的”不管，那末可以用“数学归纳法”来“证明”它",
+    "bbox": [
+      15,
+      333,
+      832,
+      435
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "这里，第 k 号命题是：“第 k −1 个正整数等于第 k 个正整数”，就是",
+    "bbox": [
+      15,
+      490,
+      644,
+      537
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "equation",
+    "text": "$$\nk - 1 = k\n$$",
+    "text_format": "latex",
+    "bbox": [
+      377,
+      584,
+      472,
+      623
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "两边都加上 1，就得",
+    "bbox": [
+      17,
+      678,
+      207,
+      721
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "equation",
+    "text": "$$\nk = k + 1\n$$",
+    "text_format": "latex",
+    "bbox": [
+      377,
+      733,
+      470,
+      772
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "这就是说，第 k 个正整数等于第 k+1 个正整数．这不是说明了所有的正整数都相等了吗？",
+    "bbox": [
+      15,
+      811,
+      832,
+      854
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "错误就在于，我们没有考虑 k = 1 的情况",
+    "bbox": [
+      17,
+      913,
+      392,
+      956
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "1.2 Notation",
+    "bbox": [
+      13,
+      50,
+      194,
+      105
+    ],
+    "page_idx": 60,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "标量用小写 (非黑体) 字母表示, 如 $x ;$",
+    "bbox": [
+      41,
+      333,
+      465,
+      384
+    ],
+    "page_idx": 60
+  },
+  {
+    "type": "text",
+    "text": "向量用小写 (黑体) 字母表示, 如 $\\pmb { x } ; \\pmb { x } = ( x _ { 1 } , \\cdots , x _ { n } )$",
+    "bbox": [
+      66,
+      400,
+      631,
+      450
+    ],
+    "page_idx": 60
+  },
+  {
+    "type": "text",
+    "text": "矩阵用大写字母表示, 如 $A ;$",
+    "bbox": [
+      64,
+      466,
+      362,
+      513
+    ],
+    "page_idx": 60
+  },
+  {
+    "type": "text",
+    "text": "集合用大写 (花写) 字母表示, 如 $X , ~ { \\mathcal { X } } ;$ 集合中的元素用小写字母表示, 如 $\\boldsymbol { X } \\ =$ $\\{ x _ { 1 } , \\cdot \\cdot \\cdot , x _ { n } \\} ; X = \\{ \\pmb { x } _ { 1 } , \\cdot \\cdot \\cdot , \\pmb { x } _ { n } \\}$",
+    "bbox": [
+      41,
+      541,
+      977,
+      662
+    ],
+    "page_idx": 60
+  },
+  {
+    "type": "text",
+    "text": "Ch. 2. Vector Spaces and Matrices",
+    "bbox": [
+      13,
+      50,
+      474,
+      109
+    ],
+    "page_idx": 61,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "2.1 Vector and Matrix",
+    "bbox": [
+      17,
+      254,
+      249,
+      301
+    ],
+    "page_idx": 61
+  },
+  {
+    "type": "text",
+    "text": "2.2 Rank of a Matrix",
+    "bbox": [
+      19,
+      376,
+      238,
+      419
+    ],
+    "page_idx": 61
+  },
+  {
+    "type": "text",
+    "text": "2.3 Linear Equations",
+    "bbox": [
+      19,
+      494,
+      233,
+      541
+    ],
+    "page_idx": 61
+  },
+  {
+    "type": "text",
+    "text": "2.4 Inner Products and Norms",
+    "bbox": [
+      19,
+      611,
+      331,
+      658
+    ],
+    "page_idx": 61
+  },
+  {
+    "type": "text",
+    "text": "Exercises",
+    "bbox": [
+      59,
+      733,
+      154,
+      776
+    ],
+    "page_idx": 61
+  },
+  {
+    "type": "text",
+    "text": "2.1 Vector and Matrix",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 62,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "A column n-vector: an array of n numbers",
+    "bbox": [
+      15,
+      172,
+      456,
+      219
+    ],
+    "page_idx": 62
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} = \\left[ \\begin{array}{c} a _ {1} \\\\ a _ {2} \\\\ \\vdots \\\\ a _ {n} \\end{array} \\right]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      441,
+      254,
+      547,
+      549
+    ],
+    "page_idx": 62
+  },
+  {
+    "type": "text",
+    "text": "${ { a } _ { i } } \\mathrm { : }$ the ith component of the vector ${ \\pmb a } .$",
+    "bbox": [
+      17,
+      639,
+      415,
+      686
+    ],
+    "page_idx": 62
+  },
+  {
+    "type": "text",
+    "text": "A row n-vector",
+    "bbox": [
+      15,
+      756,
+      178,
+      803
+    ],
+    "page_idx": 62
+  },
+  {
+    "type": "equation",
+    "text": "$$\n[ a _ {1}, a _ {2}, \\dots , a _ {n} ].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      412,
+      819,
+      580,
+      874
+    ],
+    "page_idx": 62
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      105
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "text",
+    "text": "Transpose: If",
+    "bbox": [
+      17,
+      215,
+      161,
+      266
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "text",
+    "text": "then",
+    "bbox": [
+      17,
+      572,
+      72,
+      615
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} = \\left[ \\begin{array}{c} a _ {1} \\\\ a _ {2} \\\\ \\vdots \\\\ a _ {n} \\end{array} \\right],\n$$",
+    "text_format": "latex",
+    "bbox": [
+      437,
+      258,
+      556,
+      552
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} ^ {\\top} = [ a _ {1}, \\dots , a _ {n} ]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      401,
+      627,
+      593,
+      686
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "text",
+    "text": "向量的相等: 两个向量的对应的元素均相等",
+    "bbox": [
+      17,
+      776,
+      476,
+      831
+    ],
+    "page_idx": 64
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "text",
+    "text": "The operation of addition of vectors has the following properties:",
+    "bbox": [
+      15,
+      141,
+      682,
+      192
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "text",
+    "text": "1. The operation is commutative:",
+    "bbox": [
+      15,
+      262,
+      366,
+      309
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} + \\boldsymbol {b} = \\boldsymbol {b} + \\boldsymbol {a}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      415,
+      329,
+      578,
+      376
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "text",
+    "text": "2. The operation is associative:",
+    "bbox": [
+      15,
+      474,
+      342,
+      521
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "equation",
+    "text": "$$\n(\\boldsymbol {a} + \\boldsymbol {b}) + \\boldsymbol {c} = \\boldsymbol {a} + (\\boldsymbol {b} + \\boldsymbol {c}).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      357,
+      580,
+      637,
+      635
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "text",
+    "text": "3. There is a zero vector $\\mathbf { 0 } = [ 0 , 0 , . . . , 0 ] ^ { T }$ such that",
+    "bbox": [
+      15,
+      741,
+      549,
+      796
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} + \\boldsymbol {0} = \\boldsymbol {0} + \\boldsymbol {a} = \\boldsymbol {a}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      390,
+      858,
+      604,
+      901
+    ],
+    "page_idx": 65
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "text",
+    "text": "The vector",
+    "bbox": [
+      17,
+      156,
+      136,
+      200
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left[ a _ {1} - b _ {1}, a _ {2} - b _ {2}, \\dots , a _ {n} - b _ {n} \\right] ^ {\\top}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      331,
+      215,
+      662,
+      274
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "text",
+    "text": "is called the difference between $\\mathbf a$ and $\\mathbf b$ and is denoted $\\mathbf a-\\mathbf b$.",
+    "bbox": [
+      15,
+      313,
+      653,
+      360
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "text",
+    "text": "The vector $\\mathbf { 0 } - b$ is denoted −b.",
+    "bbox": [
+      17,
+      431,
+      353,
+      478
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {b} + (\\boldsymbol {a} - \\boldsymbol {b}) = \\boldsymbol {a}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      408,
+      658,
+      587,
+      713
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "equation",
+    "text": "$$\n- (- \\boldsymbol {b}) = \\boldsymbol {b}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      434,
+      737,
+      562,
+      792
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "equation",
+    "text": "$$\n- (\\boldsymbol {a} - \\boldsymbol {b}) = \\boldsymbol {b} - \\boldsymbol {a}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      401,
+      815,
+      596,
+      870
+    ],
+    "page_idx": 66
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "数乘: We define an operation of multiplication of a vector $\\mathbf { \\pmb { a } } \\in \\mathbb { R } ^ { n }$ by a real scalar $\\alpha \\in \\mathbb { R }$ as",
+    "bbox": [
+      15,
+      137,
+      955,
+      188
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha \\boldsymbol {a} = [ \\alpha a _ {1}, \\dots , \\alpha a _ {n} ] ^ {\\top}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      373,
+      215,
+      620,
+      278
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "1. The operation is distributive: for any real scalars α and $\\beta ,$",
+    "bbox": [
+      15,
+      309,
+      640,
+      360
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha (\\boldsymbol {a} + \\boldsymbol {b}) = \\alpha \\boldsymbol {a} + \\alpha \\boldsymbol {b},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      381,
+      396,
+      611,
+      447
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "equation",
+    "text": "$$\n(\\alpha + \\beta) \\boldsymbol {a} = \\alpha \\boldsymbol {a} + \\beta \\boldsymbol {a}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      381,
+      474,
+      613,
+      525
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "2. The operation is associative:",
+    "bbox": [
+      15,
+      560,
+      342,
+      611
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha (\\beta \\boldsymbol {a}) = (\\alpha \\beta) \\boldsymbol {a}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      408,
+      627,
+      584,
+      678
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "3. The scalar 1 satisfies 1a = a.",
+    "bbox": [
+      15,
+      705,
+      353,
+      752
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "4. Any scalar α satisfies α0 = 0.",
+    "bbox": [
+      15,
+      827,
+      357,
+      874
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "5. The scalar 0 satisfies $0 \\pmb { a } = \\mathbf { 0 }$",
+    "bbox": [
+      15,
+      945,
+      350,
+      992
+    ],
+    "page_idx": 67
+  },
+  {
+    "type": "text",
+    "text": "**杨振宁教授在清华的《普通物理》**",
+    "bbox": [
+      13,
+      50,
+      476,
+      113
+    ],
+    "page_idx": 68
+  },
+  {
+    "type": "text",
+    "text": "https://www.bilibili.com/video/BV1Fx411T7sV?p=3",
+    "bbox": [
+      17,
+      392,
+      562,
+      443
+    ],
+    "page_idx": 68
+  },
+  {
+    "type": "text",
+    "text": "(from 第 15 分钟)",
+    "bbox": [
+      19,
+      509,
+      211,
+      564
+    ],
+    "page_idx": 68
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\alpha \\boldsymbol {a} = \\boldsymbol {0} \\quad \\Longleftrightarrow \\quad \\alpha = 0 \\text {   or   } \\boldsymbol {a} = \\boldsymbol {0}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      293,
+      203,
+      640,
+      243
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "text",
+    "text": "$\\alpha { \\pmb a } = { \\bf 0 }$ is equivalent to $\\alpha a _ { 1 } = \\alpha a _ { 2 } = \\cdot \\cdot \\cdot = \\alpha a _ { n } = 0$",
+    "bbox": [
+      15,
+      286,
+      532,
+      333
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "text",
+    "text": "Proof",
+    "bbox": [
+      17,
+      396,
+      86,
+      443
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "text",
+    "text": "(1) If $\\mathbf{a} \\neq \\mathbf { 0 }$ , then at least one of its components $a _ { k } \\neq 0$ . For this component, $\\alpha a _ { k } = 0$ , and hence we must have $\\alpha = 0$",
+    "bbox": [
+      15,
+      733,
+      920,
+      843
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "text",
+    "text": "(2) If $\\alpha \\neq 0$ , 类似",
+    "bbox": [
+      17,
+      905,
+      198,
+      960
+    ],
+    "page_idx": 75
+  },
+  {
+    "type": "text",
+    "text": "**思考题**",
+    "bbox": [
+      13,
+      50,
+      114,
+      109
+    ],
+    "page_idx": 76
+  },
+  {
+    "type": "text",
+    "text": "**解释下列现象**",
+    "bbox": [
+      17,
+      317,
+      169,
+      368
+    ],
+    "page_idx": 76
+  },
+  {
+    "type": "text",
+    "text": "例如二维空间中的 (1,2) 和 (2,1)，在换了一组基 (1,1), (0,1) 的情况下，它们的坐标分别变成了 (1,1) 和 (2,-1)，此时内积从 4 变成了 1。",
+    "bbox": [
+      15,
+      439,
+      977,
+      560
+    ],
+    "page_idx": 76
+  },
+  {
+    "type": "text",
+    "text": "这个过程哪里出问题了？",
+    "bbox": [
+      17,
+      623,
+      284,
+      674
+    ],
+    "page_idx": 76
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 78
+  },
+  {
+    "type": "text",
+    "text": "Basis",
+    "bbox": [
+      17,
+      247,
+      79,
+      294
+    ],
+    "page_idx": 78
+  },
+  {
+    "type": "text",
+    "text": "Given a subspace V, any set of linearly independent vectors $\\{ { \\pmb a } _ { 1 } , . . . , { \\pmb a } _ { k } \\} \\subset \\mathcal { V }$ such that $\\nu =$ span $[ \\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { k } ]$ is referred to as a basis of the subspace V.",
+    "bbox": [
+      15,
+      364,
+      977,
+      486
+    ],
+    "page_idx": 78
+  },
+  {
+    "type": "text",
+    "text": "The dimension of V",
+    "bbox": [
+      17,
+      552,
+      225,
+      603
+    ],
+    "page_idx": 78
+  },
+  {
+    "type": "text",
+    "text": "All bases of a subspace V contain the same number of vectors. This number is called the dimension of V, denoted dim V.",
+    "bbox": [
+      15,
+      670,
+      977,
+      788
+    ],
+    "page_idx": 78
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "Proposition 2.2 If $\\{ \\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { k } \\}$ is a basis of V, then any vector a of V can be represented uniquely as",
+    "bbox": [
+      15,
+      133,
+      860,
+      239
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\pmb {a} = \\alpha_ {1} \\pmb {a} _ {1} + \\dots + \\alpha_ {k} \\pmb {a} _ {k},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      326,
+      254,
+      551,
+      298
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "where $\\alpha _ { i } \\in \\mathbb { R } , i = 1 , 2 , . . . , k$",
+    "bbox": [
+      15,
+      333,
+      275,
+      376
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "Proof. To prove the uniqueness of the representation of a in terms of the basis vectors, assume that",
+    "bbox": [
+      15,
+      435,
+      860,
+      537
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} = \\alpha_ {1} \\boldsymbol {a} _ {1} + \\dots + \\alpha_ {k} \\boldsymbol {a} _ {k},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      326,
+      556,
+      551,
+      600
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "and",
+    "bbox": [
+      17,
+      635,
+      59,
+      674
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} = \\beta_ {1} \\boldsymbol {a} _ {1} + \\dots + \\beta_ {k} \\boldsymbol {a} _ {k},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      328,
+      690,
+      549,
+      737
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "Then",
+    "bbox": [
+      17,
+      772,
+      72,
+      811
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "equation",
+    "text": "$$\n(\\alpha_ {1} - \\beta_ {1}) \\boldsymbol {a} _ {1} + \\dots + (\\alpha_ {k} - \\beta_ {k}) \\boldsymbol {a} _ {k} = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      264,
+      827,
+      613,
+      878
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "Because $\\{ { \\pmb a } _ { 1 } , \\dots , { \\pmb a } _ { k } \\}$ is linearly independent, $\\alpha _ { i } = \\beta _ { i }$ □",
+    "bbox": [
+      15,
+      909,
+      556,
+      956
+    ],
+    "page_idx": 80
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      320,
+      109
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "text",
+    "text": "Suppose that we are given a basis $\\{ \\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { k } \\}$ of V and a vector $\\mathbf { \\pmb { a } } \\in \\mathcal { V }$ such that",
+    "bbox": [
+      15,
+      137,
+      849,
+      192
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {a} = \\alpha_ {1} \\boldsymbol {a} _ {1} + \\dots + \\alpha_ {k} \\boldsymbol {a} _ {k},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      368,
+      235,
+      626,
+      278
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "text",
+    "text": "The coeficients $\\alpha _ { i } , ~ i ~ = ~ 1 , . . . , k ,$ , are called the coordinates of a with respect to the basis $\\{ { \\pmb a } _ { 1 } , { \\pmb a } _ { 2 } , . . . , { \\pmb a } _ { k } \\}$",
+    "bbox": [
+      17,
+      321,
+      977,
+      439
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "text",
+    "text": "The natural basis for $\\mathbb { R } ^ { n }$ is the set of vectors",
+    "bbox": [
+      15,
+      509,
+      479,
+      552
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {e} _ {1} = \\left[ \\begin{array}{c} 1 \\\\ 0 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{array} \\right], \\quad \\boldsymbol {e} _ {2} = \\left[ \\begin{array}{c} 0 \\\\ 1 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{array} \\right], \\quad \\dots , \\boldsymbol {e} _ {n} = \\left[ \\begin{array}{c} 0 \\\\ 0 \\\\ 0 \\\\ \\vdots \\\\ 1 \\end{array} \\right].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      572,
+      710,
+      917
+    ],
+    "page_idx": 82
+  },
+  {
+    "type": "text",
+    "text": "**2.1. Vector and Matrix**",
+    "bbox": [
+      11,
+      50,
+      317,
+      105
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "text",
+    "text": "Matrix",
+    "bbox": [
+      17,
+      133,
+      81,
+      168
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "text",
+    "text": "A matrix is a rectangular array of numbers, commonly denoted by uppercase bold letters $( \\mathtt { e . g . }$ $A )$ . A matrix with m rows and n columns is called an $m \\times n$ matrix, and we write",
+    "bbox": [
+      15,
+      227,
+      788,
+      325
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA = \\left[ \\begin{array}{c c c c} a _ {1 1} & a _ {1 2} & \\dots & a _ {1 n} \\\\ a _ {2 1} & a _ {2 2} & \\dots & a _ {2 n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a _ {m 1} & a _ {m 2} & \\dots & a _ {m n} \\end{array} \\right]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      352,
+      523,
+      588
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "text",
+    "text": "Transpose",
+    "bbox": [
+      17,
+      658,
+      108,
+      698
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA ^ {\\top} = \\left[ \\begin{array}{c c c c} a _ {1 1} & a _ {2 1} & \\dots & a _ {m 1} \\\\ a _ {1 2} & a _ {2 2} & \\dots & a _ {m 2} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a _ {1 n} & a _ {2 n} & \\dots & a _ {m n} \\end{array} \\right]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      278,
+      690,
+      523,
+      925
+    ],
+    "page_idx": 84
+  },
+  {
+    "type": "text",
+    "text": "2.2 Rank of a Matrix",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 86,
+    "text_level": 2
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA = \\left[ \\begin{array}{c c c c} a _ {1 1} & a _ {1 2} & \\dots & a _ {1 n} \\\\ a _ {2 1} & a _ {2 2} & \\dots & a _ {2 n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a _ {m 1} & a _ {m 2} & \\dots & a _ {m n} \\end{array} \\right]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      344,
+      258,
+      646,
+      552
+    ],
+    "page_idx": 86
+  },
+  {
+    "type": "text",
+    "text": "Let us denote the $k$-th column of $A$ by $\\mathbf{a}_k$. Then $A=[\\mathbf{a}_1,\\ldots,\\mathbf{a}_n]$.",
+    "bbox": [
+      15,
+      576,
+      697,
+      627
+    ],
+    "page_idx": 86
+  },
+  {
+    "type": "text",
+    "text": "The maximal number of linearly independent columns of A is called the rank of the matrix $A ,$ denoted rank A. Note that rank A is the dimension of span $[ \\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { n } ]$",
+    "bbox": [
+      15,
+      694,
+      977,
+      811
+    ],
+    "page_idx": 86
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      306,
+      105
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "Proposition 2.3. The rank of a matrix A is invariant under the following operations:",
+    "bbox": [
+      15,
+      133,
+      774,
+      180
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "1. Multiplication of the columns of A by nonzero scalars.",
+    "bbox": [
+      15,
+      235,
+      518,
+      278
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "2. Interchange of the columns.",
+    "bbox": [
+      15,
+      337,
+      291,
+      380
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "3. Addition to a given column a linear combination of other columns.",
+    "bbox": [
+      15,
+      443,
+      624,
+      482
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "Proof.",
+    "bbox": [
+      17,
+      545,
+      83,
+      584
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "1. Let $\\pmb { b } _ { k } = \\alpha _ { k } \\pmb { a } _ { k }$ , where $\\alpha _ { k } \\neq 0 , k = 1 , \\cdots , n$ , and let $B = [ b _ { 1 } , \\cdots , b _ { n } ]$ . Obviously,",
+    "bbox": [
+      15,
+      647,
+      759,
+      690
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\operatorname{span} \\left[ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {n} \\right] = \\operatorname{span} \\left[ \\boldsymbol {b} _ {1}, \\dots , \\boldsymbol {b} _ {n} \\right],\n$$",
+    "text_format": "latex",
+    "bbox": [
+      262,
+      737,
+      596,
+      784
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "and thus",
+    "bbox": [
+      17,
+      835,
+      103,
+      870
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\operatorname{rank} A = \\operatorname{rank} B.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      348,
+      890,
+      509,
+      929
+    ],
+    "page_idx": 88
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      306,
+      109
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "Proposition 2.3. The rank of a matrix A is invariant under the following operations:",
+    "bbox": [
+      15,
+      223,
+      900,
+      274
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "1. Multiplication of the columns of A by nonzero scalars.",
+    "bbox": [
+      15,
+      345,
+      602,
+      392
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "2. Interchange of the columns.",
+    "bbox": [
+      15,
+      462,
+      335,
+      513
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "3. Addition to a given column a linear combination of other columns.",
+    "bbox": [
+      15,
+      580,
+      724,
+      635
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "**Proof.**",
+    "bbox": [
+      17,
+      701,
+      94,
+      749
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "2. The number of linearly independent vectors does not depend on their order.",
+    "bbox": [
+      15,
+      768,
+      818,
+      819
+    ],
+    "page_idx": 90
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "3. Addition to a given column a linear combination of other columns",
+    "bbox": [
+      15,
+      129,
+      496,
+      164
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "Proof of 3. Let",
+    "bbox": [
+      17,
+      172,
+      130,
+      207
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} \\boldsymbol {b} _ {1} & = & \\boldsymbol {a} _ {1} + c _ {2} \\boldsymbol {a} _ {2} + \\dots + c _ {n} \\boldsymbol {a} _ {n}, \\\\ \\boldsymbol {b} _ {2} & = & \\boldsymbol {a} _ {2} \\\\ \\vdots \\\\ \\boldsymbol {b} _ {n} & = & \\boldsymbol {a} _ {n} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      222,
+      247,
+      459,
+      443
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathsf {S o}, \\alpha_ {1} \\boldsymbol {b} _ {1} + \\alpha_ {2} \\boldsymbol {b} _ {2} + \\dots + \\alpha_ {n} \\boldsymbol {b} _ {n} = \\alpha_ {1} \\boldsymbol {a} _ {1} + (\\alpha_ {2} + \\alpha_ {1} c _ {2}) \\boldsymbol {a} _ {2} + \\dots + (\\alpha_ {n} + \\alpha_ {1} c _ {n}) \\boldsymbol {a} _ {n},.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      15,
+      478,
+      576,
+      517
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "hence span $[ b _ { 1 } , \\cdots , b _ { n } ] \\subset \\mathrm { s p a n } [ \\pmb { a } _ { 1 } , \\cdots , \\pmb { a } _ { n } ]$",
+    "bbox": [
+      17,
+      521,
+      322,
+      560
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "On the other hand",
+    "bbox": [
+      17,
+      564,
+      152,
+      600
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} \\boldsymbol {a} _ {1} & = & \\boldsymbol {b} _ {1} - c _ {2} \\boldsymbol {b} _ {2} - \\dots - c _ {n} \\boldsymbol {b} _ {n}, \\\\ \\boldsymbol {a} _ {2} & = & \\boldsymbol {b} _ {2} \\\\ \\vdots \\\\ \\boldsymbol {a} _ {n} & = & \\boldsymbol {b} _ {n} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      222,
+      639,
+      456,
+      835
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "hence span $[ { \\pmb a } _ { 1 } , \\cdots , { \\pmb a } _ { n } ] \\subset \\mathrm { s p a n } [ { \\pmb b } _ { 1 } , \\cdots , { \\pmb b } _ { n } ]$",
+    "bbox": [
+      17,
+      870,
+      322,
+      909
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "Therefore, rank $A = \\operatorname { r a n k } B$",
+    "bbox": [
+      17,
+      917,
+      220,
+      949
+    ],
+    "page_idx": 93
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "对方阵 A, 可定义 determinant, 记为 det A or |A|.",
+    "bbox": [
+      15,
+      129,
+      395,
+      168
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "Determinant 具有如下性质",
+    "bbox": [
+      17,
+      180,
+      227,
+      215
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "1. The determinant of the matrix $A = [ \\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { n } ]$ is a linear function of each column; that is,",
+    "bbox": [
+      15,
+      227,
+      708,
+      266
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k - 1}, \\alpha \\boldsymbol {a} _ {k} ^ {(1)} + \\beta \\boldsymbol {a} _ {k} ^ {(2)}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {n} ] \\\\ = \\alpha \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k} ^ {(1)}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {n} ] + \\beta \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k} ^ {(2)}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {n} ] \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      112,
+      294,
+      651,
+      403
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "2. If for some k we have $\\mathbf { \\Delta } a _ { k } = \\mathbf { \\Delta } a _ { k + 1 }$ , then",
+    "bbox": [
+      15,
+      439,
+      331,
+      474
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\det A = \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {n} ] = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      203,
+      517,
+      529,
+      556
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "3. Let",
+    "bbox": [
+      17,
+      596,
+      72,
+      631
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "equation",
+    "text": "$$\nI _ {n} = [ \\boldsymbol {e} _ {1}, \\dots , \\boldsymbol {e} _ {n} ] = \\left[ \\begin{array}{c c c c} 1 & 0 & \\dots & 0 \\\\ 0 & 1 & \\dots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\dots & 1 \\end{array} \\right]\n$$",
+    "text_format": "latex",
+    "bbox": [
+      227,
+      619,
+      501,
+      835
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "Then",
+    "bbox": [
+      17,
+      847,
+      64,
+      878
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\det I _ {n} = 1\n$$",
+    "text_format": "latex",
+    "bbox": [
+      324,
+      890,
+      408,
+      929
+    ],
+    "page_idx": 97
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 98
+  },
+  {
+    "type": "text",
+    "text": "其它性质:",
+    "bbox": [
+      17,
+      317,
+      128,
+      368
+    ],
+    "page_idx": 98
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k - 1}, \\boldsymbol {a} _ {k} + \\alpha \\boldsymbol {a} _ {j}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {j}, \\dots , \\boldsymbol {a} _ {n} ] \\\\ = \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {k}, \\boldsymbol {a} _ {k + 1}, \\dots , \\boldsymbol {a} _ {n} ] + \\alpha \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {j}, \\dots , \\boldsymbol {a} _ {j}, \\dots , \\boldsymbol {a} _ {n} ] \\\\ = \\det [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {n} ] \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      161,
+      423,
+      878,
+      635
+    ],
+    "page_idx": 98
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      109
+    ],
+    "page_idx": 99
+  },
+  {
+    "type": "text",
+    "text": "A pth-order minor of an $m \\times n$ matrix A, with $p < \\operatorname* { m i n } \\{ m , n \\}$ , is the determinant of a $p \\times p$ matrix obtained from A by deleting $m - p$ rows and $n - p$ columns.",
+    "bbox": [
+      15,
+      415,
+      977,
+      533
+    ],
+    "page_idx": 99
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "text",
+    "text": "Proposition 2.4 If an $m \\times n \\ ( m > n )$ matrix A has a nonzero n-th-order minor, then the columns of A are linearly independent; that is, rank $A = n$",
+    "bbox": [
+      15,
+      129,
+      708,
+      215
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "text",
+    "text": "Proof. Suppose that A has a nonzero nth-order minor. Without loss of generality, we assume that the nth-order minor corresponding to the first n rows of A is nonzero. Le $x _ { i } , i = 1 , . . . , n ,$ be scalars such that",
+    "bbox": [
+      15,
+      262,
+      708,
+      392
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {1} \\pmb {a} _ {1} + \\dots + x _ {n} \\pmb {a} _ {n} = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      407,
+      454,
+      443
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "text",
+    "text": "i.e.,",
+    "bbox": [
+      17,
+      474,
+      52,
+      505
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {1 1} x _ {1} + a _ {1 2} x _ {2} + \\dots + a _ {1 n} x _ {n} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      229,
+      552,
+      479,
+      588
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {2 1} x _ {1} + a _ {2 2} x _ {2} + \\dots + a _ {2 n} x _ {n} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      231,
+      607,
+      479,
+      643
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {n 1} x _ {1} + a _ {2 2} x _ {2} + \\dots + a _ {n n} x _ {n} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      227,
+      717,
+      479,
+      756
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {m 1} x _ {1} + a _ {m 2} x _ {2} + \\dots + a _ {m n} x _ {n} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      214,
+      831,
+      479,
+      866
+    ],
+    "page_idx": 102
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 103
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} a _ {1 1} x _ {1} + a _ {1 2} x _ {2} + \\dots + a _ {1 n} x _ {n} = 0 \\\\ a _ {2 1} x _ {1} + a _ {2 2} x _ {2} + \\dots + a _ {2 n} x _ {n} = 0 \\\\ \\vdots \\\\ a _ {n 1} x _ {1} + a _ {n 2} x _ {2} + \\dots + a _ {n n} x _ {n} = 0 \\\\ \\vdots \\\\ a _ {m 1} x _ {1} + a _ {m 2} x _ {2} + \\dots + a _ {m n} x _ {n} = 0 \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      225,
+      211,
+      498,
+      545
+    ],
+    "page_idx": 103
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\text {记} \\tilde {\\pmb {a}} _ {i} = \\left[ \\begin{array}{c} {{a _ {1 i}}} \\\\ {{\\vdots}} \\\\ {{a _ {n i}}} \\end{array} \\right],   \\text {then} x _ {1} \\tilde {\\pmb {a}} _ {1} + \\dots + x _ {n} \\tilde {\\pmb {a}} _ {n} = \\mathbf {0}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      15,
+      615,
+      366,
+      784
+    ],
+    "page_idx": 103
+  },
+  {
+    "type": "text",
+    "text": "The $n$-th order minor is $\\det[\\tilde{\\mathbf a}_1,\\ldots,\\tilde{\\mathbf a}_n]$, assumed to be nonzero. Thus $\\tilde{\\mathbf a}_1,\\ldots,\\tilde{\\mathbf a}_n$ are linearly independent and $x_i=0$ for $i=1,\\ldots,n$. Hence $\\mathbf a_1,\\ldots,\\mathbf a_n$ are linearly independent.",
+    "bbox": [
+      15,
+      815,
+      732,
+      956
+    ],
+    "page_idx": 103
+  },
+  {
+    "type": "text",
+    "text": "**2.2. Rank of a Matrix**",
+    "bbox": [
+      11,
+      50,
+      304,
+      105
+    ],
+    "page_idx": 104
+  },
+  {
+    "type": "text",
+    "text": "非异阵",
+    "bbox": [
+      17,
+      305,
+      99,
+      356
+    ],
+    "page_idx": 104
+  },
+  {
+    "type": "text",
+    "text": "对方阵 $A _ { n \\times n } , A$ 非异 if $\\exists B _ { n \\times n }$ , such that",
+    "bbox": [
+      15,
+      423,
+      547,
+      478
+    ],
+    "page_idx": 104
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA B = B A = I _ {n}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      408,
+      533,
+      584,
+      584
+    ],
+    "page_idx": 104
+  },
+  {
+    "type": "text",
+    "text": "B 称为 A 的逆阵, 记为 $B = A ^ { - 1 }$",
+    "bbox": [
+      19,
+      643,
+      377,
+      694
+    ],
+    "page_idx": 104
+  },
+  {
+    "type": "text",
+    "text": "2.3. Linear Equations",
+    "bbox": [
+      11,
+      50,
+      298,
+      109
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {1 1} x _ {1} + a _ {1 2} x _ {2} + \\dots + a _ {1 n} x _ {n} = b _ {1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      311,
+      129,
+      666,
+      180
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {2 1} x _ {1} + a _ {2 2} x _ {2} + \\dots + a _ {2 n} x _ {n} = b _ {2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      313,
+      207,
+      666,
+      254
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "equation",
+    "text": "$$\na _ {m 1} x _ {1} + a _ {m 2} x _ {2} + \\dots + a _ {m n} x _ {n} = b _ {m}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      284,
+      364,
+      666,
+      411
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "text",
+    "text": "i.e.,",
+    "bbox": [
+      17,
+      541,
+      61,
+      584
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {1} \\boldsymbol {a} _ {1} + \\dots + x _ {n} \\boldsymbol {a} _ {n} = \\boldsymbol {b}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      370,
+      603,
+      622,
+      650
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "text",
+    "text": "i.e.,",
+    "bbox": [
+      15,
+      690,
+      61,
+      733
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA \\boldsymbol {x} = \\boldsymbol {b}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      454,
+      756,
+      543,
+      800
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "text",
+    "text": "增广矩阵 $[ A , \\pmb { b } ] = [ \\pmb { a } _ { 1 } , \\cdot \\cdot \\cdot , \\pmb { a } _ { n } , \\pmb { b } ]$",
+    "bbox": [
+      15,
+      890,
+      362,
+      945
+    ],
+    "page_idx": 107
+  },
+  {
+    "type": "text",
+    "text": "2.3 Linear Equations",
+    "bbox": [
+      11,
+      50,
+      298,
+      109
+    ],
+    "page_idx": 109,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Theorem 2.1 The system of equations $A { \\boldsymbol { \\mathbf { \\mathit { x } } } } = \\mathbf { \\boldsymbol { \\mathbf { b } } }$ has a solution if and only if",
+    "bbox": [
+      15,
+      156,
+      792,
+      207
+    ],
+    "page_idx": 109
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\operatorname{rank} A = \\operatorname{rank} [ A, \\boldsymbol {b} ].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      386,
+      262,
+      604,
+      317
+    ],
+    "page_idx": 109
+  },
+  {
+    "type": "text",
+    "text": "Proof. ⇒ Suppose that the system $A { \\boldsymbol { \\mathbf { \\mathit { x } } } } = \\mathbf { \\boldsymbol { \\mathbf { b } } }$ has a solution. Therefore, b is a linear combination of the columns of $A ;$ that is, there exist $x _ { 1 } , . . . , x _ { n }$ such that $x _ { 1 } { \\pmb a } _ { 1 } + \\dots + x _ { n } { \\pmb a } _ { n } = { \\pmb b }$ , 即 ${ \\pmb b } \\in \\mathrm { s p a n } [ { \\pmb a } _ { 1 } , \\cdots , { \\pmb a } _ { n } ]$ . 因此",
+    "bbox": [
+      15,
+      427,
+      977,
+      611
+    ],
+    "page_idx": 109
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} \\operatorname{rank} A & = & \\dim \\operatorname{span} [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {n} ] \\\\ & = & \\dim \\operatorname{span} [ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {n}, \\boldsymbol {b} ] \\\\ & = & \\operatorname{rank} [ A, \\boldsymbol {b} ] \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      304,
+      666,
+      688,
+      878
+    ],
+    "page_idx": 109
+  },
+  {
+    "type": "text",
+    "text": "**2.3. Linear Equations**",
+    "bbox": [
+      11,
+      50,
+      298,
+      109
+    ],
+    "page_idx": 110
+  },
+  {
+    "type": "text",
+    "text": "$\\Leftarrow$ Suppose that $\\operatorname{rank}A=\\operatorname{rank}[A,\\mathbf b]=r$. Let $\\mathbf a_1,\\ldots,\\mathbf a_r$ be $r$ linearly independent columns of $A$. They are also independent columns of $[A,\\mathbf b]$. Since this matrix has rank $r$, all its remaining columns, including $\\mathbf b$, are linear combinations of these columns. Hence there are $x_1,\\ldots,x_n$ such that $x_1\\mathbf a_1+\\cdots+x_n\\mathbf a_n=\\mathbf b$.",
+    "bbox": [
+      15,
+      309,
+      980,
+      694
+    ],
+    "page_idx": 110
+  },
+  {
+    "type": "text",
+    "text": "**2.3. Linear Equations**",
+    "bbox": [
+      11,
+      50,
+      298,
+      109
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "text",
+    "text": "Theorem 2.2 Consider the equation $A x = b$ , where $A \\in \\mathbb { R } ^ { m \\times n }$ and rank $A = m$ . A solution to $A { \\boldsymbol { \\mathbf { \\mathit { x } } } } = \\mathbf { \\boldsymbol { \\mathbf { b } } }$ can be obtained by assigning arbitrary values for $n - m$ variables and solving for the remaining ones.",
+    "bbox": [
+      15,
+      137,
+      980,
+      325
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "text",
+    "text": "Proof. We have rank $A = m$ , and therefore we can find m linearly independent columns of A. Without loss of generality, let $\\pmb { a } _ { 1 } , . . . , \\pmb { a } _ { m }$ be such columns. Rewrite the equation $A x = b$ as",
+    "bbox": [
+      15,
+      388,
+      975,
+      509
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {1} \\boldsymbol {a} _ {1} + x _ {m} \\boldsymbol {a} _ {m} = \\boldsymbol {b} - x _ {m + 1} \\boldsymbol {a} _ {m + 1} - \\dots - x _ {n} \\boldsymbol {a} _ {n}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      253,
+      552,
+      739,
+      596
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "text",
+    "text": "Assign to $x _ { m + 1 } , x _ { m + 2 } , . . . , x _ { n }$ arbitrary values, say",
+    "bbox": [
+      15,
+      639,
+      536,
+      686
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {m + 1} = d _ {m + 1}, x _ {m + 2} = d _ {m + 2}, \\dots , x _ {n} = d _ {m},\n$$",
+    "text_format": "latex",
+    "bbox": [
+      269,
+      725,
+      724,
+      776
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "text",
+    "text": "and let",
+    "bbox": [
+      17,
+      815,
+      97,
+      858
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "equation",
+    "text": "$$\nB = \\left[ \\boldsymbol {a} _ {1}, \\dots , \\boldsymbol {a} _ {m} \\right] \\in \\mathbb {R} ^ {m \\times m}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      350,
+      878,
+      642,
+      929
+    ],
+    "page_idx": 112
+  },
+  {
+    "type": "text",
+    "text": "**2.3. Linear Equations**",
+    "bbox": [
+      11,
+      50,
+      298,
+      109
+    ],
+    "page_idx": 113
+  },
+  {
+    "type": "text",
+    "text": "Note that det $B \\neq 0$ . We can represent the system of equations as",
+    "bbox": [
+      15,
+      164,
+      701,
+      215
+    ],
+    "page_idx": 113
+  },
+  {
+    "type": "equation",
+    "text": "$$\nB \\left[ \\begin{array}{c} x _ {1} \\\\ x _ {2} \\\\ \\vdots \\\\ x _ {m} \\end{array} \\right] = [ \\boldsymbol {b} - d _ {m + 1} \\boldsymbol {a} _ {m + 1} - \\dots - d _ {n} \\boldsymbol {a} _ {n} ].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      280,
+      250,
+      715,
+      545
+    ],
+    "page_idx": 113
+  },
+  {
+    "type": "text",
+    "text": "因为 B 可逆, 所以",
+    "bbox": [
+      17,
+      580,
+      220,
+      635
+    ],
+    "page_idx": 113
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left[ \\begin{array}{c} x _ {1} \\\\ \\vdots \\\\ x _ {m} \\end{array} \\right] = B ^ {- 1} [ \\boldsymbol {b} - d _ {m + 1} \\boldsymbol {a} _ {m + 1} - \\dots - d _ {n} \\boldsymbol {a} _ {n} ].\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      623,
+      726,
+      847
+    ],
+    "page_idx": 113
+  },
+  {
+    "type": "text",
+    "text": "**思考题**",
+    "bbox": [
+      15,
+      50,
+      114,
+      109
+    ],
+    "page_idx": 114
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} x + y = 2 \\\\ x - y = 0 \\\\ x + 2 y = 4 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      24,
+      345,
+      161,
+      588
+    ],
+    "page_idx": 114
+  },
+  {
+    "type": "text",
+    "text": "线性方程组的求解：投影的例子",
+    "bbox": [
+      11,
+      47,
+      463,
+      109
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l l} x + y = 2 \\\\ x - y = 0 \\\\ x + 2 y = 4 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      22,
+      113,
+      169,
+      309
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "text",
+    "text": "归结为",
+    "bbox": [
+      183,
+      184,
+      262,
+      239
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left( \\begin{array}{c c} 1 & 1 \\\\ 1 & - 1 \\\\ 1 & 2 \\end{array} \\right) \\binom{x}{y} = \\left( \\begin{array}{c} 2 \\\\ 0 \\\\ 4 \\end{array} \\right)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      264,
+      113,
+      573,
+      313
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "image",
+    "img_path": "images/2fbb4f64d8a9823babe3ad97f841f964b4ee0c79e6dabd1c0110d4520c1b473a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      395,
+      439,
+      622,
+      682
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} A \\boldsymbol {x} = \\boldsymbol {b} \\\\ A ^ {\\top} A \\boldsymbol {x} = A ^ {\\top} \\boldsymbol {b} \\\\ \\boldsymbol {x} = \\left(A ^ {\\top} A\\right) ^ {- 1} A ^ {\\top} \\boldsymbol {b} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      359,
+      780,
+      584,
+      1000
+    ],
+    "page_idx": 115
+  },
+  {
+    "type": "text",
+    "text": "**线性方程组的求解：投影的例子**",
+    "bbox": [
+      13,
+      50,
+      461,
+      113
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "text",
+    "text": "给了一个向量 b，和一个平面（由 $\\mathbf { \\delta } _ { \\mathbf { a } _ { 1 } }$ 和 $\\mathbf { a } _ { 2 }$ 生成），要求 P，使 (Pb) 在平面内，i.e.,$\\pmb { b } = P \\pmb { b } + ( \\pmb { b } - p \\pmb { b } )$ ，且 $( P b ) ^ { \\top } \\cdot ( b - P b ) = 0$",
+    "bbox": [
+      15,
+      129,
+      750,
+      223
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "text",
+    "text": "如何求：从上张 Slide，b 就是上张的 b， $A = ( a _ { 1 } , a _ { 2 } )$ ，且： $A x = b$ 的最优解（误差最小解） $x ^ { * } = \\left( A ^ { \\top } A \\right) ^ { - 1 } A ^ { \\top } b$ , 而 $A x ^ { * }$ 就是 $P b \\cdot \\therefore A { \\mathbf { } x } ^ { * } = A \\left( A ^ { \\top } A \\right) ^ { - 1 } A ^ { \\top } b$ . 由 $A x ^ { * } = P b$ 得$P = A \\left( A ^ { \\top } A \\right) ^ { - 1 } A ^ { \\top }$",
+    "bbox": [
+      15,
+      231,
+      752,
+      392
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "text",
+    "text": "下面验证：",
+    "bbox": [
+      19,
+      396,
+      105,
+      435
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "equation",
+    "text": "$$\n(P \\boldsymbol {b}) ^ {\\top} (\\boldsymbol {b} - P \\boldsymbol {b}) = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      304,
+      439,
+      467,
+      490
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "text",
+    "text": "验证：",
+    "bbox": [
+      17,
+      517,
+      70,
+      556
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r l r} (P \\boldsymbol {b}) ^ {\\top} (\\boldsymbol {b} - P \\boldsymbol {b}) & = & (A \\boldsymbol {x} ^ {*}) ^ {\\top} (\\boldsymbol {b} - A \\boldsymbol {x} ^ {*}) \\\\ & = & \\boldsymbol {x} ^ {* \\top} A ^ {\\top} \\boldsymbol {b} - \\boldsymbol {x} ^ {* \\top} A ^ {\\top} A \\boldsymbol {x} ^ {*} \\\\ & \\frac {x ^ {*} = (A ^ {\\top} A) ^ {- 1} A ^ {\\top} b}{=} & \\boldsymbol {x} ^ {* \\top} A ^ {\\top} \\boldsymbol {b} - \\boldsymbol {x} ^ {* \\top} A ^ {\\top} A (A ^ {\\top} A) ^ {- 1} A ^ {\\top} \\boldsymbol {b} \\\\ & = & (\\boldsymbol {x} ^ {* \\top} A ^ {\\top}) \\boldsymbol {b} - (\\boldsymbol {x} ^ {* \\top} A ^ {\\top}) \\boldsymbol {b} = 0 \\\\ & = & (\\boldsymbol {x} ^ {* \\top} A ^ {\\top} - \\boldsymbol {x} ^ {* \\top} A ^ {\\top}) \\boldsymbol {b} = 0 \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      97,
+      592,
+      673,
+      913
+    ],
+    "page_idx": 118
+  },
+  {
+    "type": "text",
+    "text": "2.4 Inner Products and Norms",
+    "bbox": [
+      11,
+      50,
+      412,
+      109
+    ],
+    "page_idx": 119,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "对于绝对值, 有以下的公式:",
+    "bbox": [
+      15,
+      137,
+      311,
+      192
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "1. $| a | = | - a | .$",
+    "bbox": [
+      17,
+      254,
+      174,
+      309
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "2. $- | a | \\leq a < | a |$",
+    "bbox": [
+      15,
+      360,
+      209,
+      415
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "3. $| a + b | < | a | + | b |$",
+    "bbox": [
+      17,
+      466,
+      238,
+      521
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "4. $| | a | - | b | | < | a - b | < | a | + | b | .$",
+    "bbox": [
+      15,
+      572,
+      362,
+      627
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "5. $\\left| a b \\right| = \\left| a \\right| \\left| b \\right|$",
+    "bbox": [
+      17,
+      674,
+      181,
+      733
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "6. $| a | < c$ and |b| < d imply that $| a + b | < c + d$",
+    "bbox": [
+      15,
+      780,
+      520,
+      835
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "7. The inequality $| a | < b$ is equivalent to $- b < a < b ( \\mathsf { i . e . , } a < b \\mathsf { a n d } - a < b )$ . The same holds if we replace every occurrence of $\" < \" \\mathrm { \\sf D } \\vee \\ \" < \"$ 64 / 71",
+    "bbox": [
+      15,
+      890,
+      984,
+      1000
+    ],
+    "page_idx": 119
+  },
+  {
+    "type": "text",
+    "text": "For $\\ b { x } , \\ b { y } \\in \\mathbb { R } ^ { n }$ , we define the Euclidean inner product by",
+    "bbox": [
+      15,
+      129,
+      450,
+      168
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle = \\sum_ {i = 1} ^ {n} x _ {i} y _ {i} = \\boldsymbol {x} ^ {\\top} \\boldsymbol {y}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      275,
+      200,
+      472,
+      290
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "**内积具有以下性质:**",
+    "bbox": [
+      19,
+      317,
+      172,
+      356
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "1. Positivity: $\\langle { \\pmb x } , { \\pmb x } \\rangle > 0 , \\langle { \\pmb x } , { \\pmb x } \\rangle = 0$ if $\\scriptstyle { \\boldsymbol { x } } = 0$",
+    "bbox": [
+      17,
+      407,
+      370,
+      443
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "2. Symmetry: $\\langle { \\pmb x } , { \\pmb y } \\rangle = \\langle { \\pmb y } , { \\pmb x } \\rangle$",
+    "bbox": [
+      17,
+      486,
+      249,
+      525
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "3. Additivity: $\\langle { \\pmb x } + { \\pmb y } , { \\pmb z } \\rangle = \\langle { \\pmb x } , { \\pmb z } \\rangle + \\langle { \\pmb y } , { \\pmb z } \\rangle$",
+    "bbox": [
+      17,
+      560,
+      344,
+      603
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "4. Homogeneity (齐性): $\\langle r { \\pmb x } , { \\pmb y } \\rangle = r \\langle { \\pmb x } , { \\pmb y } \\rangle$ for every $r \\in \\mathbb { R }$",
+    "bbox": [
+      17,
+      639,
+      463,
+      682
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "The properties of additivity and homogeneity in the second vector also hold;",
+    "bbox": [
+      17,
+      729,
+      593,
+      768
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\langle \\boldsymbol {x}, \\boldsymbol {y} + \\boldsymbol {z} \\rangle = \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle + \\langle \\boldsymbol {x}, \\boldsymbol {z} \\rangle ,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      262,
+      811,
+      485,
+      850
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "$\\langle { \\pmb x } , r { \\pmb y } \\rangle = r \\langle { \\pmb x } , { \\pmb y } \\rangle$ for every $r \\in \\mathbb { R } .$",
+    "bbox": [
+      245,
+      866,
+      505,
+      909
+    ],
+    "page_idx": 120
+  },
+  {
+    "type": "text",
+    "text": "The vectors x and $\\textbf {  { y } }$ are said to be orthogonal if $\\langle { \\pmb x } , { \\pmb y } \\rangle = 0$",
+    "bbox": [
+      17,
+      129,
+      403,
+      160
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "The Euclidean norm of a vector x is defined as",
+    "bbox": [
+      17,
+      203,
+      322,
+      235
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\| \\boldsymbol {x} \\| = \\sqrt {\\langle \\boldsymbol {x} , \\boldsymbol {x} \\rangle} = \\sqrt {\\boldsymbol {x} ^ {\\top} \\boldsymbol {x}}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      236,
+      258,
+      403,
+      309
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "Theorem 2.3 Cauchy-Schwarz Inequality. For any two vectors x and $_ { \\pmb { y } }$ in $\\mathbb { R } ^ { n }$ , the Cauchy Schwarz inequality",
+    "bbox": [
+      17,
+      368,
+      620,
+      447
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "equation",
+    "text": "$$\n| \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle | \\leq \\| \\boldsymbol {x} \\| \\cdot \\| \\boldsymbol {y} \\|\n$$",
+    "text_format": "latex",
+    "bbox": [
+      253,
+      454,
+      386,
+      490
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "holds. Furthermore, equality holds if $\\mathbf { \\boldsymbol { x } } = \\alpha \\mathbf { \\boldsymbol { y } }$ for some $\\alpha \\in \\mathbb { R }$",
+    "bbox": [
+      17,
+      513,
+      417,
+      545
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "Proof. First assume that x and y are unit vectors; that is, $\\| { \\pmb x } \\| = \\| { \\pmb y } \\| = 1$ . Then,",
+    "bbox": [
+      17,
+      588,
+      545,
+      619
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} 0 \\leq \\| \\boldsymbol {x} - \\boldsymbol {y} \\| ^ {2} & = & \\langle \\boldsymbol {x} - \\boldsymbol {y}, \\boldsymbol {x} - \\boldsymbol {y} \\rangle \\\\ & = & \\| \\boldsymbol {x} \\| ^ {2} - 2 \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle + \\| \\boldsymbol {y} \\| ^ {2} \\\\ & = & 2 - 2 \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      178,
+      650,
+      459,
+      788
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "or",
+    "bbox": [
+      19,
+      827,
+      39,
+      850
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle \\leq 1,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      282,
+      862,
+      357,
+      898
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "等号成立当且仅当 ${ \\mathbf { \\mathscr { x } } } = { \\mathbf { \\mathscr { y } } }$",
+    "bbox": [
+      19,
+      917,
+      192,
+      952
+    ],
+    "page_idx": 122
+  },
+  {
+    "type": "text",
+    "text": "Next, assuming that neither x nor $\\textbf {  { y } }$ is zero (for the inequality obviously holds if one of them is zero), we replace x and $\\textbf {  { y } }$ by the unit vectors ${ \\boldsymbol { x } } / | | { \\boldsymbol { x } } | |$ and ${ \\pmb y } / | | { \\pmb y } | |$ . Then",
+    "bbox": [
+      15,
+      180,
+      980,
+      301
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle \\leq \\| \\boldsymbol {x} \\| \\cdot \\| \\boldsymbol {y} \\|.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      397,
+      352,
+      600,
+      411
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "text",
+    "text": "Replacing x ${ \\mathrm { b y } } - { \\pmb x }$ , we have",
+    "bbox": [
+      17,
+      517,
+      317,
+      568
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "equation",
+    "text": "$$\n- \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle \\leq \\| \\boldsymbol {x} \\| \\cdot \\| \\boldsymbol {y} \\|.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      388,
+      580,
+      609,
+      639
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "text",
+    "text": "所以,",
+    "bbox": [
+      17,
+      674,
+      79,
+      725
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "equation",
+    "text": "$$\n| \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle | \\leq \\| \\boldsymbol {x} \\| \\cdot \\| \\boldsymbol {y} \\|\n$$",
+    "text_format": "latex",
+    "bbox": [
+      392,
+      737,
+      602,
+      796
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "text",
+    "text": "等号成立当且仅当 $\\pmb { x } / \\| \\pmb { x } \\| = \\pmb { y } / \\| \\pmb { y } \\|$ ; that is, $\\mathbf { \\boldsymbol { x } } = \\alpha \\mathbf { \\boldsymbol { y } }$ for some $\\alpha \\in \\mathbb { R }$",
+    "bbox": [
+      15,
+      831,
+      752,
+      886
+    ],
+    "page_idx": 123
+  },
+  {
+    "type": "text",
+    "text": "The Euclidean norm of a vector $\\| \\pmb { x } \\|$ has the following properties:",
+    "bbox": [
+      15,
+      137,
+      682,
+      192
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "text",
+    "text": "1. Positivity: $\\| { \\pmb x } \\| > 0 , \\| { \\pmb x } \\| = { \\bf 0 }$ if x = 0.",
+    "bbox": [
+      17,
+      258,
+      452,
+      309
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "text",
+    "text": "2. Homogeneity: $\\| r \\pmb { x } \\| = | r | \\cdot \\| \\pmb { x } \\| , r \\in \\mathbb { R }$",
+    "bbox": [
+      15,
+      376,
+      445,
+      427
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "text",
+    "text": "3. Triangle inequality: $\\| { \\pmb x } + { \\pmb y } \\| \\leq \\| { \\pmb x } \\| + \\| { \\pmb y } \\|$",
+    "bbox": [
+      15,
+      494,
+      487,
+      549
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "text",
+    "text": "三角不等式可用 Cauchy-Schwarz 不等式证明:",
+    "bbox": [
+      17,
+      615,
+      501,
+      666
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{r c l} \\| \\boldsymbol {x} + \\boldsymbol {y} \\| ^ {2} & \\stackrel {{d e f}} {{=}} & \\| \\boldsymbol {x} \\| ^ {2} + 2 \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle + \\| \\boldsymbol {y} \\| ^ {2} \\\\ & \\overset {C - S} {\\leq} & \\| \\boldsymbol {x} \\| ^ {2} + 2 \\| \\boldsymbol {x} \\| \\| \\boldsymbol {y} \\| + \\| \\boldsymbol {y} \\| ^ {2} \\\\ & = & (\\| \\boldsymbol {x} \\| + \\| \\boldsymbol {y} \\|) ^ {2} \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      275,
+      686,
+      719,
+      921
+    ],
+    "page_idx": 126
+  },
+  {
+    "type": "text",
+    "text": "p-norm",
+    "bbox": [
+      15,
+      137,
+      86,
+      176
+    ],
+    "page_idx": 128
+  },
+  {
+    "type": "text",
+    "text": "刚才的 Euclidean norm 是以下形式的 norm 取 $p = 2$ 的情形",
+    "bbox": [
+      15,
+      227,
+      540,
+      274
+    ],
+    "page_idx": 128
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\| \\boldsymbol {x} \\| _ {p} = \\left\\{ \\begin{array}{l l} (| x _ {1} | ^ {p} + \\dots + | x _ {n} | ^ {p}) ^ {1 / p} & \\text { if } 1 \\leq p <   \\infty \\\\ \\max \\{| x _ {1} |, \\ldots , | x _ {n} | \\} & \\text { if } p = \\infty \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      203,
+      305,
+      624,
+      447
+    ],
+    "page_idx": 128
+  },
+  {
+    "type": "text",
+    "text": "For the complex vector space $\\mathbb { C } ^ { n }$ , we define an inner product $\\langle { \\pmb x } , { \\pmb y } \\rangle$ to be $\\scriptstyle \\sum _ { i = 1 } ^ { n } x _ { i } { \\bar { y } } _ { i }$",
+    "bbox": [
+      15,
+      137,
+      878,
+      192
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "The inner product on $\\mathbb { C } ^ { n }$ is a complex-valued function having the following properties:",
+    "bbox": [
+      15,
+      258,
+      896,
+      309
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "1. Positivity: $\\langle { \\pmb x } , { \\pmb x } \\rangle > 0 , \\langle { \\pmb x } , { \\pmb x } \\rangle = 0 \\mathrm { ~ i f f ~ } { \\pmb x } = 0 .$",
+    "bbox": [
+      15,
+      376,
+      490,
+      427
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "2. Symmetry: $\\langle \\pmb { x } , \\pmb { y } \\rangle = \\overline { { \\langle \\pmb { y } , \\pmb { x } \\rangle } }$",
+    "bbox": [
+      15,
+      478,
+      331,
+      533
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "3. Additivity: $\\langle { \\pmb x } + { \\pmb y } , { \\pmb z } \\rangle = \\langle { \\pmb x } , { \\pmb z } \\rangle + \\langle { \\pmb y } , { \\pmb z } \\rangle$",
+    "bbox": [
+      15,
+      588,
+      456,
+      639
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "4. Homogeneity (齐性): $\\langle r { \\pmb x } , { \\pmb y } \\rangle = r \\langle { \\pmb x } , { \\pmb y } \\rangle$ for every $r \\in \\mathbb { C } .$",
+    "bbox": [
+      15,
+      694,
+      620,
+      745
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "Also,",
+    "bbox": [
+      17,
+      815,
+      72,
+      858
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\langle \\boldsymbol {x}, r _ {1} \\boldsymbol {y} + r _ {2} \\boldsymbol {z} \\rangle = \\bar {r} _ {1} \\langle \\boldsymbol {x}, \\boldsymbol {y} \\rangle + \\bar {r} _ {2} \\langle \\boldsymbol {x}, \\boldsymbol {z} \\rangle .\n$$",
+    "text_format": "latex",
+    "bbox": [
+      304,
+      878,
+      688,
+      933
+    ],
+    "page_idx": 129
+  },
+  {
+    "type": "text",
+    "text": "回家作业（不需提交）",
+    "bbox": [
+      13,
+      47,
+      317,
+      113
+    ],
+    "page_idx": 130
+  },
+  {
+    "type": "text",
+    "text": "给出 $\\left\\{ { { x + y } = 2 \\atop { x - y = 0 } } \\right.$ 的最优解的两种方法的等价证明。",
+    "bbox": [
+      15,
+      345,
+      596,
+      592
+    ],
+    "page_idx": 130
+  }
+]

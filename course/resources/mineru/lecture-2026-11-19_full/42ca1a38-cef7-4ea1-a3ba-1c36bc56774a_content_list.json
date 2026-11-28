@@ -1,0 +1,2426 @@
+[
+  {
+    "type": "text",
+    "text": "今天内容",
+    "bbox": [
+      15,
+      50,
+      145,
+      109
+    ],
+    "page_idx": 1,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "KKT",
+    "bbox": [
+      41,
+      494,
+      123,
+      541
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "复习上次要点 / 拓展（Lagrange 乘子法）",
+    "bbox": [
+      41,
+      415,
+      501,
+      466
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "**上次：Lagrange 乘子法**",
+    "bbox": [
+      15,
+      50,
+      339,
+      113
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "A series of steps by which you could get the answer if you didn’t understand what you were trying to do.",
+    "bbox": [
+      15,
+      321,
+      977,
+      439
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "Feynman",
+    "bbox": [
+      880,
+      505,
+      977,
+      556
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "即使你不明白自己在做什么，也能通过一系列步骤得到答案。",
+    "bbox": [
+      17,
+      623,
+      662,
+      678
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "**Video： Lagrange 乘子法 (Constrained Optimization)**",
+    "bbox": [
+      13,
+      50,
+      719,
+      113
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "1. Constrained optimization introduction",
+    "bbox": [
+      17,
+      133,
+      370,
+      172
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=vwUV2IDLP8Q",
+    "bbox": [
+      17,
+      192,
+      481,
+      231
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "2. Lagrange multipliers, using tangency to solve constrained optimization",
+    "bbox": [
+      17,
+      290,
+      642,
+      329
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=yuqB-d5MjZA",
+    "bbox": [
+      17,
+      345,
+      481,
+      388
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "3. Finishing the introduction to Lagrange multiplier example",
+    "bbox": [
+      17,
+      443,
+      536,
+      486
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=aep6lwPqm6I",
+    "bbox": [
+      17,
+      505,
+      479,
+      545
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "4. Meaning of Lagrange multiplier",
+    "bbox": [
+      17,
+      600,
+      315,
+      639
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=m-G3K2GPmEQ",
+    "bbox": [
+      17,
+      658,
+      481,
+      698
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "5. Proof for the meaning of Lagrange multipliers",
+    "bbox": [
+      17,
+      756,
+      437,
+      800
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=b9B2FZ5cqbM",
+    "bbox": [
+      17,
+      811,
+      481,
+      854
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "约 30min",
+    "bbox": [
+      19,
+      913,
+      103,
+      952
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "定义 (极值（最值）)",
+    "bbox": [
+      17,
+      98,
+      209,
+      145
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "设目标函数为",
+    "bbox": [
+      19,
+      156,
+      136,
+      196
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "equation",
+    "text": "$$\ny = f \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right), \\quad \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) \\in D \\subset \\mathbb {R} ^ {n};\n$$",
+    "text_format": "latex",
+    "bbox": [
+      172,
+      203,
+      600,
+      250
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "约束条件为如下一组方程:",
+    "bbox": [
+      17,
+      274,
+      236,
+      317
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\Phi : \\varphi_ {k} (x _ {1}, x _ {2}, \\dots , x _ {n}) = 0, \\quad k = 1, 2, \\dots , m \\quad (m <   n).\n$$",
+    "text_format": "latex",
+    "bbox": [
+      158,
+      360,
+      615,
+      403
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "为简便起见, 记 $P = ( x _ { 1 } , x _ { 2 } , \\cdots , x _ { n } )$ , 并设",
+    "bbox": [
+      19,
+      443,
+      366,
+      486
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\Omega = \\left\\{P \\mid P \\in D, \\varphi_ {k} (P) = 0, k = 1, 2, \\dots , m \\right\\}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      192,
+      525,
+      571,
+      572
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "若存在 $P _ { 0 } \\in \\Omega , \\delta > 0$ , 使得",
+    "bbox": [
+      17,
+      611,
+      242,
+      654
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf \\left(P _ {0}\\right) \\leq f (P), \\quad \\forall P \\in \\Omega \\cap U \\left(P _ {0}; \\delta\\right) (\\text {或} \\forall P \\in \\Omega),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      181,
+      694,
+      587,
+      741
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "则称 $f \\left( P _ { 0 } \\right)$ 是 f(P) 在约束条件 $\\Phi$ 之下的极小值 (或最小值), 称 $P _ { 0 }$ 是相应的极小值点 (或最小值点).",
+    "bbox": [
+      15,
+      780,
+      759,
+      874
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "类似地, 可定义条件极大 (或最大) 值.",
+    "bbox": [
+      17,
+      882,
+      328,
+      925
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘子法",
+    "bbox": [
+      11,
+      50,
+      242,
+      113
+    ],
+    "page_idx": 5,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘数法探源 先从 $n = 2 , m = 1$ 的最简情形说起，即设目标函数与约束条件分别为",
+    "bbox": [
+      15,
+      168,
+      977,
+      286
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\nz = f (x, y) \\quad {\\text {与}} \\quad \\varphi (x, y) = 0.\\tag{1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      333,
+      301,
+      660,
+      356
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "若由 $\\varphi ( x , y ) = 0$ 确定了隐函数 $y = y ( x )$ , 则使得目标函数成为一元函数 $z = f ( x , y ( x ) )$ ). 再由",
+    "bbox": [
+      15,
+      447,
+      977,
+      564
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\mathrm{d} z}{\\mathrm{d} x} = f _ {x} + f _ {y} \\cdot \\frac {\\mathrm{d} y}{\\mathrm{d} x} = f _ {x} - f _ {y} \\cdot \\frac {\\varphi_ {x}}{\\varphi_ {y}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      293,
+      552,
+      704,
+      662
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "求出稳定点 $P _ { 0 } \\left( x _ { 0 } , y _ { 0 } \\right) = \\left( x _ { 0 } , y \\left( x _ { 0 } \\right) \\right)$ , 在此点处满足",
+    "bbox": [
+      15,
+      682,
+      562,
+      737
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. (f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}) \\right| _ {P _ {0}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      384,
+      792,
+      615,
+      854
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. \\left(f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}\\right) \\right| _ {P _ {0}} = 0, \\quad \\text { i   .   e   .   , } \\quad \\frac {f _ {x}}{f _ {y}} = \\frac {\\varphi_ {x}}{\\varphi_ {y}}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      289,
+      66,
+      708,
+      176
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "而 f 的梯度为 $( f _ { x } , f _ { y } ) , \\varphi$ 的梯度为 $( \\varphi _ { x } , \\varphi _ { y } )$ , 所以 $( f _ { x } , f _ { y } )$ 与 $( \\varphi _ { x } , \\varphi _ { y } )$ 成比例。",
+    "bbox": [
+      15,
+      184,
+      847,
+      243
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "或者说，表示 f 的等值线",
+    "bbox": [
+      15,
+      305,
+      298,
+      356
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf (x, y) = z _ {0}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      432,
+      372,
+      562,
+      423
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "与曲线 $\\varphi ( x , y ) = 0$ 在点 $P _ { 0 }$ 有公共切线, 见图.",
+    "bbox": [
+      17,
+      450,
+      509,
+      505
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "image",
+    "img_path": "images/6aac8e119e4bb1eea96f3f5b08672218c2926d237fded99c90592f6ea6b5a982.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      19,
+      552,
+      399,
+      996
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "由此推知: 存在比例常数 $\\lambda _ { 0 } ,$ , 满足 $\\left( f _ { x } \\left( P _ { 0 } \\right) , f _ { y } \\left( P _ { 0 } \\right) \\right) + \\lambda _ { 0 } \\left( \\varphi _ { x } \\left( P _ { 0 } \\right) , \\varphi _ { y } \\left( P _ { 0 } \\right) \\right) = \\left( 0 , 0 \\right)$",
+    "bbox": [
+      15,
+      23,
+      896,
+      78
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "这又表示: 对于函数",
+    "bbox": [
+      15,
+      145,
+      238,
+      196
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL (x, y, \\lambda) = f (x, y) + \\lambda \\varphi (x, y),\n$$",
+    "text_format": "latex",
+    "bbox": [
+      331,
+      211,
+      662,
+      266
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "在点 $( x _ { 0 } , y _ { 0 } , \\lambda _ { 0 } )$ 处恰好满足:",
+    "bbox": [
+      15,
+      290,
+      328,
+      345
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left. \\left(f _ {x} \\varphi_ {y} - f _ {y} \\varphi_ {x}\\right) \\right| _ {P _ {0}} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      384,
+      356,
+      615,
+      419
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "即",
+    "bbox": [
+      17,
+      490,
+      50,
+      541
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} L _ {x} = f _ {x} (x, y) + \\lambda \\varphi_ {x} (x, y) = 0, \\\\ L _ {y} = f _ {y} (x, y) + \\lambda \\varphi_ {y} (x, y) = 0, \\\\ L _ {\\lambda} = \\varphi (x, y) = 0. \\end{array} \\right.\\tag{2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      317,
+      545,
+      668,
+      733
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "也就是说, (2) 式是函数 $L ( x , y , \\lambda )$ 在其极值点处所满足的必要条件.",
+    "bbox": [
+      15,
+      752,
+      728,
+      803
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "由此产生了一个重要思想:",
+    "bbox": [
+      17,
+      870,
+      295,
+      921
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "拉格朗日乘数法 对于前面定义中所设的一般目标函数和约束条件组, 应引入辅助函数",
+    "bbox": [
+      15,
+      239,
+      922,
+      290
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l} L \\left(x _ {1}, x _ {2}, \\dots , x _ {n}, \\lambda_ {1}, \\lambda_ {2}, \\dots , \\lambda_ {m}\\right) \\\\ = f \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right) + \\sum_ {k = 1} ^ {m} \\lambda_ {k} \\varphi_ {k} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}\\right). \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      238,
+      337,
+      754,
+      533
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "称此函数为拉格朗日函数, 其中 $\\lambda _ { 1 } , \\lambda _ { 2 } , \\cdots , \\lambda _ { m }$ 称为拉格朗日乘数.",
+    "bbox": [
+      17,
+      576,
+      715,
+      627
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "**补充 1**",
+    "bbox": [
+      11,
+      50,
+      110,
+      113
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "上述推导成立，实际上有限制条件：约束函数的梯度非退化",
+    "bbox": [
+      17,
+      137,
+      651,
+      192
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "反例：",
+    "bbox": [
+      17,
+      258,
+      83,
+      309
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {x} f (x) = x\n$$",
+    "text_format": "latex",
+    "bbox": [
+      381,
+      313,
+      554,
+      384
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{l l} \\text {s.t.} & g (x) = x ^ {2} = 0. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      390,
+      400,
+      609,
+      458
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "显然唯一可行点为 $x ^ { * } = 0$ ，必然也是最优点。",
+    "bbox": [
+      15,
+      478,
+      498,
+      529
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "然而：",
+    "bbox": [
+      17,
+      600,
+      83,
+      650
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "equation",
+    "text": "$$\nf ^ {\\prime} (0) = 1, \\qquad g ^ {\\prime} (0) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      364,
+      662,
+      629,
+      717
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "Lagrange 条件要求：",
+    "bbox": [
+      17,
+      749,
+      231,
+      800
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "equation",
+    "text": "$$\n1 + \\lambda \\cdot 0 = 0,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      423,
+      815,
+      569,
+      862
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "显然不可能成立。",
+    "bbox": [
+      17,
+      898,
+      205,
+      949
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "**补充 2：约束曲线的切向量与梯度正交性**",
+    "bbox": [
+      11,
+      50,
+      584,
+      113
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "考虑二维等式约束",
+    "bbox": [
+      17,
+      133,
+      203,
+      180
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng (x, y) = 0,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      439,
+      192,
+      556,
+      243
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "假设 $\\nabla g ( P ) \\neq 0$",
+    "bbox": [
+      17,
+      262,
+      189,
+      309
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "设 $\\mathbf { } r ( t )$ 为约束曲线上的一条光滑路径，满足",
+    "bbox": [
+      15,
+      372,
+      450,
+      423
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boldsymbol {r} (0) = P, \\qquad g (\\boldsymbol {r} (t)) \\equiv 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      366,
+      450,
+      626,
+      501
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "对 t 求导（链式法则）：",
+    "bbox": [
+      15,
+      580,
+      245,
+      631
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {d}{d t} g (\\pmb {r} (t)) = \\nabla g (\\pmb {r} (t)) ^ {T} \\pmb {r} ^ {\\prime} (t) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      339,
+      623,
+      655,
+      713
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "在 $t = 0$ 处：",
+    "bbox": [
+      17,
+      717,
+      141,
+      764
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\nabla g (P) ^ {T} \\boldsymbol {r} ^ {\\prime} (0) = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      408,
+      772,
+      584,
+      823
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "令 $\\pmb { d } = \\pmb { r } ^ { \\prime } ( 0 )$ ，即曲线在 P 处的切向量，则",
+    "bbox": [
+      17,
+      847,
+      441,
+      894
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\boxed {\\nabla g (P) ^ {T} \\boldsymbol {d} = 0.}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      419,
+      909,
+      576,
+      984
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "不等式约束优化",
+    "bbox": [
+      13,
+      50,
+      644,
+      113
+    ],
+    "page_idx": 11,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "The Karush–Kuhn–Tucker (KKT) Conditions",
+    "bbox": [
+      17,
+      278,
+      481,
+      325
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "https://www.youtube.com/watch?v=uh1Dk68cfWs&t=606s $( 2 ^ { \\prime } 3 0 ^ { \\prime \\prime }$ 开始）",
+    "bbox": [
+      15,
+      396,
+      807,
+      450
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "引入 max uxu 0DualKKT",
+    "bbox": [
+      41,
+      525,
+      207,
+      733
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "**性质：Primal $\\geq \\mathsf { D u a l }$**",
+    "bbox": [
+      11,
+      50,
+      304,
+      113
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "原问题: $\\operatorname* { m i n } _ { \\boldsymbol { x } } \\operatorname* { m a x } _ { \\lambda , \\nu } L ( \\boldsymbol { x } , \\lambda , \\nu )$ s.t. $\\lambda \\geq \\mathbf { 0 }$",
+    "bbox": [
+      116,
+      176,
+      355,
+      301
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "对偶问题: $\\begin{array} { l } { \\displaystyle \\operatorname* { m a x } _ { \\lambda , \\nu } g ( \\lambda , \\nu ) = \\operatorname* { m a x } _ { \\lambda , \\nu } \\operatorname* { m i n } _ { x } L ( x , \\lambda , \\nu ) } \\\\ { \\displaystyle s . t . ~ \\lambda \\geq 0 } \\end{array}$",
+    "bbox": [
+      558,
+      176,
+      944,
+      301
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) = f _ {0} (\\boldsymbol {x}) + \\sum \\lambda_ {i} f _ {i} (\\boldsymbol {x}) + \\sum v _ {i} h _ {i} (\\boldsymbol {x})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      264,
+      356,
+      675,
+      439
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\max _ {\\boldsymbol {\\lambda}, \\boldsymbol {v}} L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) \\geq L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) \\geq \\min _ {\\boldsymbol {x}} L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      282,
+      521,
+      651,
+      588
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA (\\boldsymbol {x}) = \\max _ {\\boldsymbol {\\lambda}, \\boldsymbol {v}} L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) \\geq L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) \\geq \\min _ {\\boldsymbol {x}} L (\\boldsymbol {x}, \\boldsymbol {\\lambda}, \\boldsymbol {v}) = I (\\boldsymbol {\\lambda}, \\boldsymbol {v})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      214,
+      623,
+      732,
+      690
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\nA (\\boldsymbol {x}) \\geq \\min _ {\\boldsymbol {x}} A (\\boldsymbol {x}) \\geq \\max _ {\\boldsymbol {\\lambda}, \\boldsymbol {v}} I (\\boldsymbol {\\lambda}, \\boldsymbol {v}) \\geq I (\\boldsymbol {\\lambda}, \\boldsymbol {v})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      315,
+      807,
+      673,
+      874
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "equation",
+    "text": "$$\nP ^ {*} = \\min _ {\\boldsymbol {x}} A (\\boldsymbol {x}) \\geq \\max _ {\\boldsymbol {\\lambda}, \\boldsymbol {v}} I (\\boldsymbol {\\lambda}, \\boldsymbol {v}) = D ^ {*}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      335,
+      909,
+      642,
+      976
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "**直观理解：Max–Min 与 $\\mathsf { M i n { - } M a x }$**",
+    "bbox": [
+      13,
+      50,
+      474,
+      109
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "设函数 L(x,λ) 的取值如下：",
+    "bbox": [
+      17,
+      129,
+      238,
+      168
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "| $L(x,\\lambda)$ | $\\lambda_1$ | $\\lambda_2$ | $\\lambda_3$ | 行最大值 |\n| --- | ---: | ---: | ---: | ---: |\n| $x_1$ | 3 | 8 | 5 | 8 |\n| $x_2$ | 6 | 4 | 7 | 7 |\n| $x_3$ | 2 | 9 | 6 | 9 |\n| 列最小值 | 2 | 4 | 5 | |",
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Dual：先 Min，后 Max（矮子里挑长子）",
+    "bbox": [
+      17,
+      619,
+      344,
+      658
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\max _ {\\lambda} \\min _ {x} L (x, \\lambda) = \\max \\{2, 4, 5 \\} = \\boxed {5}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      256,
+      690,
+      551,
+      752
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "Primal：先 Max，后 Min（长子里挑矮子）",
+    "bbox": [
+      15,
+      780,
+      359,
+      819
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {x} \\max _ {\\lambda} L (x, \\lambda) = \\min \\{8, 7, 9 \\} = \\boxed {7}.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      258,
+      854,
+      549,
+      913
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "KKT Conditions",
+    "bbox": [
+      11,
+      50,
+      231,
+      109
+    ],
+    "page_idx": 14,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "Given general problem",
+    "bbox": [
+      132,
+      141,
+      381,
+      196
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} \\min _ {x \\in \\mathbb {R} ^ {n}} f (x) \\\\ \\text { subject   to } h _ {i} (x) \\leq 0, i = 1, \\ldots m \\\\ \\ell_ {j} (x) = 0, j = 1, \\ldots r \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      300,
+      243,
+      693,
+      470
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "The Karush-Kuhn-Tucker conditions or KKT conditions are:",
+    "bbox": [
+      132,
+      560,
+      836,
+      611
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "equation",
+    "text": "$$\n0 \\in \\partial f (x) + \\sum_ {i = 1} ^ {m} u _ {i} \\partial h _ {i} (x) + \\sum_ {j = 1} ^ {r} v _ {j} \\partial \\ell_ {j} (x)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      154,
+      623,
+      637,
+      772
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "(stationarity)",
+    "bbox": [
+      728,
+      662,
+      860,
+      721
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "• ui · hi(x) = 0 for all i (complementary slackness)",
+    "bbox": [
+      156,
+      780,
+      863,
+      839
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "$h _ { i } ( x ) \\leq 0 , \\ \\ell _ { j } ( x ) = 0 \\ \\mathsf { f o r \\ a l l } \\ i , j$ (primal feasibility)",
+    "bbox": [
+      156,
+      850,
+      863,
+      909
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "$u _ { i } \\geq 0$ for all i",
+    "bbox": [
+      158,
+      921,
+      353,
+      976
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "(dual feasibility)",
+    "bbox": [
+      697,
+      921,
+      860,
+      976
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "互补松弛条件的几何意义",
+    "bbox": [
+      13,
+      50,
+      366,
+      109
+    ],
+    "page_idx": 15,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "KKT 条件中的互补松弛条件为： $\\begin{array} { r } { \\boxed { \\lambda _ { i } g _ { i } ( \\pmb { x } ^ { * } ) = 0 . } } \\end{array}$",
+    "bbox": [
+      17,
+      164,
+      481,
+      231
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "例：考虑约束优化问题 $\\mathrm { m i n } _ { x } ( x - 3 ) ^ { 2 }$ , s.t. $x \\leq 2 .$",
+    "bbox": [
+      15,
+      282,
+      538,
+      333
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "解：构造 Lagrange 函数： $L ( x , \\lambda ) = ( x - 3 ) ^ { 2 } + \\lambda ( x - 2 )$ $\\lambda \\geq 0 .$",
+    "bbox": [
+      15,
+      396,
+      668,
+      443
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "最优解为 $x ^ { * } = 2$ ，约束活跃。",
+    "bbox": [
+      17,
+      509,
+      302,
+      556
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "由驻点条件：",
+    "bbox": [
+      19,
+      619,
+      143,
+      666
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "equation",
+    "text": "$$\n2 (x ^ {*} - 3) + \\lambda^ {*} = 0 \\quad \\Longrightarrow \\quad \\boxed {\\lambda^ {*} = 2 \\neq 0.}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      295,
+      670,
+      697,
+      733
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "对比：若将约束改为 $x \\leq 4$ ，则最优解为 $x ^ { * } = 3$ ，约束不活跃，由互补松弛条件可知 $\\lambda ^ { * } = 0$",
+    "bbox": [
+      15,
+      839,
+      916,
+      886
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "**互补松弛的含义**",
+    "bbox": [
+      19,
+      172,
+      209,
+      227
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "对于不等式约束 $g _ { i } ( { \\pmb x } ) \\le 0$ ：",
+    "bbox": [
+      17,
+      243,
+      309,
+      294
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} g _ {i} (\\boldsymbol {x} ^ {*}) <   0 \\implies \\lambda_ {i} ^ {*} = 0, \\\\ \\lambda_ {i} ^ {*} > 0 \\implies g _ {i} (\\boldsymbol {x} ^ {*}) = 0. \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      346,
+      349,
+      651,
+      509
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "注意：活跃约束也可能对应零乘子，即 $g _ { i } ( x ^ { * } ) = 0$ 不一定意味着 $\\lambda _ { i } ^ { * } > 0$",
+    "bbox": [
+      17,
+      615,
+      657,
+      658
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "例子 1 （1/2）",
+    "bbox": [
+      11,
+      43,
+      211,
+      113
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "解：化成标准形式",
+    "bbox": [
+      15,
+      294,
+      220,
+      349
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "求解",
+    "bbox": [
+      17,
+      450,
+      75,
+      501
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "i.e.,",
+    "bbox": [
+      15,
+      611,
+      61,
+      658
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "交换, 得",
+    "bbox": [
+      17,
+      772,
+      114,
+      827
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\{\\min _ {x} x ^ {2} \\mid 1 \\leq x \\leq 2 \\}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      386,
+      196,
+      609,
+      270
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{\\min _ {x} x ^ {2} \\mid - x + 1 \\leq 0 \\text { and } x - 2 \\leq 0 \\right\\}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      300,
+      356,
+      693,
+      431
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {x} x ^ {2} + \\max _ {\\lambda_ {1} \\geq 0, \\lambda_ {2} \\geq 0} \\lambda_ {1} (- x + 1) + \\lambda_ {2} (x - 2)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      262,
+      509,
+      728,
+      596
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min _ {x} \\max _ {\\lambda_ {1} \\geq 0, \\lambda_ {2} \\geq 0} x ^ {2} + \\lambda_ {1} (- x + 1) + \\lambda_ {2} (x - 2)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      271,
+      666,
+      721,
+      752
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\max _ {\\lambda_ {1} \\geq 0, \\lambda_ {2} \\geq 0} \\min _ {x} x ^ {2} + \\lambda_ {1} (- x + 1) + \\lambda_ {2} (x - 2)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      264,
+      835,
+      728,
+      917
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "例子 1 （2/2）",
+    "bbox": [
+      11,
+      43,
+      211,
+      113
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "由 KKT, 则",
+    "bbox": [
+      17,
+      184,
+      147,
+      235
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "1. $\\nabla _ { x } L = 0$ ，即 $\\begin{array} { r } { 2 x - \\lambda _ { 1 } + \\lambda _ { 2 } = 0 \\Rightarrow x ^ { \\ast } = \\frac { \\lambda _ { 1 } - \\lambda _ { 2 } } { 2 } } \\end{array}$",
+    "bbox": [
+      15,
+      298,
+      532,
+      360
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "2. $\\lambda _ { 1 } ( - x + 1 ) = 0 \\qquad$ , 且 $\\lambda _ { 2 } ( x - 2 ) = 0$",
+    "bbox": [
+      15,
+      368,
+      408,
+      423
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "3. $\\lambda _ { 1 } \\geq 0 , \\lambda _ { 2 } \\geq 0$",
+    "bbox": [
+      17,
+      435,
+      209,
+      490
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "4. $- x + 1 \\leq 0 , x - 2 \\leq 0$",
+    "bbox": [
+      17,
+      501,
+      289,
+      552
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "#2 为 4 种组合因此, 由题意，取",
+    "bbox": [
+      15,
+      568,
+      375,
+      623
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l l} x = 1 \\\\ \\lambda_ {2} = 0 \\end{array} \\right. \\Rightarrow x ^ {*} = 1.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      379,
+      658,
+      615,
+      831
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "例子 2 （1/7）",
+    "bbox": [
+      11,
+      47,
+      211,
+      113
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\min f (x _ {1}, x _ {2}) = x _ {1} ^ {2} + 2 x _ {2} ^ {2} - 4 x _ {1} - 4 x _ {2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      295,
+      184,
+      701,
+      243
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mathsf {s . t .} \\quad g _ {1} (x _ {1}, x _ {2}) = x _ {1} + x _ {2} - 3 \\leq 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      300,
+      266,
+      668,
+      321
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng _ {2} \\left(x _ {1}, x _ {2}\\right) = 5 - x _ {1} - 2 x _ {2} \\leq 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      355,
+      345,
+      679,
+      400
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "解；拉格朗日函数为：",
+    "bbox": [
+      15,
+      419,
+      251,
+      474
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL \\left(x _ {1}, x _ {2}, \\lambda_ {1}, \\lambda_ {2}\\right) = x _ {1} ^ {2} + 2 x _ {2} ^ {2} - 4 x _ {1} - 4 x _ {2} + \\lambda_ {1} \\left(x _ {1} + x _ {2} - 3\\right) + \\lambda_ {2} \\left(5 - x _ {1} - 2 x _ {2}\\right)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      79,
+      517,
+      913,
+      576
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "对 $x _ { 1 }$ 和 $x _ { 2 }$ 求偏导得到的等式为：",
+    "bbox": [
+      15,
+      623,
+      381,
+      674
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {1}} = 2 x _ {1} - 4 + \\lambda_ {1} - \\lambda_ {2} = 0\\tag{0.1}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      342,
+      694,
+      657,
+      803
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {2}} = 4 x _ {2} - 4 + \\lambda_ {1} - 2 \\lambda_ {2} = 0\\tag{0.2}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      337,
+      807,
+      662,
+      913
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "**例子 2（2/7）**",
+    "bbox": [
+      13,
+      47,
+      200,
+      113
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\text { i.e., } \\nabla f + \\lambda_ {1} \\nabla g _ {1} + \\lambda_ {2} \\nabla g _ {2} = \\binom{2 x _ {1} - 4}{4 x _ {2} - 4} + \\lambda_ {1} \\binom{1}{1} + \\lambda_ {2} \\binom{- 1}{- 2} = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      143,
+      215,
+      852,
+      368
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "另外， $\\lambda _ { i } g _ { i } = 0 ~ ( i = 1 , 2 )$ . 所以，4 个未知数，4 个方程，",
+    "bbox": [
+      17,
+      388,
+      615,
+      443
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "注： $\\lambda _ { i } g _ { i } = 0 + { \\sf K K T }$ 条件中的不等式，具体含义为：",
+    "bbox": [
+      15,
+      509,
+      573,
+      560
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "1. 若 $\\lambda _ { 1 } = \\lambda _ { 2 } = 0$ ，则 $g _ { 1 } < 0 , g _ { 2 } < 0 ;$",
+    "bbox": [
+      15,
+      627,
+      423,
+      678
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "2. 若 $\\lambda _ { 1 } = 0 , \\lambda _ { 2 } > 0$ ，则 $g _ { 1 } < 0 , g _ { 2 } = 0$",
+    "bbox": [
+      15,
+      694,
+      448,
+      745
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "3. 若 $\\lambda _ { 1 } > 0 , \\lambda _ { 2 } = 0$ ，则 $g _ { 1 } = 0 , g _ { 2 } < 0 \\colon$",
+    "bbox": [
+      15,
+      760,
+      448,
+      811
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "4. 若 $\\lambda _ { 1 } > 0 , \\lambda _ { 2 } > 0$ ，则 $g _ { 1 } = 0 , g _ { 2 } = 0$",
+    "bbox": [
+      15,
+      827,
+      445,
+      878
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "**例子 2（3/7）**",
+    "bbox": [
+      11,
+      47,
+      200,
+      113
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "无论哪种情形，主要是求解上面写的求导后的梯度方程，即：",
+    "bbox": [
+      15,
+      137,
+      660,
+      192
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {1}} = 2 x _ {1} - 4 + \\lambda_ {1} - \\lambda_ {2} = 0,\n$$",
+    "text_format": "latex",
+    "bbox": [
+      337,
+      211,
+      657,
+      317
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {2}} = 4 x _ {2} - 4 + \\lambda_ {1} - 2 \\lambda_ {2} = 0.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      331,
+      337,
+      662,
+      443
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "(i) 若 $\\lambda _ { 1 } = \\lambda _ { 2 } = 0$ ，则 $g _ { 1 } < 0 , g _ { 2 } < 0$",
+    "bbox": [
+      15,
+      505,
+      419,
+      560
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "若 $\\lambda _ { 1 } = \\lambda _ { 2 } = 0$ ，则只需要求解 $x _ { 1 } , x _ { 2 }$ 即可：",
+    "bbox": [
+      15,
+      627,
+      487,
+      678
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {1}} = 2 x _ {1} - 4 = 0 \\Rightarrow x _ {1} = 2\n$$",
+    "text_format": "latex",
+    "bbox": [
+      342,
+      694,
+      655,
+      803
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\frac {\\partial L}{\\partial x _ {2}} = 4 x _ {2} - 4 = 0 \\Rightarrow x _ {2} = 1\n$$",
+    "text_format": "latex",
+    "bbox": [
+      342,
+      823,
+      655,
+      929
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "例子 2 $\\left( 4 / 7 \\right)$",
+    "bbox": [
+      13,
+      47,
+      200,
+      113
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "那么 $x _ { 1 } = 2 , x _ { 2 } = 1$ 就是其中的一个解了吗？",
+    "bbox": [
+      15,
+      200,
+      501,
+      250
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "还得验证下该解是否满足不等式 $g _ { 1 } < 0$ 和 $g _ { 2 } < 0$",
+    "bbox": [
+      15,
+      321,
+      551,
+      368
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "将 $x _ { 1 } = 2 , x _ { 2 } = 1$ 带入 $g _ { 1 }$ 和 $g _ { 2 }$ ，有：",
+    "bbox": [
+      15,
+      439,
+      415,
+      490
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng _ {1} (x _ {1}, x _ {2}) = x _ {1} + x _ {2} - 3 = 2 + 1 - 3 = 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      280,
+      549,
+      715,
+      600
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng _ {2} (x _ {1}, x _ {2}) = 5 - x _ {1} - 2 x _ {2} = 5 - 2 - 2 = 1 > 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      253,
+      658,
+      743,
+      709
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "很遗憾，两个式子都无法使得 $g _ { 1 } < 0$ 和 $g _ { 2 } < 0$ ，故只能舍弃该解。",
+    "bbox": [
+      15,
+      803,
+      721,
+      854
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "例子 2（5/7）",
+    "bbox": [
+      11,
+      47,
+      200,
+      113
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "(ii)、(iii) 类似，我们以（iii）为例",
+    "bbox": [
+      15,
+      133,
+      384,
+      192
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "（iii）的情形为： $\\lambda _ { 1 } > 0 , \\lambda _ { 2 } = 0$ ，则 $g _ { 1 } = 0 , g _ { 2 } < 0$",
+    "bbox": [
+      15,
+      254,
+      554,
+      309
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} \\frac {\\partial L}{\\partial x _ {1}} = 2 x _ {1} - 4 + \\lambda_ {1} - \\lambda_ {2} = 0 \\\\ \\frac {\\partial L}{\\partial x _ {2}} = 4 x _ {2} - 4 + \\lambda_ {1} - 2 \\lambda_ {2} = 0 \\\\ g _ {1} (x _ {1}, x _ {2}) = x _ {1} + x _ {2} - 3 = 0 \\\\ \\lambda_ {2} = 0 \\end{array} \\right. \\Rightarrow \\left\\{ \\begin{array}{l} x _ {1} = 2 \\\\ x _ {2} = 1 \\\\ \\lambda_ {1} = 0 \\\\ \\lambda_ {2} = 0 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      238,
+      329,
+      739,
+      643
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "发现此解与情形 1 的解一样（仅是这个例子一样，一般不会一样），但带入 $g _ { 2 }$ 函数时，有：",
+    "bbox": [
+      15,
+      666,
+      980,
+      721
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "equation",
+    "text": "$$\ng _ {2} (x _ {1}, x _ {2}) = 5 - x _ {1} - 2 x _ {2} = 5 - 2 - 2 = 1 > 0\n$$",
+    "text_format": "latex",
+    "bbox": [
+      251,
+      752,
+      743,
+      807
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "很可惜，依然不能使得 $g _ { 2 } < 0$ ，故该解还是需要舍弃。",
+    "bbox": [
+      15,
+      894,
+      593,
+      949
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "例子 2（6/7）",
+    "bbox": [
+      11,
+      47,
+      200,
+      113
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "(iv) 若 $\\lambda _ { 1 } > 0 , \\lambda _ { 2 } > 0$ ，则 $g _ { 1 } = 0 , g _ { 2 } = 0$",
+    "bbox": [
+      15,
+      207,
+      454,
+      262
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "此时，最优解在 $g _ { 1 }$ 和 $g _ { 2 }$ 函数的边界上，联立的四个方程为：",
+    "bbox": [
+      15,
+      329,
+      666,
+      380
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\left\\{ \\begin{array}{l} \\frac {\\partial L}{\\partial x _ {1}} = 2 x _ {1} - 4 + \\lambda_ {1} - \\lambda_ {2} = 0 \\\\ \\frac {\\partial L}{\\partial x _ {2}} = 4 x _ {2} - 4 + \\lambda_ {1} - 2 \\lambda_ {2} = 0 \\\\ g _ {1} (x _ {1}, x _ {2}) = x _ {1} + x _ {2} - 3 = 0 \\\\ g _ {2} (x _ {1}, x _ {2}) = 5 - x _ {1} - 2 x _ {2} = 0 \\end{array} \\right. \\Rightarrow \\left\\{ \\begin{array}{l} x _ {1} = 1 \\\\ x _ {2} = 2 \\\\ \\lambda_ {1} = 8 \\\\ \\lambda_ {2} = 6 \\end{array} \\right.\n$$",
+    "text_format": "latex",
+    "bbox": [
+      240,
+      490,
+      739,
+      807
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "**例子 2 （7/7）**",
+    "bbox": [
+      13,
+      43,
+      211,
+      117
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/b0edb0fbd72ebe2f4f4d8781d86d5f5d97201f008907374b11e77ce6454238e6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "content": "",
+    "bbox": [
+      61,
+      184,
+      426,
+      807
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "$\\min_{x\\in\\mathbb R^n} f(x)$",
+    "bbox": [
+      445,
+      258,
+      589,
+      301
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "$g _ { i } \\left( { \\pmb x } \\right) = { \\pmb a } _ { i } ^ { T } \\cdot { \\pmb x } + b _ { i } \\leq 0$ 其中 $\\mathrm { i } = 1 , 2 , 3 \\dots \\mathrm { m } ,  { \\pmb { a } } _ { i } \\in \\mathbb { R } ^ { n } , b _ { i } \\in \\mathbb { R }$",
+    "bbox": [
+      443,
+      309,
+      955,
+      356
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\begin{array}{c} L (\\boldsymbol {x}, \\boldsymbol {\\lambda}) = f (\\boldsymbol {x}) + \\sum \\lambda_ {i}   g _ {i} \\left(\\boldsymbol {x}\\right) \\\\ \\Downarrow \\\\ \\nabla L (\\boldsymbol {x}, \\boldsymbol {\\lambda}) = 0 \\\\ \\Downarrow \\\\ - \\nabla f (\\boldsymbol {x}) = \\sum \\lambda_ {i} \\cdot \\nabla g _ {i} \\left(\\boldsymbol {x}\\right) \\end{array}\n$$",
+    "text_format": "latex",
+    "bbox": [
+      593,
+      419,
+      830,
+      717
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "KKT Conditions 的局限性",
+    "bbox": [
+      15,
+      50,
+      366,
+      109
+    ],
+    "page_idx": 26,
+    "text_level": 2
+  },
+  {
+    "type": "text",
+    "text": "1. （通常）必要，非充分",
+    "bbox": [
+      19,
+      392,
+      295,
+      443
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "2. 方程可能不容易求解",
+    "bbox": [
+      17,
+      517,
+      271,
+      564
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "**KKT 的程序（ChatGPT 生成）**",
+    "bbox": [
+      13,
+      47,
+      432,
+      113
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_body": "```python\nimport sympy as sp\n\ndef kkt_solver_symbolic(objective_func, variables, constraints):\n    \"\"\"\n    使用 KKT 条件求解非线性优化问题，通过符号求解方程。\n\n参数：\n- objective_func：目标函数，用户定义的符号表达式。\n- variables：决策变量的符号列表。\n- constraints：一个包含等式和不等式约束的字典：\n    - 'eq'：等式约束的列表，每个约束是一个符号表达式。\n    - 'ineq'：不等式约束的列表，每个约束是一个符号表达式。\n\n返回：\n- 解的结果，包括最优解和拉格朗日乘子。\n\"\"\"\n\n# 计算目标函数的梯度\nobjective_grad = [sp.diff(objective_func, var) for var in variables]\n\n# 创建拉格朗日乘子\nlambdas = sp.symbols(f'lambda:{len(constraints[\"eq\"]})')\nmus = sp.symbols(f'mu:{len(constraints[\"ineq\"]})')\n\n# 梯序条件说明\n```",
+    "bbox": [
+      24,
+      125,
+      501,
+      996
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_body": "```python\n# 测试使用\nif __name__ == \"__main__\":\n    # 定义符号变量\n    x1, x2 = sp.symbols('x1 x2')\n\n    # 目标函数 f(x) = 0.5 * x1^2 + 0.5 * x2^2\n    objective_func = 0.5 * x1**2 + 0.5 * x2**2\n\n    # 等式约束 x1 + x2 - 1 = 0\n    eq_constraint = x1 + x2 - 1\n\n    # 不等式约束 x1 >= 0, x2 >= 0\n    ineq_constraint1 = x1\n    ineq_constraint2 = x2\n\n    constraints = {\n    'eq': [eq_constraint],\n    'ineq': [ineq_constraint1, ineq_constraint2]\n    }\n\n    # 调用 KKT 求解器\n```",
+    "bbox": [
+      520,
+      133,
+      869,
+      1000
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "text",
+    "text": "**KKT 的程序（更一般的解法）**",
+    "bbox": [
+      15,
+      50,
+      421,
+      109
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "**1. 定义拉格朗日函数**",
+    "bbox": [
+      322,
+      137,
+      406,
+      156
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "构造拉格朗日函数",
+    "bbox": [
+      322,
+      168,
+      399,
+      192
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\nL (x, \\lambda , \\mu) = f (x) + \\sum_ {i} \\lambda_ {i} g _ {i} (x) + \\sum_ {j} \\mu_ {j} h _ {j} (x)\n$$",
+    "text_format": "latex",
+    "bbox": [
+      412,
+      203,
+      615,
+      254
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "其中λ是等式约束的拉格朗日乘子 $\\mu$ 是不等式约束的拉格朗日乘子，日 $\\mu _ { j } \\geq 0 _ { \\ell }$",
+    "bbox": [
+      320,
+      274,
+      642,
+      298
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "**2. 初始化**",
+    "bbox": [
+      322,
+      313,
+      364,
+      333
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "选择一个初始猜测值 $x _ { 0 } ,$ 并初始化拉格朗日乘子λ和 $\\mu$ (通常设置为零或较小的正数)。",
+    "bbox": [
+      322,
+      345,
+      662,
+      368
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "**3. 迭代步骤**",
+    "bbox": [
+      322,
+      384,
+      373,
+      407
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "1. 梯度步：在每一步，更新x使得它沿着负梯度的方向前进，尽量减少拉格朗日函数值",
+    "bbox": [
+      326,
+      419,
+      666,
+      439
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\nx _ {k + 1} = x _ {k} - \\alpha \\nabla_ {x} L (x _ {k}, \\lambda_ {k}, \\mu_ {k})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      454,
+      454,
+      591,
+      482
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "其中 $\\alpha$ 是步长，通常可以通过线搜索确定",
+    "bbox": [
+      339,
+      501,
+      505,
+      525
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "**2. 拉格朗日乘子更新：**",
+    "bbox": [
+      326,
+      537,
+      415,
+      556
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "·对于等式约束，更新拉格朗日乘子λ",
+    "bbox": [
+      344,
+      572,
+      501,
+      592
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\lambda_ {k + 1} = \\lambda_ {k} + \\beta g (x _ {k + 1})\n$$",
+    "text_format": "latex",
+    "bbox": [
+      481,
+      607,
+      582,
+      635
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "· 对于不等式约束，更新拉格朗日乘子 $\\mu { : }$",
+    "bbox": [
+      344,
+      643,
+      509,
+      666
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "equation",
+    "text": "$$\n\\mu_ {j, k + 1} = \\max (0, \\mu_ {j, k} + \\beta h _ {j} (x _ {k + 1}))\n$$",
+    "text_format": "latex",
+    "bbox": [
+      454,
+      682,
+      609,
+      709
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "这里β是拉格朗日乘子的步长。",
+    "bbox": [
+      355,
+      725,
+      479,
+      749
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "**3. 检查 KKT 条件的收敛性**",
+    "bbox": [
+      326,
+      760,
+      439,
+      784
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "• 检查以下条件是否满足",
+    "bbox": [
+      344,
+      796,
+      450,
+      815
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "• 梯度条件： $\\nabla _ { x } L ( x , \\lambda , \\mu ) \\approx 0$",
+    "bbox": [
+      362,
+      831,
+      496,
+      854
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "• 可行性条件：约束 $g _ { i } ( x ) = 0 \\not \\equiv 0 h _ { j } ( x ) \\leq 0$",
+    "bbox": [
+      362,
+      862,
+      547,
+      886
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "·互补松弛条件： $\\mu _ { j } h _ { j } ( x ) = 0$",
+    "bbox": [
+      362,
+      898,
+      492,
+      921
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "text",
+    "text": "• 如果满足这些条件，则停止迭代；否 $\\downarrow$ 继续迭代。",
+    "bbox": [
+      344,
+      933,
+      551,
+      956
+    ],
+    "page_idx": 28
+  }
+]
